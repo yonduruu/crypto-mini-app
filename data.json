@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-11-29 00:50:58",
+  "updated_at": "2026-11-29 04:51:00",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0044%",
-      "ETH": "+0.0010%"
+      "BTC": "+0.0057%",
+      "ETH": "+0.0059%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "BTW",
+      "change_pct": -21.105232216343325,
+      "current_price": 1.2078
+    },
+    {
       "symbol": "H",
-      "change_pct": -7.788461538461538,
-      "current_price": 0.00959
+      "change_pct": -6.913827655310619,
+      "current_price": 0.00929
     },
     {
-      "symbol": "W",
-      "change_pct": -5.421166306695454,
-      "current_price": 0.008758
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -3.918701564556224,
-      "current_price": 0.06571
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": -3.752468729427247,
-      "current_price": 0.04386
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": -3.344481605351176,
-      "current_price": 0.02601
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -2.980688497061291,
-      "current_price": 0.2311
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": -2.8382838283828336,
-      "current_price": 1.472
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.7457927369353365,
-      "current_price": 0.02196
+      "symbol": "OL",
+      "change_pct": -4.724409448818899,
+      "current_price": 0.002178
     },
     {
       "symbol": "VANA",
-      "change_pct": -2.4991010427903673,
-      "current_price": 0.5423
+      "change_pct": -3.727832066594273,
+      "current_price": 0.532
     },
     {
-      "symbol": "ATH",
-      "change_pct": -2.424749163879594,
-      "current_price": 0.003501
+      "symbol": "LAYER",
+      "change_pct": -2.766004907428073,
+      "current_price": 0.04359
+    },
+    {
+      "symbol": "W",
+      "change_pct": -2.741116751269037,
+      "current_price": 0.008622
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": -2.441454907822621,
+      "current_price": 0.001958
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": -2.4306874287884477,
+      "current_price": 0.02569
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -2.4161073825503303,
+      "current_price": 0.06543
+    },
+    {
+      "symbol": "PI",
+      "change_pct": -2.2107149970125475,
+      "current_price": 0.0491
     }
   ],
   "news": [
@@ -104,19 +104,19 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.5720372736625515,
-          "mark_price": 0.3807,
-          "pnl_pct": -100.34517808821455,
-          "unrealized_pnl": -137.76283703703712,
-          "funding_rate": 0.00407409502489
+          "mark_price": 0.3788,
+          "pnl_pct": -101.34161665304875,
+          "unrealized_pnl": -139.13083703703708,
+          "funding_rate": 0.00469439835293
         },
         {
           "symbol": "AT/USDT:USDT",
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.05116,
-          "pnl_pct": -51.96407971318342,
-          "unrealized_pnl": -518.0164000000002,
+          "mark_price": 0.04998,
+          "pnl_pct": -53.072023144349245,
+          "unrealized_pnl": -529.0612000000002,
           "funding_rate": 0.005
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.2573992657924157,
-          "mark_price": 0.1577,
-          "pnl_pct": -116.19994192930601,
-          "unrealized_pnl": -348.5885129166022,
+          "mark_price": 0.1551,
+          "pnl_pct": -119.23025360326803,
+          "unrealized_pnl": -357.6791529166023,
           "funding_rate": 0.005
         },
         {
@@ -134,19 +134,19 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.0492177356329259,
-          "mark_price": 0.03575,
-          "pnl_pct": -82.09074712439347,
-          "unrealized_pnl": -236.45303450728005,
-          "funding_rate": -0.052569303112079996
+          "mark_price": 0.03437,
+          "pnl_pct": -90.50234905357772,
+          "unrealized_pnl": -260.68169450728004,
+          "funding_rate": -0.034102002662430006
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.027,
-          "pnl_pct": -91.53428248033673,
-          "unrealized_pnl": -136.1512056510834,
+          "mark_price": 4.023,
+          "pnl_pct": -91.74135048879928,
+          "unrealized_pnl": -136.4592056510834,
           "funding_rate": 0.0
         },
         {
@@ -154,42 +154,42 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04029,
-          "pnl_pct": -9.944553021391469,
-          "unrealized_pnl": -96.99046522893123,
-          "funding_rate": 0.005
+          "mark_price": 0.03966,
+          "pnl_pct": -11.35271712157819,
+          "unrealized_pnl": -110.7244652289312,
+          "funding_rate": 0.0168345692985
         }
       ],
       "spot": [
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2458.6154795235484
+          "usd_val": 2423.330904577063
         },
         {
           "coin": "USDT",
-          "amount": 2339.7043160858457,
-          "usd_val": 2337.7623615034945
+          "amount": 2280.141524857867,
+          "usd_val": 2278.3174116379805
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1215.1783261663002
+          "usd_val": 1207.0452428809351
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1191.2293730561319
+          "usd_val": 1184.436903359447
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 538.8974059926501
+          "usd_val": 533.4964297633251
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.459536
+          "usd_val": 4.450545
         }
       ]
     },
@@ -202,22 +202,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.05116,
-          "pnl_pct": -47.0875282501414,
-          "unrealized_pnl": -443.44252330383625,
+          "mark_price": 0.04998,
+          "pnl_pct": -48.307948826076355,
+          "unrealized_pnl": -454.93572330383626,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2038.0024164882682,
-          "usd_val": 2036.310874482583
+          "amount": 2026.4843015682677,
+          "usd_val": 2024.863114127013
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 34.671215517200004
+          "usd_val": 34.3237311746
         }
       ]
     }
