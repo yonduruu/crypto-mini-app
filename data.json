@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-02 04:50:59",
+  "updated_at": "2026-12-02 08:50:55",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0041%",
-      "ETH": "+0.0065%"
+      "BTC": "+0.0081%",
+      "ETH": "+0.0056%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": 16.3069196967502,
-      "current_price": 2.4086
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -8.607968519429422,
-      "current_price": 0.7432
-    },
-    {
       "symbol": "H",
-      "change_pct": 8.163265306122458,
-      "current_price": 0.00742
-    },
-    {
-      "symbol": "PI",
-      "change_pct": -3.564154786150702,
-      "current_price": 0.04735
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 2.7765535478184082,
-      "current_price": 0.002332
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 2.7673984119570427,
-      "current_price": 0.08801
+      "change_pct": 10.59701492537313,
+      "current_price": 0.00741
     },
     {
       "symbol": "MRVL",
-      "change_pct": 2.2677829784428756,
-      "current_price": 155.13
+      "change_pct": -4.6853468075332945,
+      "current_price": 145.25
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": 2.0769943114168448,
-      "current_price": 77.16
-    },
-    {
-      "symbol": "ETH",
-      "change_pct": -1.5945078064444764,
-      "current_price": 1688.53
+      "symbol": "BTW",
+      "change_pct": -4.629781645050075,
+      "current_price": 2.3236
     },
     {
       "symbol": "SYRUP",
-      "change_pct": 1.545311681508644,
-      "current_price": 0.07754
+      "change_pct": -3.923838929628197,
+      "current_price": 0.07468
+    },
+    {
+      "symbol": "PURR",
+      "change_pct": -3.3926064576509236,
+      "current_price": 8.258
+    },
+    {
+      "symbol": "W",
+      "change_pct": -2.815217391304354,
+      "current_price": 0.008941
+    },
+    {
+      "symbol": "NEIRO",
+      "change_pct": -2.7828191167574046,
+      "current_price": 4.821e-05
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.7495253593707676,
+      "current_price": 2.8685
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -2.6540214674312614,
+      "current_price": 1.3241
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -2.579295921924014,
+      "current_price": 83.85
     }
   ],
   "news": [
     {
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "title_ko": "Cypherpunk, 8백만 달러 규모의 데이터 센터 계약으로 Zcash 채굴을 자사로 이전",
-      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-01 19:26 (한국시간 04:26)"
-    },
-    {
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "title_ko": "엔비디아 CEO, 중국 안보 우려로 의회 비공개 패널에 출석",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-01 17:19 (한국시간 02:19)"
-    },
-    {
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "title_ko": "이란의 공격에 대한 우려로 유가가 2주 만에 최고치를 기록하면서 비트코인은 61,400달러에서 정체",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-01 17:09 (한국시간 02:09)"
-    },
-    {
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "title_ko": "ECB 디지털 유로 이니셔티브, 130개 기관의 관심을 끌다",
-      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-01 13:53 (한국시간 22:53)"
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "title_ko": "억만장자 투자자이자 버크셔의 상징인 워런 버핏, 향년 96세로 별세",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-01 23:23 (한국시간 08:23)"
     },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-01 13:33 (한국시간 22:33)"
+      "published": "12-01 22:48 (한국시간 07:48)"
+    },
+    {
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "title_ko": "연준의 보먼 위원이 스테이블코인 규정이 GENIUS 법안 시행일을 놓칠 수 있다고 경고",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-01 22:25 (한국시간 07:25)"
+    },
+    {
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "title_ko": "바이낸스, 의심스러운 이체와 관련해 임원 해고 지연 사실 인정",
+      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-01 22:13 (한국시간 07:13)"
+    },
+    {
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "title_ko": "새로운 CFTC 인선, 오래된 장애물: 양당 지도부가 암호화폐 분야에서 성과를 낼 수 있을까요?",
+      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-01 20:23 (한국시간 05:23)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 133.37,
-          "mark_price": 127.15,
-          "pnl_pct": 13.991152433080888,
-          "unrealized_pnl": 10.511799999999997,
+          "mark_price": 127.79,
+          "pnl_pct": 12.55154832421083,
+          "unrealized_pnl": 9.430199999999997,
           "funding_rate": 0.0
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.5720372736625515,
-          "mark_price": 0.4025,
-          "pnl_pct": -88.91235666011652,
-          "unrealized_pnl": -122.06683703703709,
+          "mark_price": 0.3943,
+          "pnl_pct": -93.21277572940112,
+          "unrealized_pnl": -127.97083703703711,
           "funding_rate": 0.005
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.05595,
-          "pnl_pct": -47.4665805307391,
-          "unrealized_pnl": -473.18200000000013,
+          "mark_price": 0.05377,
+          "pnl_pct": -49.5134590730624,
+          "unrealized_pnl": -493.58680000000015,
           "funding_rate": 0.005
         },
         {
@@ -134,9 +134,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.2573992657924157,
-          "mark_price": 0.1901,
-          "pnl_pct": -78.4375964537798,
-          "unrealized_pnl": -235.3051529166022,
+          "mark_price": 0.1864,
+          "pnl_pct": -82.74996306672567,
+          "unrealized_pnl": -248.24183291660216,
           "funding_rate": 0.005
         },
         {
@@ -144,19 +144,19 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.0492177356329259,
-          "mark_price": 0.0339,
-          "pnl_pct": -93.36717000047382,
-          "unrealized_pnl": -268.93348450728,
-          "funding_rate": -0.0322342855591
+          "mark_price": 0.03339,
+          "pnl_pct": -96.47580549604187,
+          "unrealized_pnl": -277.88755450727996,
+          "funding_rate": -0.03765875984328
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.38,
-          "pnl_pct": -73.2605307335175,
-          "unrealized_pnl": -108.9702056510834,
+          "mark_price": 4.24,
+          "pnl_pct": -80.50791102970642,
+          "unrealized_pnl": -119.75020565108338,
           "funding_rate": 0.0
         },
         {
@@ -172,34 +172,34 @@
       ],
       "spot": [
         {
-          "coin": "USDT",
-          "amount": 2512.753893477728,
-          "usd_val": 2510.2411395842505
-        },
-        {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2507.945370710868
+          "usd_val": 2469.9202462539756
+        },
+        {
+          "coin": "USDT",
+          "amount": 2453.8751830582646,
+          "usd_val": 2451.249536612392
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1266.8473258615602
+          "usd_val": 1248.66749263545
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1246.5880010841147
+          "usd_val": 1226.720027221311
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 545.37857746784
+          "usd_val": 544.17836052799
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 6.057936
+          "usd_val": 6.046947
         }
       ]
     },
@@ -212,22 +212,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.05586,
-          "pnl_pct": -42.22653104090888,
-          "unrealized_pnl": -397.66452330383623,
+          "mark_price": 0.05377,
+          "pnl_pct": -44.38812341692929,
+          "unrealized_pnl": -418.02112330383625,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2083.311041018268,
-          "usd_val": 2081.22772997725
+          "amount": 2062.9271300582677,
+          "usd_val": 2060.7197980291053
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 35.08819672832
+          "usd_val": 35.01097798552
         }
       ]
     }
