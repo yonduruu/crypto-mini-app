@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-04 12:51:00",
+  "updated_at": "2026-12-04 16:51:00",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0086%",
-      "ETH": "+0.0065%"
+      "BTC": "+0.0048%",
+      "ETH": "+0.0029%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "MEME",
-      "change_pct": -10.675381263616558,
-      "current_price": 0.00041
-    },
-    {
       "symbol": "SKHYNIX",
-      "change_pct": -6.030294369819955,
-      "current_price": 986.4
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -5.53374462516359,
-      "current_price": 0.05053
-    },
-    {
-      "symbol": "MRVL",
-      "change_pct": -4.549388057856357,
-      "current_price": 154.42
+      "change_pct": -11.967000370782342,
+      "current_price": 949.7
     },
     {
       "symbol": "ZHONGJI",
-      "change_pct": -3.8403922102682926,
-      "current_price": 70.61
+      "change_pct": -10.976583288983502,
+      "current_price": 66.91
     },
     {
-      "symbol": "BTW",
-      "change_pct": 2.7232425585813824,
-      "current_price": 2.2708
+      "symbol": "MEME",
+      "change_pct": -9.65614696184645,
+      "current_price": 0.0003836
     },
     {
-      "symbol": "KGEN",
-      "change_pct": -2.679626953894654,
-      "current_price": 0.07409
+      "symbol": "VANA",
+      "change_pct": -9.312810945273625,
+      "current_price": 0.5833
     },
     {
-      "symbol": "EDGE",
-      "change_pct": 2.193609918931804,
-      "current_price": 0.2143
+      "symbol": "MRVL",
+      "change_pct": -7.593929751560395,
+      "current_price": 151.01
     },
     {
-      "symbol": "H",
-      "change_pct": -2.098251457119072,
-      "current_price": 0.005879
+      "symbol": "UNI",
+      "change_pct": -6.349206349206336,
+      "current_price": 4.248
     },
     {
-      "symbol": "NEIRO",
-      "change_pct": -1.9397441188609186,
-      "current_price": 4.752e-05
+      "symbol": "SYRUP",
+      "change_pct": -5.769752918816187,
+      "current_price": 0.06941
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -4.88980716253444,
+      "current_price": 1.2429
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -4.8202959830866785,
+      "current_price": 0.002251
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": -4.615518322397208,
+      "current_price": 1536.52
     }
   ],
   "news": [
+    {
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "title_ko": "이더리움의 다음 양자 후 테스트는 65,536명의 검증인을 대상으로 진행됩니다.",
+      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-04 07:17 (한국시간 16:17)"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-04 06:00 (한국시간 15:00)"
+    },
+    {
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "title_ko": "'암호화 전쟁 모드' 속 사토시 시대 비트코인 깨어남 2,900BTC 기록",
+      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-04 04:52 (한국시간 13:52)"
+    },
     {
       "title": "Trump signs law making data centers pay their own grid costs",
       "title_ko": "트럼프 대통령, 데이터 센터가 자체 전력망 비용을 부담하도록 하는 법안에 서명",
@@ -74,24 +92,6 @@
       "title_ko": "메타플래닛, 미국으로 사업 확장 및 15% 하락, 엔비디아의 중국 칩: 아시아 익스프레스",
       "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-03 22:27 (한국시간 07:27)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-03 22:21 (한국시간 07:21)"
-    },
-    {
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "title_ko": "업비트 모회사 공동 창업자, 규제 장벽으로 인해 사임 의사 밝혀",
-      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-03 22:10 (한국시간 07:10)"
-    },
-    {
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "title_ko": "스타크넷이 양자 내성 L1 계획을 발표하고 니키타 비어를 영입하면서 STRK가 40% 이상 급등",
-      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-03 21:58 (한국시간 06:58)"
     }
   ],
   "accounts": [
@@ -104,19 +104,19 @@
           "side": "SHORT",
           "leverage": "2",
           "entry_price": 2.3184,
-          "mark_price": 2.2715,
-          "pnl_pct": 4.04589371980675,
-          "unrealized_pnl": 1.9697999999999976,
-          "funding_rate": 0.058935503396590004
+          "mark_price": 2.4175,
+          "pnl_pct": -8.54899930986885,
+          "unrealized_pnl": -4.162199999999999,
+          "funding_rate": 0.005
         },
         {
           "symbol": "MEITUAN/USDT:USDT",
           "side": "LONG",
           "leverage": "2",
           "entry_price": 8.461,
-          "mark_price": 8.2072,
-          "pnl_pct": -5.99929086396407,
-          "unrealized_pnl": -2.7918000000000003,
+          "mark_price": 8.1001,
+          "pnl_pct": -8.530906512232631,
+          "unrealized_pnl": -3.9699000000000098,
           "funding_rate": 0.0
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.5720372736625515,
-          "mark_price": 0.3679,
-          "pnl_pct": -107.0580273670978,
-          "unrealized_pnl": -146.9788370370371,
+          "mark_price": 0.3561,
+          "pnl_pct": -113.24643529606828,
+          "unrealized_pnl": -155.47483703703708,
           "funding_rate": 0.005
         },
         {
@@ -134,9 +134,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.0524,
-          "pnl_pct": -50.79980017534814,
-          "unrealized_pnl": -506.41000000000014,
+          "mark_price": 0.05191,
+          "pnl_pct": -51.25987837981532,
+          "unrealized_pnl": -510.9964000000001,
           "funding_rate": 0.005
         },
         {
@@ -144,9 +144,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.2573992657924157,
-          "mark_price": 0.184,
-          "pnl_pct": -85.5471738426906,
-          "unrealized_pnl": -256.6331929166022,
+          "mark_price": 0.1799,
+          "pnl_pct": -90.32574225163063,
+          "unrealized_pnl": -270.9684329166022,
           "funding_rate": 0.005
         },
         {
@@ -154,19 +154,19 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 0.0492177356329259,
-          "mark_price": 0.03156,
-          "pnl_pct": -107.63032109778624,
-          "unrealized_pnl": -310.01686450728005,
-          "funding_rate": -0.02316054128211
+          "mark_price": 0.03071,
+          "pnl_pct": -112.81138025706636,
+          "unrealized_pnl": -324.94031450728,
+          "funding_rate": -0.00530503316128
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.321,
-          "pnl_pct": -76.31478385833998,
-          "unrealized_pnl": -113.51320565108341,
+          "mark_price": 4.265,
+          "pnl_pct": -79.21373597681554,
+          "unrealized_pnl": -117.82520565108342,
           "funding_rate": 0.0
         },
         {
@@ -174,9 +174,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.03739,
-          "pnl_pct": -16.42657824447323,
-          "unrealized_pnl": -160.2104652289312,
+          "mark_price": 0.03703,
+          "pnl_pct": -17.231243444579942,
+          "unrealized_pnl": -168.05846522893123,
           "funding_rate": 0.005
         }
       ],
@@ -184,32 +184,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2410.3132944026315
+          "usd_val": 2383.2503679873657
         },
         {
           "coin": "USDT",
-          "amount": 2359.744583115952,
-          "usd_val": 2355.3082632996943
+          "amount": 2299.7198124338443,
+          "usd_val": 2295.8102887527066
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1198.9121595955698
+          "usd_val": 1189.3438263186702
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1186.1350207836183
+          "usd_val": 1156.2481541182042
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 557.86083364228
+          "usd_val": 543.578252058065
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 6.023969999999999
+          "usd_val": 6.104889
         }
       ]
     },
@@ -222,22 +222,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.0524,
-          "pnl_pct": -45.805052390684295,
-          "unrealized_pnl": -431.36492330383624,
+          "mark_price": 0.05193,
+          "pnl_pct": -46.29115211160756,
+          "unrealized_pnl": -435.9427233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2049.241665468268,
-          "usd_val": 2045.368598720533
+          "amount": 2044.638434328268,
+          "usd_val": 2041.0398706838503
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 35.89127165344
+          "usd_val": 34.97236861412
         }
       ]
     }
