@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-05 16:50:57",
+  "updated_at": "2026-12-05 20:50:57",
   "market": {
     "fear_greed": {
       "value": 9,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0025%",
-      "ETH": "-0.0004%"
+      "BTC": "+0.0009%",
+      "ETH": "-0.0020%"
     }
   },
   "movers_6h": [
     {
       "symbol": "MEME",
-      "change_pct": 31.57894736842105,
-      "current_price": 0.000425
+      "change_pct": 40.905004495055444,
+      "current_price": 0.0004702
     },
     {
-      "symbol": "KITE",
-      "change_pct": 8.947484554280678,
-      "current_price": 0.09875
+      "symbol": "ZBT",
+      "change_pct": -6.879009068790094,
+      "current_price": 0.0421
     },
     {
-      "symbol": "VANA",
-      "change_pct": 8.352962493205297,
-      "current_price": 0.598
+      "symbol": "APE",
+      "change_pct": -6.209503239740812,
+      "current_price": 0.03474
     },
     {
-      "symbol": "W",
-      "change_pct": 6.0687193217313755,
-      "current_price": 0.007131
+      "symbol": "EDGE",
+      "change_pct": -6.146281499692691,
+      "current_price": 0.1527
     },
     {
-      "symbol": "PUMP",
-      "change_pct": 5.868761552680219,
-      "current_price": 0.002291
+      "symbol": "ACU",
+      "change_pct": -5.830661441634008,
+      "current_price": 0.0793
     },
     {
-      "symbol": "PI",
-      "change_pct": 5.489846016514164,
-      "current_price": 0.04727
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 5.303810504634402,
-      "current_price": 0.06135
+      "symbol": "SNX",
+      "change_pct": -5.520926090828136,
+      "current_price": 0.1061
     },
     {
       "symbol": "APT",
-      "change_pct": 4.93346316131126,
-      "current_price": 0.3233
+      "change_pct": -5.499231950844862,
+      "current_price": 0.3076
     },
     {
-      "symbol": "UNI",
-      "change_pct": 4.914881933003851,
-      "current_price": 3.821
+      "symbol": "ZKP",
+      "change_pct": -5.497251374312845,
+      "current_price": 0.01891
     },
     {
-      "symbol": "RAY",
-      "change_pct": 4.63843272832037,
-      "current_price": 1.0896
+      "symbol": "LAYER",
+      "change_pct": -5.12984931067649,
+      "current_price": 0.02959
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": 4.436493738819308,
+      "current_price": 0.5838
     }
   ],
   "news": [
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "title_ko": "브롱크스 남성, 코인베이스 사칭 사기로 6백만 달러 상당의 암호화폐를 훔친 혐의로 기소됨",
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-05 10:23 (한국시간 19:23)"
+    },
+    {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "title_ko": "트럼프 미디어, 비트코인 담보 대출의 추가 증거금 요구를 충당하기 위해 2,500만 달러 이체: 보고서",
+      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-05 07:46 (한국시간 16:46)"
+    },
     {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "title_ko": "Metaplanet이 비트코인을 매도하여 자사주를 매수할 수 있는 이유",
@@ -80,18 +92,6 @@
       "title_ko": "거래소가 해결책을 모색하는 동안 FinCEN이 MEXC 이체 금지 조치를 30일 연기",
       "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-04 21:48 (한국시간 06:48)"
-    },
-    {
-      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "title_ko": "바이낸스, 크롬 결함으로 인해 안드로이드 사용자들의 저장된 비밀번호가 노출될 수 있다고 경고",
-      "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-04 21:18 (한국시간 06:18)"
-    },
-    {
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "title_ko": "‘밈코인이 물러나야’ 토큰화된 RWA가 나아갈 수 있다: 솔라나 임원",
-      "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-04 20:39 (한국시간 05:39)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "2",
           "entry_price": 8.461,
-          "mark_price": 8.016,
-          "pnl_pct": -10.518851199621789,
-          "unrealized_pnl": -4.895000000000003,
+          "mark_price": 7.9632,
+          "pnl_pct": -11.76693062285783,
+          "unrealized_pnl": -5.4758000000000076,
           "funding_rate": 0.0
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04286,
-          "pnl_pct": -59.75724113579049,
-          "unrealized_pnl": -595.7044000000002,
+          "mark_price": 0.04117,
+          "pnl_pct": -61.34404147364663,
+          "unrealized_pnl": -611.5228000000002,
           "funding_rate": 0.005
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.278,
-          "pnl_pct": -78.5407649493123,
-          "unrealized_pnl": -116.82420565108342,
+          "mark_price": 4.245,
+          "pnl_pct": -80.24907601912824,
+          "unrealized_pnl": -119.36520565108339,
           "funding_rate": 0.0
         },
         {
@@ -134,9 +134,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.03063,
-          "pnl_pct": -31.53640255758799,
-          "unrealized_pnl": -55.0255052473776,
+          "mark_price": 0.03039,
+          "pnl_pct": -32.0728460243258,
+          "unrealized_pnl": -55.9615052473776,
           "funding_rate": 0.005
         }
       ],
@@ -144,32 +144,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1995.8051809536287
+          "usd_val": 1904.3393410438075
         },
         {
           "coin": "USDT",
-          "amount": 1844.9424723870677,
-          "usd_val": 1841.8060701840097
-        },
-        {
-          "coin": "NMR",
-          "amount": 169.811742417125,
-          "usd_val": 1025.662924199435
+          "amount": 1825.080334817068,
+          "usd_val": 1822.5982255617166
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1019.9843273175401
+          "usd_val": 983.1462442014752
+        },
+        {
+          "coin": "NMR",
+          "amount": 169.811742417125,
+          "usd_val": 982.8703651103195
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 417.6754950678
+          "usd_val": 414.07484424825003
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 5.139855
+          "usd_val": 4.911084000000001
         }
       ]
     },
@@ -182,22 +182,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04286,
-          "pnl_pct": -55.67184247070094,
-          "unrealized_pnl": -524.2845233038362,
+          "mark_price": 0.04117,
+          "pnl_pct": -57.419732956573895,
+          "unrealized_pnl": -540.7451233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1956.154104038268,
-          "usd_val": 1952.7503958972416
+          "amount": 1939.672640958268,
+          "usd_val": 1936.9958927137454
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.8721224944
+          "usd_val": 26.640466266
         }
       ]
     }
