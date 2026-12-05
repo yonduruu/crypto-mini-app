@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-06 04:50:59",
+  "updated_at": "2026-12-06 08:50:58",
   "market": {
     "fear_greed": {
       "value": 9,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0036%",
-      "ETH": "-0.0010%"
+      "BTC": "+0.0012%",
+      "ETH": "-0.0019%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -25.185530197174344,
-      "current_price": 2.4094
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -8.476064997804132,
-      "current_price": 0.0004168
-    },
-    {
-      "symbol": "PURR",
-      "change_pct": 6.297795771479994,
-      "current_price": 7.089
+      "change_pct": -11.088470028867388,
+      "current_price": 2.618
     },
     {
       "symbol": "XLM",
-      "change_pct": 5.424528301886789,
-      "current_price": 0.10728
+      "change_pct": 9.739776951672866,
+      "current_price": 0.11808
     },
     {
-      "symbol": "APT",
-      "change_pct": 4.719864176570467,
-      "current_price": 0.3084
+      "symbol": "OL",
+      "change_pct": -8.575478384124736,
+      "current_price": 0.00129
     },
     {
       "symbol": "NEIRO",
-      "change_pct": 4.5535714285714315,
-      "current_price": 3.513e-05
+      "change_pct": 7.592378752886837,
+      "current_price": 3.727e-05
+    },
+    {
+      "symbol": "H",
+      "change_pct": -6.592039800995026,
+      "current_price": 0.003755
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": 5.857294994675169,
+      "current_price": 0.00994
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": 4.144527098831028,
+      "current_price": 0.0196
+    },
+    {
+      "symbol": "APT",
+      "change_pct": 3.963905897518523,
+      "current_price": 0.3226
     },
     {
       "symbol": "PI",
-      "change_pct": 4.152021089630938,
-      "current_price": 0.04741
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 4.1451766953199725,
-      "current_price": 0.5452
+      "change_pct": 3.6830835117773004,
+      "current_price": 0.04842
     },
     {
       "symbol": "W",
-      "change_pct": 4.055922568750966,
-      "current_price": 0.006773
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": 3.945111492281307,
-      "current_price": 1.212
+      "change_pct": 3.6242603550295796,
+      "current_price": 0.007005
     }
   ],
   "news": [
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-05 14:31 (한국시간 23:31)"
     },
     {
       "title": "Binance announces post-quantum upgrade for blockchain security",
-      "title_ko": "바이낸스, 블록체인 보안을 위한 양자 내성 업그레이드 발표",
+      "title_ko": "바이낸스, 블록체인 보안을 위한 포스트퀀텀 업그레이드 발표",
       "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-05 14:23 (한국시간 23:23)"
     },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "title_ko": "코인베이스 사칭 사기로 6백만 달러 상당의 암호화폐를 훔친 혐의로 브롱크스 남성 기소",
+      "title_ko": "코인베이스 사칭 사기로 600만 달러 규모의 암호화폐 절도 혐의로 브롱크스 남성 기소",
       "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-05 10:23 (한국시간 19:23)"
     },
     {
       "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "title_ko": "트럼프 미디어, 비트코인 담보 대출의 추가 증거금 요구를 충당하기 위해 2,500만 달러 이체: 보도",
+      "title_ko": "Trump Media는 비트코인 ​​담보 대출에 대한 마진콜을 충당하기 위해 2,500만 달러를 이체했습니다: 보고서",
       "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-05 07:46 (한국시간 16:46)"
     },
     {
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "title_ko": "Metaplanet이 비트코인을 매도하여 자사주를 매수할 수 있는 이유",
+      "title_ko": "Metaplanet이 주식을 다시 사들이기 위해 비트코인을 팔 수도 있는 이유",
       "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-04 22:46 (한국시간 07:46)"
     }
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "2",
           "entry_price": 8.461,
-          "mark_price": 7.9877,
-          "pnl_pct": -11.18780286018202,
-          "unrealized_pnl": -5.206300000000001,
+          "mark_price": 7.9832,
+          "pnl_pct": -11.29417326557145,
+          "unrealized_pnl": -5.2558000000000025,
           "funding_rate": 0.0
         },
         {
@@ -114,19 +114,19 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.03894,
-          "pnl_pct": -63.43786677152781,
-          "unrealized_pnl": -632.3956000000002,
-          "funding_rate": -0.00157385914524
+          "mark_price": 0.03997,
+          "pnl_pct": -62.47076360703561,
+          "unrealized_pnl": -622.7548000000003,
+          "funding_rate": 0.005
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.244,
-          "pnl_pct": -80.30084302124389,
-          "unrealized_pnl": -119.44220565108341,
+          "mark_price": 4.269,
+          "pnl_pct": -79.006667968353,
+          "unrealized_pnl": -117.51720565108339,
           "funding_rate": 0.0
         },
         {
@@ -134,9 +134,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.02934,
-          "pnl_pct": -34.41978619130368,
-          "unrealized_pnl": -60.0565052473776,
+          "mark_price": 0.02953,
+          "pnl_pct": -33.99510178013626,
+          "unrealized_pnl": -59.3155052473776,
           "funding_rate": 0.005
         }
       ],
@@ -144,32 +144,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1883.7852197157576
+          "usd_val": 1906.7373218654132
         },
         {
           "coin": "USDT",
-          "amount": 1800.319558111703,
-          "usd_val": 1797.8171139259277
+          "amount": 1812.5716914795655,
+          "usd_val": 1810.1609711298977
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 967.836910958435
+          "usd_val": 997.9771607806699
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 959.2665329143391
+          "usd_val": 990.5118935190902
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 401.59258807381
+          "usd_val": 401.23252299185503
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.246748999999999
+          "usd_val": 4.232763
         }
       ]
     },
@@ -182,22 +182,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.03894,
-          "pnl_pct": -59.72612099414592,
-          "unrealized_pnl": -562.4653233038362,
-          "funding_rate": -0.00157385914524
+          "mark_price": 0.03997,
+          "pnl_pct": -58.660838627016254,
+          "unrealized_pnl": -552.4331233038362,
+          "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1918.0216394902923,
-          "usd_val": 1915.336409195006
+          "amount": 1928.0544613183883,
+          "usd_val": 1925.5094294294481
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 25.83739134088
+          "usd_val": 25.81422571804
         }
       ]
     }
