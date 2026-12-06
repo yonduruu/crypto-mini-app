@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-07 04:50:59",
+  "updated_at": "2026-12-07 08:50:58",
   "market": {
     "fear_greed": {
       "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0005%",
-      "ETH": "-0.0081%"
+      "BTC": "+0.0018%",
+      "ETH": "-0.0037%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "TRIA",
-      "change_pct": 10.121065375302663,
-      "current_price": 0.002274
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": 4.216196136701327,
-      "current_price": 2.8055
-    },
-    {
-      "symbol": "H",
-      "change_pct": 2.912154031287616,
-      "current_price": 0.004276
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -2.5701357466063333,
-      "current_price": 2.1532
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 2.3210199411572487,
-      "current_price": 0.0626
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -2.1456505654793405,
-      "current_price": 0.09258
+      "symbol": "ACU",
+      "change_pct": 5.132926688917029,
+      "current_price": 0.09135
     },
     {
       "symbol": "MEME",
-      "change_pct": -2.0658179197693953,
-      "current_price": 0.0004077
+      "change_pct": -4.934823091247666,
+      "current_price": 0.0004084
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": -1.6949152542372847,
-      "current_price": 0.01044
+      "symbol": "W",
+      "change_pct": 3.7216616432970833,
+      "current_price": 0.007915
     },
     {
-      "symbol": "ACU",
-      "change_pct": 1.659895531050494,
-      "current_price": 0.08758
+      "symbol": "KITE",
+      "change_pct": -2.6952753408730543,
+      "current_price": 0.09206
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.5050619202335507,
+      "current_price": 2.0705
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": -2.399999999999991,
+      "current_price": 0.002196
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -2.3848238482384794,
+      "current_price": 0.03602
     },
     {
       "symbol": "APT",
-      "change_pct": -1.5843179377014005,
-      "current_price": 0.3665
+      "change_pct": -2.3803155924043913,
+      "current_price": 0.365
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 2.2084195997239413,
+      "current_price": 0.001481
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": -1.9867549668874183,
+      "current_price": 0.01036
     }
   ],
   "news": [
+    {
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "title_ko": "암호화폐가 반격합니다! AI가 NSA의 비밀 백도어를 발견했나요? 홀더 다이제스트",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-06 23:18 (한국시간 08:18)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -83,15 +89,9 @@
     },
     {
       "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "title_ko": "Meta, 호주 소셜 미디어 금지 조치에 따라 150만 개의 청소년 계정 삭제: 로이터 통신",
+      "title_ko": "메타, 호주 소셜 미디어 금지 조치에 따라 150만 개의 청소년 계정 삭제: 로이터 통신",
       "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 10:40 (한국시간 19:40)"
-    },
-    {
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "title_ko": "OpenAI와 Anthropic, 암호화 기술에 취약점이 있지만 즉각적인 위협은 없다고 밝혀",
-      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-06 07:40 (한국시간 16:40)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04115,
-          "pnl_pct": -61.36282017586978,
-          "unrealized_pnl": -611.71,
+          "mark_price": 0.04038,
+          "pnl_pct": -62.08580021146104,
+          "unrealized_pnl": -618.9172000000002,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.412,
-          "pnl_pct": -71.60398666581715,
-          "unrealized_pnl": -106.50620565108339,
+          "mark_price": 4.397,
+          "pnl_pct": -72.38049169755166,
+          "unrealized_pnl": -107.66120565108338,
           "funding_rate": 0.0
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04392,
-          "pnl_pct": -1.8308455869822,
-          "unrealized_pnl": -3.1945052473776,
+          "mark_price": 0.04217,
+          "pnl_pct": -5.74241253194534,
+          "unrealized_pnl": -10.019505247377607,
           "funding_rate": 0.005
         }
       ],
@@ -134,32 +134,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2041.3668165641386
+          "usd_val": 2032.802599344118
         },
         {
           "coin": "USDT",
-          "amount": 1974.525757239566,
-          "usd_val": 1972.8079198307676
+          "amount": 1959.3109171595654,
+          "usd_val": 1957.5475373341217
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1072.131743676645
+          "usd_val": 1075.002243659715
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1033.474264350623
+          "usd_val": 1038.5686166231364
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 431.477989876075
+          "usd_val": 428.71749091442
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.746249
+          "usd_val": 4.748247
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04115,
-          "pnl_pct": -57.440418051081274,
-          "unrealized_pnl": -540.9399233038363,
+          "mark_price": 0.04038,
+          "pnl_pct": -58.23679418961512,
+          "unrealized_pnl": -548.4397233038362,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1939.4492970583883,
-          "usd_val": 1937.742581676977
+          "amount": 1931.9295495383885,
+          "usd_val": 1930.1714936483086
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.7601380366
+          "usd_val": 27.58253492816
         }
       ]
     }
