@@ -1,71 +1,83 @@
 {
-  "updated_at": "2026-12-07 08:50:58",
+  "updated_at": "2026-12-07 12:50:53",
   "market": {
     "fear_greed": {
-      "value": 8,
+      "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0018%",
-      "ETH": "-0.0037%"
+      "BTC": "-0.0026%",
+      "ETH": "-0.0016%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "BTW",
+      "change_pct": -10.910707010851448,
+      "current_price": 2.4055
+    },
+    {
       "symbol": "ACU",
-      "change_pct": 5.132926688917029,
-      "current_price": 0.09135
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -4.934823091247666,
-      "current_price": 0.0004084
-    },
-    {
-      "symbol": "W",
-      "change_pct": 3.7216616432970833,
-      "current_price": 0.007915
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -2.6952753408730543,
-      "current_price": 0.09206
+      "change_pct": 5.960945529290856,
+      "current_price": 0.09279
     },
     {
       "symbol": "LIT",
-      "change_pct": -2.5050619202335507,
-      "current_price": 2.0705
+      "change_pct": -5.15887850467291,
+      "current_price": 2.0296
     },
     {
-      "symbol": "TRIA",
-      "change_pct": -2.399999999999991,
-      "current_price": 0.002196
+      "symbol": "H",
+      "change_pct": -4.279069767441864,
+      "current_price": 0.004116
     },
     {
-      "symbol": "APE",
-      "change_pct": -2.3848238482384794,
-      "current_price": 0.03602
+      "symbol": "MSTR",
+      "change_pct": 3.234028994742702,
+      "current_price": 64.8
     },
     {
-      "symbol": "APT",
-      "change_pct": -2.3803155924043913,
-      "current_price": 0.365
+      "symbol": "SKHYNIX",
+      "change_pct": -3.0135866789253245,
+      "current_price": 949.4
     },
     {
-      "symbol": "OL",
-      "change_pct": 2.2084195997239413,
-      "current_price": 0.001481
+      "symbol": "SYRUP",
+      "change_pct": 2.884916901850101,
+      "current_price": 0.06562
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": -1.9867549668874183,
-      "current_price": 0.01036
+      "symbol": "ATH",
+      "change_pct": 2.8612303290414953,
+      "current_price": 0.002876
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -2.7102496714848816,
+      "current_price": 0.5923
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -2.42780748663101,
+      "current_price": 0.09123
     }
   ],
   "news": [
     {
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "title_ko": "미 국가안보국(NSA), AI 기반 암호화 연구에 대한 제한 검토 중: 로이터 통신",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-07 00:57 (한국시간 09:57)"
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "title_ko": "EF, \"토네이도 캐시(Tornado Cash)의 암호화 기술을 더 이상 신뢰할 수 없다\"고 밝혀",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-06 23:49 (한국시간 08:49)"
+    },
+    {
       "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "title_ko": "암호화폐가 반격합니다! AI가 NSA의 비밀 백도어를 발견했나요? 홀더 다이제스트",
+      "title_ko": "암호화폐가 반격합니다! AI가 NSA의 비밀 백도어를 찾아냈나요? 홀더 다이제스트",
       "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 23:18 (한국시간 08:18)"
     },
@@ -80,18 +92,6 @@
       "title_ko": "Payward, 미국 국립 신탁 은행에 대한 OCC 조건부 승인 획득",
       "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 14:08 (한국시간 23:08)"
-    },
-    {
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "title_ko": "프랑스의 DeFi 책임 제안으로 인해 플랫폼이 비용을 부담할 수 있음",
-      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-06 14:00 (한국시간 23:00)"
-    },
-    {
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "title_ko": "메타, 호주 소셜 미디어 금지 조치에 따라 150만 개의 청소년 계정 삭제: 로이터 통신",
-      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-06 10:40 (한국시간 19:40)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04038,
-          "pnl_pct": -62.08580021146104,
-          "unrealized_pnl": -618.9172000000002,
+          "mark_price": 0.04254,
+          "pnl_pct": -60.05770037136088,
+          "unrealized_pnl": -598.6996,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.397,
-          "pnl_pct": -72.38049169755166,
-          "unrealized_pnl": -107.66120565108338,
+          "mark_price": 4.299,
+          "pnl_pct": -77.45365790488393,
+          "unrealized_pnl": -115.20720565108336,
           "funding_rate": 0.0
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04217,
-          "pnl_pct": -5.74241253194534,
-          "unrealized_pnl": -10.019505247377607,
+          "mark_price": 0.04337,
+          "pnl_pct": -3.0601951982563302,
+          "unrealized_pnl": -5.339505247377607,
           "funding_rate": 0.005
         }
       ],
@@ -134,32 +134,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2032.802599344118
+          "usd_val": 2067.4020369130017
         },
         {
           "coin": "USDT",
-          "amount": 1959.3109171595654,
-          "usd_val": 1957.5475373341217
+          "amount": 1976.6744788495657,
+          "usd_val": 1974.9943055425435
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1075.002243659715
+          "usd_val": 1094.138910213515
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1038.5686166231364
+          "usd_val": 1053.1724264710092
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 428.71749091442
+          "usd_val": 433.158293591865
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.748247
+          "usd_val": 4.618377000000001
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04038,
-          "pnl_pct": -58.23679418961512,
-          "unrealized_pnl": -548.4397233038362,
+          "mark_price": 0.04254,
+          "pnl_pct": -56.0028039828189,
+          "unrealized_pnl": -527.4013233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1931.9295495383885,
-          "usd_val": 1930.1714936483086
+          "amount": 1952.9483623983883,
+          "usd_val": 1951.3274152575977
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.58253492816
+          "usd_val": 27.86824427652
         }
       ]
     }
