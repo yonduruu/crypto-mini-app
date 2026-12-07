@@ -1,83 +1,89 @@
 {
-  "updated_at": "2026-12-07 12:50:53",
+  "updated_at": "2026-12-07 16:50:58",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0026%",
-      "ETH": "-0.0016%"
+      "BTC": "-0.0111%",
+      "ETH": "-0.0024%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "ZKP",
+      "change_pct": 10.94575132021122,
+      "current_price": 0.02311
+    },
+    {
       "symbol": "BTW",
-      "change_pct": -10.910707010851448,
-      "current_price": 2.4055
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 5.960945529290856,
-      "current_price": 0.09279
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -5.15887850467291,
-      "current_price": 2.0296
-    },
-    {
-      "symbol": "H",
-      "change_pct": -4.279069767441864,
-      "current_price": 0.004116
+      "change_pct": -8.565000803470998,
+      "current_price": 2.276
     },
     {
       "symbol": "MSTR",
-      "change_pct": 3.234028994742702,
-      "current_price": 64.8
-    },
-    {
-      "symbol": "SKHYNIX",
-      "change_pct": -3.0135866789253245,
-      "current_price": 949.4
+      "change_pct": 5.486244401791426,
+      "current_price": 65.95
     },
     {
       "symbol": "SYRUP",
-      "change_pct": 2.884916901850101,
-      "current_price": 0.06562
+      "change_pct": 5.258126195028677,
+      "current_price": 0.06606
+    },
+    {
+      "symbol": "ZBT",
+      "change_pct": 4.585537918871265,
+      "current_price": 0.04744
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -4.348864994026274,
+      "current_price": 0.0004003
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 4.191244954982915,
+      "current_price": 0.03356
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": 4.007212143236513,
+      "current_price": 1488.26
     },
     {
       "symbol": "ATH",
-      "change_pct": 2.8612303290414953,
-      "current_price": 0.002876
+      "change_pct": 3.969957081545064,
+      "current_price": 0.002907
     },
     {
-      "symbol": "VANA",
-      "change_pct": -2.7102496714848816,
-      "current_price": 0.5923
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -2.42780748663101,
-      "current_price": 0.09123
+      "symbol": "NEO",
+      "change_pct": 3.3102386451116357,
+      "current_price": 1.342
     }
   ],
   "news": [
     {
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "title_ko": "BN254 설명: 이더리움의 경고가 암호화폐에 미치는 영향",
+      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-07 06:00 (한국시간 15:00)"
+    },
+    {
       "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "title_ko": "미 국가안보국(NSA), AI 기반 암호화 연구에 대한 제한 검토 중: 로이터 통신",
+      "title_ko": "미 국가안보국(NSA), AI 기반 암호화 연구에 대한 제한 검토: 로이터 통신",
       "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-07 00:57 (한국시간 09:57)"
     },
     {
       "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "title_ko": "EF, \"토네이도 캐시(Tornado Cash)의 암호화 기술을 더 이상 신뢰할 수 없다\"고 밝혀",
+      "title_ko": "EF, \"토네이도 캐시(Tornado Cash)의 암호화 기술을 더 이상 신뢰할 수 없다\"고 밝힘",
       "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 23:49 (한국시간 08:49)"
     },
     {
       "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "title_ko": "암호화폐가 반격합니다! AI가 NSA의 비밀 백도어를 찾아냈나요? 홀더 다이제스트",
+      "title_ko": "암호화폐가 반격합니다! AI가 NSA의 비밀 백도어를 발견했나요? 홀더 다이제스트",
       "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 23:18 (한국시간 08:18)"
     },
@@ -86,12 +92,6 @@
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-06 14:20 (한국시간 23:20)"
-    },
-    {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "title_ko": "Payward, 미국 국립 신탁 은행에 대한 OCC 조건부 승인 획득",
-      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-06 14:08 (한국시간 23:08)"
     }
   ],
   "accounts": [
@@ -104,19 +104,19 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04254,
-          "pnl_pct": -60.05770037136088,
-          "unrealized_pnl": -598.6996,
-          "funding_rate": 0.005
+          "mark_price": 0.04258,
+          "pnl_pct": -60.02014296691458,
+          "unrealized_pnl": -598.3252000000002,
+          "funding_rate": -0.00792384942657
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.299,
-          "pnl_pct": -77.45365790488393,
-          "unrealized_pnl": -115.20720565108336,
+          "mark_price": 4.272,
+          "pnl_pct": -78.85136696200607,
+          "unrealized_pnl": -117.28620565108338,
           "funding_rate": 0.0
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04337,
-          "pnl_pct": -3.0601951982563302,
-          "unrealized_pnl": -5.339505247377607,
+          "mark_price": 0.03892,
+          "pnl_pct": -13.006751144019749,
+          "unrealized_pnl": -22.69450524737759,
           "funding_rate": 0.005
         }
       ],
@@ -134,32 +134,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2067.4020369130017
+          "usd_val": 2116.731928100321
         },
         {
           "coin": "USDT",
-          "amount": 1976.6744788495657,
-          "usd_val": 1974.9943055425435
+          "amount": 1957.3768509695658,
+          "usd_val": 1956.2611461645133
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1094.138910213515
+          "usd_val": 1085.527410264305
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1053.1724264710092
+          "usd_val": 1076.6064469245725
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 433.158293591865
+          "usd_val": 437.239031187355
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.618377000000001
+          "usd_val": 4.880115
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04254,
-          "pnl_pct": -56.0028039828189,
-          "unrealized_pnl": -527.4013233038363,
-          "funding_rate": 0.005
+          "mark_price": 0.04256,
+          "pnl_pct": -55.982118888311525,
+          "unrealized_pnl": -527.2065233038363,
+          "funding_rate": -0.00792384942657
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1952.9483623983883,
-          "usd_val": 1951.3274152575977
+          "amount": 1953.1223626283884,
+          "usd_val": 1951.9700204344376
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.86824427652
+          "usd_val": 28.13078800204
         }
       ]
     }
