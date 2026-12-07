@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-08 00:50:51",
+  "updated_at": "2026-12-08 04:51:00",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0000%",
-      "ETH": "-0.0022%"
+      "BTC": "-0.0042%",
+      "ETH": "-0.0014%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -9.333333333333343,
-      "current_price": 1.9176
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": -7.983193277310933,
-      "current_price": 0.0219
-    },
-    {
       "symbol": "H",
-      "change_pct": 7.6794258373205775,
-      "current_price": 0.004501
+      "change_pct": 8.27102803738318,
+      "current_price": 0.004634
     },
     {
-      "symbol": "LIT",
-      "change_pct": -6.971909297490687,
-      "current_price": 1.9241
+      "symbol": "APE",
+      "change_pct": 6.759776536312845,
+      "current_price": 0.03822
     },
     {
-      "symbol": "ACU",
-      "change_pct": -5.572065378900451,
-      "current_price": 0.08897
+      "symbol": "BTW",
+      "change_pct": 2.938074431218913,
+      "current_price": 2.0496
     },
     {
       "symbol": "W",
-      "change_pct": -5.322198678798458,
-      "current_price": 0.007596
+      "change_pct": -2.713686418458319,
+      "current_price": 0.007421
     },
     {
-      "symbol": "MSTR",
-      "change_pct": -4.01422011553845,
-      "current_price": 64.8
+      "symbol": "SNX",
+      "change_pct": 2.5618374558303887,
+      "current_price": 0.1161
     },
     {
-      "symbol": "FLOKI",
-      "change_pct": -3.5052910052910056,
-      "current_price": 1.459e-05
+      "symbol": "SYRUP",
+      "change_pct": 2.4057615691081855,
+      "current_price": 0.06683
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 2.402196293754296,
+      "current_price": 0.001492
     },
     {
       "symbol": "APT",
-      "change_pct": -3.361574200601251,
-      "current_price": 0.3536
+      "change_pct": 2.0501138952163966,
+      "current_price": 0.3584
     },
     {
-      "symbol": "VANA",
-      "change_pct": -3.275367212561216,
-      "current_price": 0.5729
+      "symbol": "EDGE",
+      "change_pct": 1.9920318725099435,
+      "current_price": 0.1536
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 1.902908422532163,
+      "current_price": 0.09425
     }
   ],
   "news": [
     {
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "title_ko": "CZ, 명확한 양자 보안 기한을 촉구하며 단기적 혼란에 대해 경고",
+      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-07 18:29 (한국시간 03:29)"
+    },
+    {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "title_ko": "스페이스X 합병 협상 결렬 후 테슬라 주가가 하락하면서 비트코인이 5만 달러 아래에서 등락을 거듭하고 있습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-07 17:17 (한국시간 02:17)"
+    },
+    {
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "title_ko": "NYSE 모회사 ICE, USDC를 암호화폐 선물 담보로 허용 예정",
+      "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-07 16:52 (한국시간 01:52)"
+    },
+    {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-07 14:10 (한국시간 23:10)"
     },
     {
       "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-      "title_ko": "영국, 프로젝트 아테나(Project Athena)에 따라 디지털 증권 샌드박스를 2032년까지 연장",
+      "title_ko": "영국, Project Athena에 따라 디지털 증권 샌드박스를 2032년까지 연장",
       "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-07 13:51 (한국시간 22:51)"
-    },
-    {
-      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "title_ko": "240억 달러의 미실현 손실에도 불구하고 전략은 500 비트코인을 구매합니다.",
-      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-07 13:29 (한국시간 22:29)"
-    },
-    {
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "title_ko": "비트코인의 AI 보안 위험은 양자 위협보다 예측하기가 더 어렵습니다.",
-      "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-07 13:08 (한국시간 22:08)"
-    },
-    {
-      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-      "title_ko": "초기 채굴자가 7억 1400만 달러를 이동함에 따라 양자 노출 비트코인 ​​공급량이 3.7% 감소했습니다.",
-      "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-07 11:38 (한국시간 20:38)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04249,
-          "pnl_pct": -60.104647126918756,
-          "unrealized_pnl": -599.1676000000002,
+          "mark_price": 0.04434,
+          "pnl_pct": -58.367617171277416,
+          "unrealized_pnl": -581.8516000000002,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.172,
-          "pnl_pct": -84.02806717356964,
-          "unrealized_pnl": -124.98620565108341,
+          "mark_price": 4.089,
+          "pnl_pct": -88.3247283491673,
+          "unrealized_pnl": -131.37720565108336,
           "funding_rate": 0.0
         },
         {
@@ -124,9 +124,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.0409,
-          "pnl_pct": -8.58109254343288,
-          "unrealized_pnl": -14.972505247377606,
+          "mark_price": 0.03919,
+          "pnl_pct": -12.40325224393971,
+          "unrealized_pnl": -21.64150524737759,
           "funding_rate": 0.005
         }
       ],
@@ -134,32 +134,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2091.7244138178607
+          "usd_val": 2078.0216662658277
         },
         {
           "coin": "USDT",
-          "amount": 1256.6430680238186,
-          "usd_val": 1256.1152779352487
+          "amount": 1260.9492770138186,
+          "usd_val": 1260.3566308536222
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1084.570576936615
+          "usd_val": 1077.872743642785
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1077.2856938942411
+          "usd_val": 1063.700754500871
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 441.799855558785
+          "usd_val": 439.27939998510004
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.358637
+          "usd_val": 4.8141810000000005
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04249,
-          "pnl_pct": -56.054516719087324,
-          "unrealized_pnl": -527.8883233038363,
+          "mark_price": 0.04434,
+          "pnl_pct": -54.14114547715538,
+          "unrealized_pnl": -509.86932330383627,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1952.450818197237,
-          "usd_val": 1951.611264345412
+          "amount": 1970.449159657237,
+          "usd_val": 1969.5033440606014
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.424219224679998
+          "usd_val": 28.2620598648
         }
       ]
     }
