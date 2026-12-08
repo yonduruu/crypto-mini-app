@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-09 04:50:57",
+  "updated_at": "2026-12-09 08:50:58",
   "market": {
     "fear_greed": {
       "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0008%",
-      "ETH": "+0.0066%"
+      "BTC": "-0.0007%",
+      "ETH": "+0.0042%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -14.292369328239996,
-      "current_price": 1.8398
+      "change_pct": -8.46679638776631,
+      "current_price": 1.8346
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 5.03718254525045,
+      "current_price": 0.07486
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 3.8899739583333344,
+      "current_price": 63.83
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 3.7087912087912094,
+      "current_price": 0.00151
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": 3.538341332738023,
+      "current_price": 1.8552
     },
     {
       "symbol": "APE",
-      "change_pct": -6.5789473684210495,
-      "current_price": 0.04047
-    },
-    {
-      "symbol": "H",
-      "change_pct": -6.574460022735887,
-      "current_price": 0.004931
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 3.7599737676248752,
-      "current_price": 0.09493
+      "change_pct": -2.5417574437182338,
+      "current_price": 0.04026
     },
     {
       "symbol": "W",
-      "change_pct": -3.230184581976118,
-      "current_price": 0.00713
+      "change_pct": -2.2907122032486495,
+      "current_price": 0.007038
     },
     {
-      "symbol": "LPT",
-      "change_pct": -3.0643513789581234,
-      "current_price": 0.949
+      "symbol": "MEME",
+      "change_pct": -2.171035213132125,
+      "current_price": 0.0003695
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -2.390599675850892,
-      "current_price": 0.002409
+      "symbol": "EDGE",
+      "change_pct": -1.8785222291797137,
+      "current_price": 0.1567
     },
     {
-      "symbol": "UNI",
-      "change_pct": -2.2939248802621677,
-      "current_price": 3.876
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -2.029583763329894,
-      "current_price": 0.002848
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 1.9165378670788258,
-      "current_price": 0.09891
+      "symbol": "WAL",
+      "change_pct": -1.727541954590324,
+      "current_price": 0.01991
     }
   ],
   "news": [
+    {
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "title_ko": "GameStop, 첫 구매 후 18개월도 안 되어 비트코인 보유량 모두 처분",
+      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-08 23:35 (한국시간 08:35)"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-08 22:34 (한국시간 07:34)"
+    },
+    {
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "title_ko": "Nexo, 자금 조달이 어려워짐에 따라 연말 이전에 두 건의 암호화폐 거래소 인수 거래를 추진",
+      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-08 21:19 (한국시간 06:19)"
+    },
     {
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
       "title_ko": "Tether, DeFi 영향력 확대를 위해 Ethena Labs 지분 투자 계획",
@@ -74,24 +92,6 @@
       "title_ko": "미국 노동부, 401(k) 플랜에 암호화폐 포함에 대한 새로운 기본 규칙 발표",
       "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-08 18:14 (한국시간 03:14)"
-    },
-    {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "title_ko": "트레이더들이 연준의 금리 정책에 대한 입장을 기다리는 가운데 비트코인이 47,000달러 부근에서 강세를 보이고 있습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-08 17:01 (한국시간 02:01)"
-    },
-    {
-      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-      "title_ko": "SEC, 암호화폐와 증권을 한 지붕 아래 두기 위한 브로커-딜러 개편안 제안",
-      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-08 16:18 (한국시간 01:18)"
-    },
-    {
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "title_ko": "양자 컴퓨터가 서명을 위조할 수 있다면 비트코인은 이전 키를 인정해야 할까요?",
-      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-08 15:43 (한국시간 00:43)"
     }
   ],
   "accounts": [
@@ -104,29 +104,29 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.08787,
-          "mark_price": 0.05117,
-          "pnl_pct": 125.29873677022879,
-          "unrealized_pnl": 93.95200000000001,
-          "funding_rate": 0.00125
+          "mark_price": 0.05109,
+          "pnl_pct": 125.57186753158074,
+          "unrealized_pnl": 94.1568,
+          "funding_rate": 0.008259216002900001
         },
         {
           "symbol": "EDEN/USDT:USDT",
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.0659520079879814,
-          "mark_price": 0.08272,
-          "pnl_pct": -76.27360799268288,
-          "unrealized_pnl": -109.17639599025313,
-          "funding_rate": -0.0026297197394399997
+          "mark_price": 0.08289,
+          "pnl_pct": -77.04689756423456,
+          "unrealized_pnl": -110.28326599025316,
+          "funding_rate": -0.014824780394439999
         },
         {
           "symbol": "AT/USDT:USDT",
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04391,
-          "pnl_pct": -58.77135926907513,
-          "unrealized_pnl": -585.8764000000002,
+          "mark_price": 0.04374,
+          "pnl_pct": -58.93097823797191,
+          "unrealized_pnl": -587.4676000000002,
           "funding_rate": 0.005
         },
         {
@@ -134,9 +134,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.98,
-          "pnl_pct": -93.9673315797716,
-          "unrealized_pnl": -139.7702056510834,
+          "mark_price": 3.951,
+          "pnl_pct": -95.46857464112502,
+          "unrealized_pnl": -142.0032056510834,
           "funding_rate": 0.0
         },
         {
@@ -144,42 +144,42 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04385,
-          "pnl_pct": -1.98730826478073,
-          "unrealized_pnl": -3.4675052473776025,
-          "funding_rate": 0.01040210068824
+          "mark_price": 0.04383,
+          "pnl_pct": -2.03201188700888,
+          "unrealized_pnl": -3.545505247377599,
+          "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2191.7544709477024
+          "usd_val": 2168.802368798047
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1239.9653431298468
+          "usd_val": 1259.493693507816
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1081.700076953545
+          "usd_val": 1074.52382699587
         },
         {
           "coin": "USDT",
-          "amount": 1030.225343645708,
-          "usd_val": 1029.3908611173551
+          "amount": 1025.678255840721,
+          "usd_val": 1024.796172540698
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 452.841851405405
+          "usd_val": 452.36176462946503
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 5.371623
+          "usd_val": 5.30469
         }
       ]
     },
@@ -192,22 +192,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04391,
-          "pnl_pct": -54.58587500906389,
-          "unrealized_pnl": -514.0575233038362,
+          "mark_price": 0.04374,
+          "pnl_pct": -54.76169831237655,
+          "unrealized_pnl": -515.7133233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1966.1323965272372,
-          "usd_val": 1964.598813257946
+          "amount": 1964.4551685272372,
+          "usd_val": 1962.8050261856745
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.13463165844
+          "usd_val": 29.10374416132
         }
       ]
     }
