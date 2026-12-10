@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-10 08:51:02",
+  "updated_at": "2026-12-10 12:50:59",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0035%",
-      "ETH": "-0.0045%"
+      "BTC": "-0.0029%",
+      "ETH": "-0.0019%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "OL",
-      "change_pct": 13.809523809523808,
-      "current_price": 0.001912
+      "symbol": "BTW",
+      "change_pct": 7.6385919908792745,
+      "current_price": 2.2659
     },
     {
-      "symbol": "KITE",
-      "change_pct": 5.299913900315702,
-      "current_price": 0.11007
+      "symbol": "OL",
+      "change_pct": -7.5206210577389605,
+      "current_price": 0.001906
     },
     {
       "symbol": "LIT",
-      "change_pct": 4.99333155508135,
-      "current_price": 1.9681
+      "change_pct": 6.412294647588765,
+      "current_price": 2.008
     },
     {
       "symbol": "APE",
-      "change_pct": 4.612343509773771,
-      "current_price": 0.04763
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 4.126074498567343,
-      "current_price": 0.1817
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 3.529723991507444,
-      "current_price": 0.07802
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": 3.433070866141743,
-      "current_price": 65.68
+      "change_pct": -5.233990147783245,
+      "current_price": 0.04617
     },
     {
       "symbol": "MEME",
-      "change_pct": 3.192992370726195,
-      "current_price": 0.0003652
+      "change_pct": 4.367176634214188,
+      "current_price": 0.0003752
     },
     {
-      "symbol": "SKHYNIX",
-      "change_pct": 2.2263642953298124,
-      "current_price": 987.2
+      "symbol": "MSTR",
+      "change_pct": -3.478260869565234,
+      "current_price": 67.71
     },
     {
-      "symbol": "PURR",
-      "change_pct": 2.0219891318084184,
-      "current_price": 8.073
+      "symbol": "KITE",
+      "change_pct": 2.965357967667441,
+      "current_price": 0.11146
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 2.406876790830951,
+      "current_price": 0.1787
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -2.1213125621478346,
+      "current_price": 0.5906
+    },
+    {
+      "symbol": "ZHONGJI",
+      "change_pct": 2.107873527588344,
+      "current_price": 65.88
     }
   ],
   "news": [
+    {
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "title_ko": "홍콩, 암호화폐 세금 감면안 통과... 펀드 및 패밀리 오피스 유치에 나서",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 03:03 (한국시간 12:03)"
+    },
+    {
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "title_ko": "앤트로픽의 타원곡선 공격은 '수억에서 수십억 달러'의 비용을 초래할 수 있습니다.",
+      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 01:03 (한국시간 10:03)"
+    },
     {
       "title": "Broadridge pilots stock tokenization for employee shareholders",
       "title_ko": "Broadridge, 임직원 주주를 위한 주식 토큰화 시범 운영",
@@ -80,18 +92,6 @@
       "title_ko": "인플레이션 전망이 완화 조짐을 보임에 따라 워시 연준 이사가 매파적 입장을 고수하다",
       "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-09 22:23 (한국시간 07:23)"
-    },
-    {
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "title_ko": "사이퍼펑크, 역주식 분할로 주가 부양에 나서다",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-09 21:19 (한국시간 06:19)"
-    },
-    {
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "title_ko": "러미스 의원은 미국 규제 당국이 중단된 CLARITY 법안을 규제 청사진으로 활용할 수 있다고 말합니다.",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-09 20:54 (한국시간 05:54)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04302,
-          "pnl_pct": -59.607011518005294,
-          "unrealized_pnl": -594.2068000000002,
+          "mark_price": 0.0437,
+          "pnl_pct": -58.968535642418196,
+          "unrealized_pnl": -587.8420000000002,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.199,
-          "pnl_pct": -82.63035811644745,
-          "unrealized_pnl": -122.9072056510834,
+          "mark_price": 4.046,
+          "pnl_pct": -90.55070944013966,
+          "unrealized_pnl": -134.68820565108336,
           "funding_rate": 0.0
         },
         {
@@ -124,42 +124,42 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04484,
-          "pnl_pct": 0.2255210355127,
-          "unrealized_pnl": 0.3934947526223892,
-          "funding_rate": 0.005
+          "mark_price": 0.0448,
+          "pnl_pct": 0.1361137910564,
+          "unrealized_pnl": 0.2374947526223956,
+          "funding_rate": 0.014668784256120001
         }
       ],
       "spot": [
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2140.3691676275785
+          "usd_val": 2135.230637295566
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1229.0973916151509
+          "usd_val": 1229.267203357568
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1075.959076987405
+          "usd_val": 1065.91232704666
         },
         {
           "coin": "USDT",
-          "amount": 745.6681288976861,
-          "usd_val": 745.5339086344845
+          "amount": 740.012491127686,
+          "usd_val": 739.6202845073883
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 454.042068345255
+          "usd_val": 451.04152599563
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 5.303691000000001
+          "usd_val": 5.016978000000001
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04303,
-          "pnl_pct": -55.49601916738827,
-          "unrealized_pnl": -522.6287233038363,
+          "mark_price": 0.0437,
+          "pnl_pct": -54.803068501391294,
+          "unrealized_pnl": -516.1029233038362,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1957.411375847237,
-          "usd_val": 1957.078615913343
+          "amount": 1963.9162397172372,
+          "usd_val": 1962.9146424349815
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.21185040124
+          "usd_val": 29.01880354424
         }
       ]
     }
