@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-11 00:51:07",
+  "updated_at": "2026-12-11 04:50:56",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0006%",
-      "ETH": "+0.0000%"
+      "BTC": "+0.0043%",
+      "ETH": "+0.0031%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "APE",
-      "change_pct": 10.776480229461177,
-      "current_price": 0.05407
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": 5.6249468943835526,
-      "current_price": 2.4862
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": -4.940458616277935,
-      "current_price": 0.09659
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -4.208843899840171,
-      "current_price": 0.0003596
-    },
-    {
       "symbol": "OL",
-      "change_pct": 4.120719674985496,
-      "current_price": 0.001794
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 3.267404373965325,
-      "current_price": 0.11852
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -2.6333027643128495,
-      "current_price": 0.07432
+      "change_pct": -8.646827624929818,
+      "current_price": 0.001627
     },
     {
       "symbol": "PURR",
-      "change_pct": -2.345471037968123,
-      "current_price": 7.536
+      "change_pct": -7.156525066972838,
+      "current_price": 7.278
     },
     {
-      "symbol": "EDGE",
-      "change_pct": -2.2413793103448203,
-      "current_price": 0.1701
+      "symbol": "KITE",
+      "change_pct": 6.888361045130645,
+      "current_price": 0.1215
     },
     {
-      "symbol": "XLM",
-      "change_pct": -1.4881942135018291,
-      "current_price": 0.11849
+      "symbol": "H",
+      "change_pct": 6.014296278037967,
+      "current_price": 0.004301
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": 6.006617459913461,
+      "current_price": 2.499
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -5.347119645494837,
+      "current_price": 64.08
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -3.5986581274778913,
+      "current_price": 0.09483
+    },
+    {
+      "symbol": "SKHYNIX",
+      "change_pct": -2.8840125391849556,
+      "current_price": 929.4
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": -2.628434886499406,
+      "current_price": 0.002445
+    },
+    {
+      "symbol": "NEO",
+      "change_pct": -2.508960573476697,
+      "current_price": 1.36
     }
   ],
   "news": [
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 13:30 (한국시간 22:30)"
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "title_ko": "AmericanFortress, 사각지대가 있는 비트코인용 무료 양자 보안 솔루션 홍보",
+      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 19:01 (한국시간 04:01)"
     },
     {
-      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-      "title_ko": "이더리움 재단, 2027년 2분기 첫 커널 자금 지원 검토 예정",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 13:20 (한국시간 22:20)"
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "title_ko": "나스닥, 2027년 주식 거래소 계획과 함께 토큰화 추진 가속화",
+      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 17:56 (한국시간 02:56)"
     },
     {
-      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
-      "title_ko": "Dolomite의 USD1 풀에는 인출 가능한 금액이 1센트 미만입니다.",
-      "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 12:49 (한국시간 21:49)"
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "title_ko": "미국 인플레이션율 3.7% 유지, 침체된 암호화폐 시장에 거의 영향 미치지 못해",
+      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 17:30 (한국시간 02:30)"
     },
     {
-      "title": "US bill targets anonymous access to foreign AI hacking tools",
-      "title_ko": "미국 법안, 외국 AI 해킹 도구에 대한 익명 액세스에 초점",
-      "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 12:06 (한국시간 21:06)"
+      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+      "title_ko": "미국 인플레이션 지표와 연준 전망이 시장에 부담을 주면서 비트코인이 47,000달러로 하락했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 16:45 (한국시간 01:45)"
     },
     {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "title_ko": "'매파적' 연준 회의가 주식 선물에 영향을 미치면서 비트코인이 5만 달러를 하락했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 11:34 (한국시간 20:34)"
+      "title": "Aptos Labs names new CTO to lead post-quantum push",
+      "title_ko": "Aptos Labs, 양자 후 시대 도약을 이끌 새로운 CTO 임명",
+      "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-10 16:30 (한국시간 01:30)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04175,
-          "pnl_pct": -60.79945910917528,
-          "unrealized_pnl": -606.0940000000003,
+          "mark_price": 0.04179,
+          "pnl_pct": -60.76190170472899,
+          "unrealized_pnl": -605.7196000000001,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.154,
-          "pnl_pct": -84.95987321165104,
-          "unrealized_pnl": -126.37220565108339,
+          "mark_price": 4.07,
+          "pnl_pct": -89.3083013893644,
+          "unrealized_pnl": -132.84020565108338,
           "funding_rate": 0.0
         },
         {
@@ -124,42 +124,42 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.04451,
-          "pnl_pct": -0.51208873125177,
-          "unrealized_pnl": -0.893505247377599,
-          "funding_rate": 0.005
+          "mark_price": 0.05189,
+          "pnl_pct": 15.98354787093563,
+          "unrealized_pnl": 27.888494752622393,
+          "funding_rate": 0.007392032417139999
         }
       ],
       "spot": [
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2124.953576631541
+          "usd_val": 2136.94348073957
         },
         {
           "coin": "NMR",
           "amount": 169.811742417125,
-          "usd_val": 1317.2296859296387
+          "usd_val": 1272.9088211587691
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1038.16416054365
+          "usd_val": 1033.858410569045
         },
         {
           "coin": "USDT",
-          "amount": 728.7723489734253,
-          "usd_val": 728.2330574351851
+          "amount": 751.4325016634255,
+          "usd_val": 750.7562124119283
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 447.80094025803504
+          "usd_val": 445.880593154275
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.599396
+          "usd_val": 4.610385
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04175,
-          "pnl_pct": -56.81986521586011,
-          "unrealized_pnl": -535.0959233038362,
+          "mark_price": 0.04179,
+          "pnl_pct": -56.778495026845356,
+          "unrealized_pnl": -534.7063233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1944.8599053672374,
-          "usd_val": 1943.4207090372656
+          "amount": 1945.2291633772375,
+          "usd_val": 1943.478457130198
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.81031293868
+          "usd_val": 28.6867629502
         }
       ]
     }
