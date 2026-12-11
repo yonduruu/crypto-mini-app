@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-11 20:50:56",
+  "updated_at": "2026-12-12 00:51:04",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0040%",
-      "ETH": "+0.0003%"
+      "BTC": "+0.0002%",
+      "ETH": "+0.0007%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": 18.422746153396126,
-      "current_price": 4.0484
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 7.585539057456417,
-      "current_price": 0.06666
-    },
-    {
-      "symbol": "H",
-      "change_pct": 6.791676194831912,
-      "current_price": 0.00467
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": 4.843674064474327,
-      "current_price": 64.72
-    },
-    {
-      "symbol": "PI",
-      "change_pct": 4.6765554182117866,
-      "current_price": 0.05081
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 4.353393085787446,
-      "current_price": 0.00163
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -4.0311370586600015,
-      "current_price": 0.0003452
-    },
-    {
       "symbol": "KITE",
-      "change_pct": -4.030955013181388,
-      "current_price": 0.11285
+      "change_pct": -20.688777674102973,
+      "current_price": 0.0935
     },
     {
       "symbol": "ZKP",
-      "change_pct": 3.828623518687331,
-      "current_price": 0.02278
+      "change_pct": 7.2183908045977105,
+      "current_price": 0.02332
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 5.848696757787671,
+      "current_price": 0.001665
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": -4.060937210594569,
+      "current_price": 4.1438
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -3.925195232223596,
+      "current_price": 0.0935
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -3.3267696134314453,
+      "current_price": 1.8656
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -2.9195011337868375,
+      "current_price": 0.0685
+    },
+    {
+      "symbol": "APE",
+      "change_pct": 2.8826634185952185,
+      "current_price": 0.05068
+    },
+    {
+      "symbol": "PI",
+      "change_pct": 2.73134936812067,
+      "current_price": 0.0504
     },
     {
       "symbol": "SKHYNIX",
-      "change_pct": 3.2660467226128453,
-      "current_price": 910.6
+      "change_pct": 2.6879891119428296,
+      "current_price": 905.4
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 13:38 (한국시간 22:38)"
+    },
+    {
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "title_ko": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 13:15 (한국시간 22:15)"
+    },
+    {
+      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+      "title_ko": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+      "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 12:41 (한국시간 21:41)"
+    },
+    {
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "title_ko": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 11:52 (한국시간 20:52)"
+    },
+    {
       "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "title_ko": "THORChain 제안은 노드에 불법 자금을 거부할 수 있는 방법을 제공합니다.",
+      "title_ko": "THORChain proposal offers nodes a way to turn away illicit funds",
       "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-11 11:08 (한국시간 20:08)"
-    },
-    {
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "title_ko": "Blockchain.com, 나이지리아 SEC에 등록된 최초의 암호화폐 거래소 중 하나",
-      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 10:02 (한국시간 19:02)"
-    },
-    {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "title_ko": "워싱턴주 판사가 코인베이스 스테이킹은 증권이 아니라고 판결",
-      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 09:14 (한국시간 18:14)"
-    },
-    {
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "title_ko": "AI 자금 조달 우려로 아시아 증시가 타격을 받으면서 비트코인 하락세가 확대됨",
-      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 07:58 (한국시간 16:58)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 06:00 (한국시간 15:00)"
     }
   ],
   "accounts": [
@@ -100,56 +100,66 @@
       "status": "SUCCESS",
       "positions": [
         {
+          "symbol": "TRUST/USDT:USDT",
+          "side": "SHORT",
+          "leverage": "3",
+          "entry_price": 0.08488,
+          "mark_price": 0.07729,
+          "pnl_pct": 26.826107445805842,
+          "unrealized_pnl": 26.7927,
+          "funding_rate": 0.005
+        },
+        {
           "symbol": "AT/USDT:USDT",
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.14562,
-          "pnl_pct": 36.72773088675196,
-          "unrealized_pnl": 91.53229999999995,
-          "funding_rate": -0.09461699394431
+          "mark_price": 0.14921,
+          "pnl_pct": 40.09850793580732,
+          "unrealized_pnl": 49.966449999999995,
+          "funding_rate": -0.10315545913459001
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.129,
-          "pnl_pct": -86.25404826454195,
-          "unrealized_pnl": -128.29720565108343,
+          "mark_price": 4.126,
+          "pnl_pct": -86.40934927088881,
+          "unrealized_pnl": -128.52820565108337,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
-          "coin": "SATS",
-          "amount": 342568688800.8288,
-          "usd_val": 2182.5051163500802
+          "coin": "USDT",
+          "amount": 2207.0152806136093,
+          "usd_val": 2205.5586505284045
         },
         {
-          "coin": "USDT",
-          "amount": 2156.8786008365805,
-          "usd_val": 2155.196235527928
+          "coin": "SATS",
+          "amount": 342568688800.8288,
+          "usd_val": 2129.064400897151
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1001.326077427585
+          "usd_val": 1018.0706606621601
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 673.812995566304
+          "usd_val": 668.1243021813566
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 447.080810094125
+          "usd_val": 450.32139583172005
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.410584999999999
+          "usd_val": 4.2747209999999995
         }
       ]
     },
@@ -161,12 +171,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.2451980454002
+          "usd_val": 2366.4820072764046
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.77170356728
+          "usd_val": 28.97247229856
         }
       ]
     }
