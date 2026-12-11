@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-12 04:50:57",
+  "updated_at": "2026-12-12 08:50:59",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0035%",
-      "ETH": "-0.0020%"
+      "BTC": "-0.0060%",
+      "ETH": "+0.0016%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "KITE",
-      "change_pct": -14.353444268848186,
-      "current_price": 0.09213
+      "symbol": "BTW",
+      "change_pct": 6.147423664122133,
+      "current_price": 4.4497
     },
     {
-      "symbol": "APE",
-      "change_pct": 6.24873609706775,
-      "current_price": 0.05254
+      "symbol": "PI",
+      "change_pct": 5.77380952380953,
+      "current_price": 0.05331
     },
     {
       "symbol": "LIT",
-      "change_pct": -5.839979418574734,
-      "current_price": 1.83
+      "change_pct": 3.1526336024605985,
+      "current_price": 1.8781
     },
     {
-      "symbol": "BTW",
-      "change_pct": 5.652992469282582,
-      "current_price": 4.265
+      "symbol": "ACU",
+      "change_pct": 3.060573857598293,
+      "current_price": 0.09698
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 2.902843601895727,
+      "current_price": 0.1737
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": 2.2206303724928396,
+      "current_price": 1.427e-05
     },
     {
       "symbol": "SYRUP",
-      "change_pct": -5.310237114865834,
-      "current_price": 0.06669
+      "change_pct": -2.1957248800348954,
+      "current_price": 0.06726
     },
     {
-      "symbol": "MSTR",
-      "change_pct": -5.224578914535248,
-      "current_price": 60.77
+      "symbol": "MEME",
+      "change_pct": 2.1282798833819285,
+      "current_price": 0.0003503
     },
     {
       "symbol": "ZKP",
-      "change_pct": 5.006645990252544,
-      "current_price": 0.0237
+      "change_pct": -1.8852115626309136,
+      "current_price": 0.02342
     },
     {
-      "symbol": "H",
-      "change_pct": 3.1125827814569456,
-      "current_price": 0.004671
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": -2.3133543638275493,
-      "current_price": 0.06503
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": 2.115702479338849,
-      "current_price": 0.6178
+      "symbol": "XLM",
+      "change_pct": 1.7873321802157907,
+      "current_price": 0.12358
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 21:57 (한국시간 06:57)"
+    },
+    {
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "title_ko": "미국 의원, CFTC의 예측 시장 프레임워크 차단 움직임",
+      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 21:52 (한국시간 06:52)"
+    },
+    {
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "title_ko": "Mesh, Aurex 인수를 통해 브라질로 진출하여 Pix 결제 네트워크 활용",
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 21:32 (한국시간 06:32)"
+    },
+    {
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "title_ko": "Ledger, 개인 키 취약점으로 인해 영향을 받는 앱 7개 추가 발견",
+      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 19:59 (한국시간 04:59)"
+    },
     {
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
       "title_ko": "유가가 하락하고 기술주가 반등하면서 비트코인이 45,000달러를 바라보고 있습니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-11 17:43 (한국시간 02:43)"
-    },
-    {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "title_ko": "골드만삭스, 인수합병으로 인한 전략 변경으로 비트코인 소득 ETF 폐기",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 17:05 (한국시간 02:05)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 13:38 (한국시간 22:38)"
-    },
-    {
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "title_ko": "암호화폐 거래량이 거의 절반으로 감소하면서 Robinhood 이벤트 계약이 117% 증가했습니다.",
-      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 13:15 (한국시간 22:15)"
-    },
-    {
-      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "title_ko": "Zcash 테스트넷, 양자 내성 주소 추가 및 Sapling 예치금 동결",
-      "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 12:41 (한국시간 21:41)"
     }
   ],
   "accounts": [
@@ -104,62 +104,62 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.08488,
-          "mark_price": 0.08063,
-          "pnl_pct": 15.021206409048071,
-          "unrealized_pnl": 15.002500000000014,
-          "funding_rate": 0.005
+          "mark_price": 0.08228,
+          "pnl_pct": 9.18944392082938,
+          "unrealized_pnl": 9.177999999999969,
+          "funding_rate": 0.01806875452163
         },
         {
           "symbol": "AT/USDT:USDT",
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.1496,
-          "pnl_pct": 40.46469262915873,
-          "unrealized_pnl": 50.42274999999999,
-          "funding_rate": -0.0079489403841
+          "mark_price": 0.15499,
+          "pnl_pct": 45.52555287829752,
+          "unrealized_pnl": 56.729049999999965,
+          "funding_rate": 0.00249156866302
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.022,
-          "pnl_pct": -91.7931174909149,
-          "unrealized_pnl": -136.53620565108338,
+          "mark_price": 4.01,
+          "pnl_pct": -92.41432151630252,
+          "unrealized_pnl": -137.4602056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
-          "coin": "USDT",
-          "amount": 2187.9432534537923,
-          "usd_val": 2186.1053811208913
-        },
-        {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2147.9056787811965
+          "usd_val": 2187.301077993292
+        },
+        {
+          "coin": "USDT",
+          "amount": 2187.4435088212867,
+          "usd_val": 2185.8466750598473
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1030.031077258285
+          "usd_val": 1028.117410602905
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 670.3318548382018
+          "usd_val": 689.0111465499693
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 451.52161277157006
+          "usd_val": 456.68254561292497
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.203792
+          "usd_val": 4.204791
         }
       ]
     },
@@ -171,12 +171,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1031125067975
+          "usd_val": 2366.3636026609024
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.049691041360003
+          "usd_val": 29.381731635399998
         }
       ]
     }
