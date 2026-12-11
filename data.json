@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-11 16:50:57",
+  "updated_at": "2026-12-11 20:50:56",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0007%",
-      "ETH": "+0.0002%"
+      "BTC": "-0.0040%",
+      "ETH": "+0.0003%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": 36.13975625585923,
-      "current_price": 3.7757
+      "change_pct": 18.422746153396126,
+      "current_price": 4.0484
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 7.585539057456417,
+      "current_price": 0.06666
     },
     {
       "symbol": "H",
-      "change_pct": 6.257296287648844,
-      "current_price": 0.004551
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -6.207918125504986,
-      "current_price": 0.06965
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -5.171411969785003,
-      "current_price": 0.1632
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -4.539951573849878,
-      "current_price": 0.001577
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -4.118226600985224,
-      "current_price": 0.04866
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -3.8855936463255323,
-      "current_price": 1.9121
+      "change_pct": 6.791676194831912,
+      "current_price": 0.00467
     },
     {
       "symbol": "ZHONGJI",
-      "change_pct": 3.7602627257799655,
-      "current_price": 63.19
+      "change_pct": 4.843674064474327,
+      "current_price": 64.72
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -3.0112923462986205,
-      "current_price": 0.002319
+      "symbol": "PI",
+      "change_pct": 4.6765554182117866,
+      "current_price": 0.05081
     },
     {
-      "symbol": "W",
-      "change_pct": -2.9025955902874667,
-      "current_price": 0.006958
+      "symbol": "OL",
+      "change_pct": 4.353393085787446,
+      "current_price": 0.00163
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -4.0311370586600015,
+      "current_price": 0.0003452
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -4.030955013181388,
+      "current_price": 0.11285
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": 3.828623518687331,
+      "current_price": 0.02278
+    },
+    {
+      "symbol": "SKHYNIX",
+      "change_pct": 3.2660467226128453,
+      "current_price": 910.6
     }
   ],
   "news": [
+    {
+      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "title_ko": "THORChain 제안은 노드에 불법 자금을 거부할 수 있는 방법을 제공합니다.",
+      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 11:08 (한국시간 20:08)"
+    },
+    {
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "title_ko": "Blockchain.com, 나이지리아 SEC에 등록된 최초의 암호화폐 거래소 중 하나",
+      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 10:02 (한국시간 19:02)"
+    },
+    {
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "title_ko": "워싱턴주 판사가 코인베이스 스테이킹은 증권이 아니라고 판결",
+      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 09:14 (한국시간 18:14)"
+    },
+    {
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "title_ko": "AI 자금 조달 우려로 아시아 증시가 타격을 받으면서 비트코인 하락세가 확대됨",
+      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 07:58 (한국시간 16:58)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-11 06:00 (한국시간 15:00)"
-    },
-    {
-      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-      "title_ko": "앤트로픽, AI가 스스로 배포되는 것을 막지 못할 수 있다고 경고",
-      "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 03:51 (한국시간 12:51)"
-    },
-    {
-      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "title_ko": "Tezos 공동 창립자, 양자 컴퓨팅 시대에 대비한 업그레이드에서 긴급 '복구 키'를 제안하다",
-      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 02:43 (한국시간 11:43)"
-    },
-    {
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "title_ko": "3배 레버리지 비트코인 ETF, 거래 첫날 16.5% 하락",
-      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 00:55 (한국시간 09:55)"
-    },
-    {
-      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-      "title_ko": "비트코인 Taproot 결함으로 인해 Ledger 사용자에게 장치 업데이트 권고",
-      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 00:11 (한국시간 09:11)"
     }
   ],
   "accounts": [
@@ -104,19 +104,19 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.11331,
-          "pnl_pct": 6.3907374452538495,
-          "unrealized_pnl": 63.707599999999786,
-          "funding_rate": -0.0325131848344
+          "mark_price": 0.14562,
+          "pnl_pct": 36.72773088675196,
+          "unrealized_pnl": 91.53229999999995,
+          "funding_rate": -0.09461699394431
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.024,
-          "pnl_pct": -91.68958348668362,
-          "unrealized_pnl": -136.38220565108338,
+          "mark_price": 4.129,
+          "pnl_pct": -86.25404826454195,
+          "unrealized_pnl": -128.29720565108343,
           "funding_rate": 0.0
         }
       ],
@@ -124,32 +124,32 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2123.583301876338
+          "usd_val": 2182.5051163500802
         },
         {
           "coin": "USDT",
-          "amount": 2055.925923576236,
-          "usd_val": 2054.0550309857817
+          "amount": 2156.8786008365805,
+          "usd_val": 2155.196235527928
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 981.2325775460951
+          "usd_val": 1001.326077427585
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 669.8224196096992
+          "usd_val": 673.812995566304
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 457.882762552775
+          "usd_val": 447.080810094125
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.560435
+          "usd_val": 4.410584999999999
         }
       ]
     },
@@ -161,12 +161,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.9136651219933
+          "usd_val": 2366.2451980454002
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.458950378199997
+          "usd_val": 28.77170356728
         }
       ]
     }
