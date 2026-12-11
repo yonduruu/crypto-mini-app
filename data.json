@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-11 08:50:58",
+  "updated_at": "2026-12-11 12:50:55",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0022%",
-      "ETH": "+0.0043%"
+      "BTC": "+0.0072%",
+      "ETH": "-0.0001%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": 9.206425317669622,
-      "current_price": 2.733
+      "change_pct": 28.659562535053272,
+      "current_price": 3.2116
     },
     {
-      "symbol": "OL",
-      "change_pct": -8.62944162436549,
-      "current_price": 0.00162
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -5.398361876396128,
-      "current_price": 0.05082
-    },
-    {
-      "symbol": "PURR",
-      "change_pct": -4.88517191026152,
-      "current_price": 7.165
+      "symbol": "SYRUP",
+      "change_pct": -3.489464501409213,
+      "current_price": 0.07191
     },
     {
       "symbol": "SKHYNIX",
-      "change_pct": -3.817930447729446,
-      "current_price": 904.4
+      "change_pct": -3.2711808963035653,
+      "current_price": 887.1
     },
     {
-      "symbol": "SUI",
-      "change_pct": -3.7812288993923167,
-      "current_price": 0.57
+      "symbol": "LAYER",
+      "change_pct": -2.6853473438412063,
+      "current_price": 0.03334
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": -3.2509960159362534,
-      "current_price": 60.71
+      "symbol": "WAL",
+      "change_pct": -2.4261603375527536,
+      "current_price": 0.0185
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": -2.226027397260278,
+      "current_price": 0.1142
+    },
+    {
+      "symbol": "PURR",
+      "change_pct": -2.116182572614114,
+      "current_price": 7.077
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -2.1029792205624704,
+      "current_price": 0.11731
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -2.095866485542398,
+      "current_price": 0.05045
     },
     {
       "symbol": "UNI",
-      "change_pct": -3.191489361702133,
-      "current_price": 3.731
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -3.0906872712484623,
-      "current_price": 0.002383
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -2.808510638297862,
-      "current_price": 0.3426
+      "change_pct": -1.9072847682119223,
+      "current_price": 3.703
     }
   ],
   "news": [
+    {
+      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+      "title_ko": "Tezos 공동 창립자, 양자 컴퓨팅 시대에 대비한 업그레이드에서 긴급 '복구 키' 제안",
+      "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 02:43 (한국시간 11:43)"
+    },
+    {
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "title_ko": "3배 레버리지 비트코인 ETF, 거래 첫날 16.5% 하락",
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 00:55 (한국시간 09:55)"
+    },
+    {
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "title_ko": "비트코인 탭루트(Bitcoin Taproot)의 잠재적 보안 결함에 대해 Ledger 사용자가 경고",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-11 00:11 (한국시간 09:11)"
+    },
     {
       "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
       "title_ko": "홍콩의 양자 경고, 이미 7개의 블록체인이 PQAI: Asia Express",
@@ -74,24 +92,6 @@
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-10 21:51 (한국시간 06:51)"
-    },
-    {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "title_ko": "코인베이스, 비트코인 양자 보안 업그레이드 기한을 1월로 설정",
-      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 21:29 (한국시간 06:29)"
-    },
-    {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "title_ko": "미국 규제 당국, 민주당이 권한을 장악하기 전에 암호화폐 규제 추진",
-      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 21:14 (한국시간 06:14)"
-    },
-    {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "title_ko": "이더리움, 양자 위협에 대응하기 위해 대규모 검증인의 권한을 강화",
-      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-10 20:52 (한국시간 05:52)"
     }
   ],
   "accounts": [
@@ -104,9 +104,9 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.1065036324786325,
-          "mark_price": 0.04155,
-          "pnl_pct": -60.98724613140678,
-          "unrealized_pnl": -607.9660000000002,
+          "mark_price": 0.04061,
+          "pnl_pct": -61.86984513589482,
+          "unrealized_pnl": -616.7644000000003,
           "funding_rate": 0.005
         },
         {
@@ -114,9 +114,9 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.06,
-          "pnl_pct": -89.8259714105208,
-          "unrealized_pnl": -133.61020565108342,
+          "mark_price": 4.052,
+          "pnl_pct": -90.24010742744586,
+          "unrealized_pnl": -134.22620565108343,
           "funding_rate": 0.0
         },
         {
@@ -124,42 +124,42 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.044739103909584,
-          "mark_price": 0.0522,
-          "pnl_pct": 16.676454015471982,
-          "unrealized_pnl": 29.09749475262241,
-          "funding_rate": 0.00666399556056
+          "mark_price": 0.05404,
+          "pnl_pct": 20.789187260461787,
+          "unrealized_pnl": 36.27349475262239,
+          "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2096.5203754610725
+          "usd_val": 2103.029180548288
         },
         {
           "coin": "USDT",
-          "amount": 1383.9283802863595,
-          "usd_val": 1382.7382018793132
+          "amount": 1381.6941411862356,
+          "usd_val": 1380.4782503419917
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1014.721744015245
+          "usd_val": 997.9771607806699
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 629.661942429399
+          "usd_val": 652.5016218406056
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 439.639465067055
+          "usd_val": 443.60018096856004
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.48551
+          "usd_val": 4.4945010000000005
         }
       ]
     },
@@ -172,22 +172,22 @@
           "side": "LONG",
           "leverage": "1",
           "entry_price": 0.096687979805322,
-          "mark_price": 0.04155,
-          "pnl_pct": -57.02671616093383,
-          "unrealized_pnl": -537.0439233038363,
+          "mark_price": 0.04061,
+          "pnl_pct": -57.99891560278033,
+          "unrealized_pnl": -546.1995233038363,
           "funding_rate": 0.005
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 1942.871211647237,
-          "usd_val": 1941.2391998294534
+          "amount": 1933.6953524472372,
+          "usd_val": 1931.9743635835591
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.28522548764
+          "usd_val": 28.54004733888
         }
       ]
     }
