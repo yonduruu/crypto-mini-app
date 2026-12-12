@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-13 00:50:55",
+  "updated_at": "2026-12-13 04:50:57",
   "market": {
     "fear_greed": {
       "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0008%",
-      "ETH": "-0.0011%"
+      "BTC": "-0.0025%",
+      "ETH": "-0.0028%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": 28.527099087156937,
-      "current_price": 4.2662
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 5.2667766776677665,
-      "current_price": 0.07655
-    },
-    {
-      "symbol": "H",
-      "change_pct": -3.560703560703568,
-      "current_price": 0.004496
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 3.3921589347986796,
-      "current_price": 0.09784
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -3.150392017106206,
-      "current_price": 0.06794
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 3.0969291832045074,
-      "current_price": 1.9741
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -2.418379685610647,
-      "current_price": 0.002421
+      "change_pct": 5.204678362573081,
+      "current_price": 4.4975
     },
     {
       "symbol": "EDGE",
-      "change_pct": 2.328288707799769,
-      "current_price": 0.1758
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 1.9584212112081971,
-      "current_price": 0.3384
+      "change_pct": 4.596346493812612,
+      "current_price": 0.1775
     },
     {
       "symbol": "VANA",
-      "change_pct": 1.8536585365853602,
-      "current_price": 0.6264
+      "change_pct": 3.179237631792368,
+      "current_price": 0.6361
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": 2.92832167832168,
+      "current_price": 0.02355
+    },
+    {
+      "symbol": "H",
+      "change_pct": 2.6767330130404923,
+      "current_price": 0.004488
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 2.147388970229383,
+      "current_price": 0.06279
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -2.049180327868858,
+      "current_price": 0.001673
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": -2.0,
+      "current_price": 0.002401
+    },
+    {
+      "symbol": "PEPE",
+      "change_pct": -1.8865307254820372,
+      "current_price": 3.5365e-06
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": 1.4877789585547236,
+      "current_price": 0.0191
     }
   ],
   "news": [
@@ -71,19 +71,19 @@
     },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "title_ko": "코인베이스 CEO 암스트롱, \"암호화폐가 AI의 선호 통화가 될 것\"이라고 밝혀",
+      "title_ko": "코인베이스 CEO 암스트롱, \"암호화폐가 AI의 선호 통화가 될 것\"",
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-12 12:02 (한국시간 21:02)"
     },
     {
       "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "title_ko": "스카라무치, 비트코인 가격이 3만 달러대 초반까지 하락할 수 있다고 말해: 보고서",
+      "title_ko": "스카라무치, 비트코인 가격이 30,000달러대 초반까지 하락할 수 있다고 말해: 보고서",
       "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-12 09:13 (한국시간 18:13)"
     },
     {
       "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "title_ko": "유럽중앙은행(ECB), '크립토어질리티'로 보호되는 적응형 디지털 유로 고려 중이라고 보고서에 명시",
+      "title_ko": "유럽중앙은행(ECB), '크립토어질리티'로 보호되는 적응형 디지털 유로 고려 중이라고 보고서 밝혀",
       "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-12 06:44 (한국시간 15:44)"
     },
@@ -104,52 +104,52 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.0737,
-          "mark_price": 0.07386,
-          "pnl_pct": -0.65128900949794,
-          "unrealized_pnl": -1.9535999999999203,
-          "funding_rate": 0.01044331917219
+          "mark_price": 0.07686,
+          "pnl_pct": -12.86295793758479,
+          "unrealized_pnl": -38.583599999999954,
+          "funding_rate": 0.02092258165865
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.022,
-          "pnl_pct": -91.7931174909149,
-          "unrealized_pnl": -136.53620565108338,
+          "mark_price": 4.02,
+          "pnl_pct": -91.89665149514622,
+          "unrealized_pnl": -136.69020565108343,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2217.4815952235845,
-          "usd_val": 2216.528078137638
+          "amount": 2180.810785446987,
+          "usd_val": 2179.676763838555
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2123.240733187537
+          "usd_val": 2104.742023992292
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1002.7613274191201
+          "usd_val": 996.0634941252899
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 687.6526526072954
+          "usd_val": 682.3035827080165
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 455.84239375503006
+          "usd_val": 456.922589000895
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.930066
+          "usd_val": 3.9770190000000003
         }
       ]
     },
@@ -161,12 +161,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2367.0740303539164
+          "usd_val": 2366.8609020460126
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.327678515440002
+          "usd_val": 29.39717538396
         }
       ]
     }
