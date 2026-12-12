@@ -1,71 +1,77 @@
 {
-  "updated_at": "2026-12-12 16:50:59",
+  "updated_at": "2026-12-12 20:50:53",
   "market": {
     "fear_greed": {
       "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0012%",
-      "ETH": "-0.0021%"
+      "BTC": "-0.0017%",
+      "ETH": "-0.0018%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -24.873896595208077,
-      "current_price": 3.3362
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -15.141884222474467,
-      "current_price": 0.07476
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 4.5093632958801475,
-      "current_price": 0.06976
+      "change_pct": 42.76903587144952,
+      "current_price": 4.2825
     },
     {
       "symbol": "H",
-      "change_pct": 2.4753559693318787,
-      "current_price": 0.004678
+      "change_pct": -6.746884400515686,
+      "current_price": 0.00434
     },
     {
-      "symbol": "OL",
-      "change_pct": 2.1739130434782616,
-      "current_price": 0.001692
-    },
-    {
-      "symbol": "PI",
-      "change_pct": 1.8857356235996956,
-      "current_price": 0.05457
+      "symbol": "ATH",
+      "change_pct": -4.606946983546611,
+      "current_price": 0.002609
     },
     {
       "symbol": "KGEN",
-      "change_pct": -1.777159635295933,
-      "current_price": 0.06356
+      "change_pct": -3.944896681277408,
+      "current_price": 0.06136
     },
     {
-      "symbol": "LPT",
-      "change_pct": -1.6889594196327393,
-      "current_price": 0.8673
+      "symbol": "SYRUP",
+      "change_pct": -2.9736618521665314,
+      "current_price": 0.06852
     },
     {
       "symbol": "ACU",
-      "change_pct": -1.6889441508651877,
-      "current_price": 0.09488
+      "change_pct": 2.414636740772267,
+      "current_price": 0.09628
     },
     {
-      "symbol": "APE",
-      "change_pct": -1.5701668302257155,
-      "current_price": 0.05015
+      "symbol": "LPT",
+      "change_pct": -2.000685949468397,
+      "current_price": 0.8572
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -1.8997821350762563,
+      "current_price": 1.1257
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": 1.6001319696469882,
+      "current_price": 0.6159
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": -1.5777395295467636,
+      "current_price": 0.03431
     }
   ],
   "news": [
     {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "title_ko": "스카라무치, 비트코인 가격이 30,000달러대 초반으로 하락할 수 있다고 말해: 보고서",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-12 09:13 (한국시간 18:13)"
+    },
+    {
       "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "title_ko": "유럽중앙은행(ECB), '크립토어질리티'로 보호되는 적응형 디지털 유로를 고려 중이라고 보고서에 명시",
+      "title_ko": "유럽중앙은행(ECB), '크립토애질리티'로 보호되는 적응형 디지털 유로를 고려 중이라고 보고서에 명시",
       "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-12 06:44 (한국시간 15:44)"
     },
@@ -83,15 +89,9 @@
     },
     {
       "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "title_ko": "Mesh, Aurex 인수를 통해 브라질로 진출하며 Pix 결제 네트워크 활용",
+      "title_ko": "Mesh, Aurex 인수를 통해 브라질로 진출하여 Pix 결제 네트워크 활용",
       "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-11 21:32 (한국시간 06:32)"
-    },
-    {
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "title_ko": "Ledger, 개인 키 취약점으로 인해 영향을 받는 앱 7개 추가 발견",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-11 19:59 (한국시간 04:59)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.08488,
-          "mark_price": 0.08011,
-          "pnl_pct": 16.85909519321395,
-          "unrealized_pnl": 16.838099999999987,
-          "funding_rate": 0.0081337273062
+          "mark_price": 0.07401,
+          "pnl_pct": 38.41894439208292,
+          "unrealized_pnl": 38.37109999999997,
+          "funding_rate": 0.005
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.017,
-          "pnl_pct": -92.05195250149308,
-          "unrealized_pnl": -136.92120565108337,
+          "mark_price": 4.019,
+          "pnl_pct": -91.9484184972618,
+          "unrealized_pnl": -136.76720565108337,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2188.9354091259243,
-          "usd_val": 2187.534490464084
+          "amount": 2210.6409842235844,
+          "usd_val": 2209.447238092104
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2121.8704584323336
+          "usd_val": 2135.230637295566
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1008.0239107214152
+          "usd_val": 1002.2829107552751
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 657.6808799970503
+          "usd_val": 675.4262071232293
         },
         {
           "coin": "SAHARA",
@@ -149,7 +149,7 @@
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.193802000000001
+          "usd_val": 3.9390570000000005
         }
       ]
     },
@@ -161,7 +161,7 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.5767309688067
+          "usd_val": 2366.8135401998115
         },
         {
           "coin": "SAHARA",
