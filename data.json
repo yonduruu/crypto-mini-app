@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-12 08:50:59",
+  "updated_at": "2026-12-12 12:50:59",
   "market": {
     "fear_greed": {
-      "value": 5,
+      "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0060%",
-      "ETH": "+0.0016%"
+      "BTC": "-0.0040%",
+      "ETH": "-0.0019%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": 6.147423664122133,
-      "current_price": 4.4497
-    },
-    {
-      "symbol": "PI",
-      "change_pct": 5.77380952380953,
-      "current_price": 0.05331
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 3.1526336024605985,
-      "current_price": 1.8781
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 3.060573857598293,
-      "current_price": 0.09698
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 2.902843601895727,
-      "current_price": 0.1737
-    },
-    {
-      "symbol": "FLOKI",
-      "change_pct": 2.2206303724928396,
-      "current_price": 1.427e-05
+      "symbol": "KITE",
+      "change_pct": -14.781477063225251,
+      "current_price": 0.07858
     },
     {
       "symbol": "SYRUP",
-      "change_pct": -2.1957248800348954,
-      "current_price": 0.06726
+      "change_pct": 6.271567891972999,
+      "current_price": 0.07083
     },
     {
-      "symbol": "MEME",
-      "change_pct": 2.1282798833819285,
-      "current_price": 0.0003503
+      "symbol": "OL",
+      "change_pct": 5.447941888619856,
+      "current_price": 0.001742
     },
     {
-      "symbol": "ZKP",
-      "change_pct": -1.8852115626309136,
-      "current_price": 0.02342
+      "symbol": "PI",
+      "change_pct": 5.410190832185722,
+      "current_price": 0.05358
     },
     {
-      "symbol": "XLM",
-      "change_pct": 1.7873321802157907,
-      "current_price": 0.12358
+      "symbol": "LIT",
+      "change_pct": 3.8513696772443815,
+      "current_price": 1.9145
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -3.4339622641509346,
+      "current_price": 0.05118
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 3.1198141387321647,
+      "current_price": 62.14
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": 2.667682926829275,
+      "current_price": 0.002694
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": 1.7976925140864013,
+      "current_price": 3.794
+    },
+    {
+      "symbol": "DOGE",
+      "change_pct": 1.5545144804088618,
+      "current_price": 0.04769
     }
   ],
   "news": [
@@ -89,7 +89,7 @@
     },
     {
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "title_ko": "유가가 하락하고 기술주가 반등하면서 비트코인이 45,000달러를 바라보고 있습니다.",
+      "title_ko": "유가 하락, 기술주 반등에 비트코인 45,000달러 돌파 기대",
       "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-11 17:43 (한국시간 02:43)"
     }
@@ -104,62 +104,52 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.08488,
-          "mark_price": 0.08228,
-          "pnl_pct": 9.18944392082938,
-          "unrealized_pnl": 9.177999999999969,
-          "funding_rate": 0.01806875452163
-        },
-        {
-          "symbol": "AT/USDT:USDT",
-          "side": "LONG",
-          "leverage": "1",
-          "entry_price": 0.1065036324786325,
-          "mark_price": 0.15499,
-          "pnl_pct": 45.52555287829752,
-          "unrealized_pnl": 56.729049999999965,
-          "funding_rate": 0.00249156866302
+          "mark_price": 0.08022,
+          "pnl_pct": 16.47031102733271,
+          "unrealized_pnl": 16.449799999999993,
+          "funding_rate": 0.01431041447572
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.01,
-          "pnl_pct": -92.41432151630252,
-          "unrealized_pnl": -137.4602056510834,
+          "mark_price": 4.019,
+          "pnl_pct": -91.9484184972618,
+          "unrealized_pnl": -136.76720565108337,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
-          "coin": "SATS",
-          "amount": 342568688800.8288,
-          "usd_val": 2187.301077993292
+          "coin": "USDT",
+          "amount": 2188.7281365908652,
+          "usd_val": 2187.130365051154
         },
         {
-          "coin": "USDT",
-          "amount": 2187.4435088212867,
-          "usd_val": 2185.8466750598473
+          "coin": "SATS",
+          "amount": 342568688800.8288,
+          "usd_val": 2139.341461561176
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1028.117410602905
+          "usd_val": 1016.635410670625
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 689.0111465499693
+          "usd_val": 655.8978566972905
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 456.68254561292497
+          "usd_val": 454.64217681518005
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 4.204791
+          "usd_val": 4.227767999999999
         }
       ]
     },
@@ -171,12 +161,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.3636026609024
+          "usd_val": 2366.339921737802
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.381731635399998
+          "usd_val": 29.25045977264
         }
       ]
     }
