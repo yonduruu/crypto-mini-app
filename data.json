@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-13 20:50:53",
+  "updated_at": "2026-12-14 00:50:54",
   "market": {
     "fear_greed": {
       "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0022%",
-      "ETH": "+0.0002%"
+      "BTC": "-0.0035%",
+      "ETH": "+0.0018%"
     }
   },
   "movers_6h": [
     {
       "symbol": "PI",
-      "change_pct": 4.270660011092622,
-      "current_price": 0.0564
+      "change_pct": 9.317862165963431,
+      "current_price": 0.06218
     },
     {
-      "symbol": "DOS",
-      "change_pct": -3.461883408071751,
-      "current_price": 0.05382
+      "symbol": "APT",
+      "change_pct": -2.77777777777778,
+      "current_price": 0.3325
     },
     {
-      "symbol": "TRIA",
-      "change_pct": -3.3994334277620517,
-      "current_price": 0.002387
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -3.3888401986561525,
-      "current_price": 0.0003307
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -3.2013673950200814,
-      "current_price": 4.1908
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": -2.953925188633812,
-      "current_price": 0.06045
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -2.5250501002003953,
-      "current_price": 0.04864
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 2.3379539242483323,
-      "current_price": 2.0967
+      "symbol": "XLM",
+      "change_pct": -2.7314231738035164,
+      "current_price": 0.12357
     },
     {
       "symbol": "OL",
-      "change_pct": -1.9429265330904752,
-      "current_price": 0.001615
+      "change_pct": 2.0522388059701515,
+      "current_price": 0.001641
     },
     {
-      "symbol": "W",
-      "change_pct": 1.522481502561176,
-      "current_price": 0.007135
+      "symbol": "PUMP",
+      "change_pct": -1.9575856443719533,
+      "current_price": 0.002404
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": -1.8827556696619574,
+      "current_price": 0.02293
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -1.8814088274632097,
+      "current_price": 1.1004
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": -1.7615971814445113,
+      "current_price": 0.1673
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -1.7512615019293503,
+      "current_price": 0.000331
+    },
+    {
+      "symbol": "H",
+      "change_pct": -1.6930757542869534,
+      "current_price": 0.004529
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-13 14:25 (한국시간 23:25)"
+    },
+    {
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "title_ko": "스포츠 베팅이 미국 내 파산 및 자살 증가와 관련이 있는 것으로 보고됨",
+      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-13 12:15 (한국시간 21:15)"
+    },
     {
       "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
       "title_ko": "호주 총리, G20에서 AI 기업 대표들과 사이버 공격 급증 문제 논의 예정",
@@ -76,22 +88,10 @@
       "published": "12-13 07:07 (한국시간 16:07)"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-12 13:19 (한국시간 22:19)"
-    },
-    {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "title_ko": "코인베이스 CEO 암스트롱, \"암호화폐가 AI의 선호 통화가 될 것\"이라고 밝혀",
       "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-12 12:02 (한국시간 21:02)"
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "title_ko": "스카라무치, 비트코인 가격이 30,000달러대 초반까지 하락할 수 있다고 말해: 보고서",
-      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-12 09:13 (한국시간 18:13)"
     }
   ],
   "accounts": [
@@ -103,43 +103,43 @@
           "symbol": "TRUST/USDT:USDT",
           "side": "SHORT",
           "leverage": "3",
-          "entry_price": 0.0737,
-          "mark_price": 0.07495,
-          "pnl_pct": -5.08819538670284,
-          "unrealized_pnl": -15.262500000000014,
-          "funding_rate": 0.01209607589514
+          "entry_price": 0.0749712385321103,
+          "mark_price": 0.07639,
+          "pnl_pct": -5.67722300845559,
+          "unrealized_pnl": -34.02189999999509,
+          "funding_rate": 0.01202703437261
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.012,
-          "pnl_pct": -92.31078751207129,
-          "unrealized_pnl": -137.30620565108342,
+          "mark_price": 4.018,
+          "pnl_pct": -92.00018549937745,
+          "unrealized_pnl": -136.8442056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2203.994957808727,
-          "usd_val": 2202.6725608340416
+          "amount": 2185.609095618138,
+          "usd_val": 2184.188449705986
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2099.6034936602796
+          "usd_val": 2098.575787593877
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1001.80449409143
+          "usd_val": 997.9771607806699
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 661.6714559536551
+          "usd_val": 688.9262406785523
         },
         {
           "coin": "SAHARA",
@@ -149,7 +149,7 @@
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.7092870000000002
+          "usd_val": 3.72627
         }
       ]
     },
@@ -161,7 +161,7 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.695135584309
+          "usd_val": 2366.5767309688067
         },
         {
           "coin": "SAHARA",
