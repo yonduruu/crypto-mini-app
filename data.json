@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-14 04:50:56",
+  "updated_at": "2026-12-14 08:50:56",
   "market": {
     "fear_greed": {
       "value": 7,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0017%",
-      "ETH": "+0.0018%"
+      "BTC": "-0.0043%",
+      "ETH": "-0.0020%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "PI",
-      "change_pct": 12.34567901234569,
-      "current_price": 0.0637
+      "symbol": "FLOKI",
+      "change_pct": 2.0818377602297122,
+      "current_price": 1.422e-05
     },
     {
-      "symbol": "BTW",
-      "change_pct": 6.046348314606745,
-      "current_price": 4.5303
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -2.104828724721413,
-      "current_price": 0.002372
+      "symbol": "DOS",
+      "change_pct": -2.0419528494523926,
+      "current_price": 0.05277
     },
     {
       "symbol": "ATH",
-      "change_pct": -2.063015753938482,
-      "current_price": 0.002611
+      "change_pct": -1.820250284414102,
+      "current_price": 0.002589
     },
     {
-      "symbol": "UNI",
-      "change_pct": 1.352040816326529,
-      "current_price": 3.973
+      "symbol": "TRIA",
+      "change_pct": -1.5043877977434184,
+      "current_price": 0.002357
     },
     {
-      "symbol": "OL",
-      "change_pct": 1.2353304508956178,
-      "current_price": 0.001639
+      "symbol": "EDGE",
+      "change_pct": 1.4784151389710243,
+      "current_price": 0.1716
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -1.427269966595811,
+      "current_price": 0.0003246
     },
     {
       "symbol": "LPT",
-      "change_pct": -1.109123434704827,
-      "current_price": 0.8292
+      "change_pct": -1.2948087759261384,
+      "current_price": 0.8233
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": -1.1009705924960116,
-      "current_price": 0.06827
+      "symbol": "W",
+      "change_pct": -1.1886231781519845,
+      "current_price": 0.006983
     },
     {
-      "symbol": "KGEN",
-      "change_pct": 0.9421487603305803,
-      "current_price": 0.06107
+      "symbol": "PI",
+      "change_pct": -1.1055112989757765,
+      "current_price": 0.06083
     },
     {
-      "symbol": "PEPE",
-      "change_pct": 0.8160772775217923,
-      "current_price": 3.632e-06
+      "symbol": "LAYER",
+      "change_pct": -0.9866511897852583,
+      "current_price": 0.03412
     }
   ],
   "news": [
+    {
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "title_ko": "비탈릭 '판매하지 않음', OG 비트코인 개발자들은 긴급 포크 및 P-521 지지: 홀더 다이제스트",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-13 23:16 (한국시간 08:16)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -77,21 +83,15 @@
     },
     {
       "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "title_ko": "호주 총리, G20에서 AI 수장들과 사이버 공격 물결 논의 예정",
+      "title_ko": "호주 총리, G20에서 AI 기업 대표들과 사이버 공격 물결에 대해 논의할 예정",
       "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-13 10:11 (한국시간 19:11)"
     },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "title_ko": "Hylo, 986만 달러 규모의 솔라나 해킹 사건 이후 자금 회수를 위해 10%의 현상금 제공",
+      "title_ko": "Hylo, 986만 달러 규모의 솔라나 해킹 피해 자금 회수를 위한 10% 보상금 제공",
       "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-13 07:07 (한국시간 16:07)"
-    },
-    {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "title_ko": "코인베이스 CEO 암스트롱, \"암호화폐가 AI의 선호 통화가 될 것\"",
-      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-12 12:02 (한국시간 21:02)"
     }
   ],
   "accounts": [
@@ -104,52 +104,52 @@
           "side": "SHORT",
           "leverage": "3",
           "entry_price": 0.0749712385321103,
-          "mark_price": 0.07627,
-          "pnl_pct": -5.19703886444447,
-          "unrealized_pnl": -15.260447247704075,
-          "funding_rate": 0.02303679243909
+          "mark_price": 0.0758,
+          "pnl_pct": -3.3163176337339904,
+          "unrealized_pnl": -9.737947247704097,
+          "funding_rate": 0.02125486134524
         },
         {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.018,
-          "pnl_pct": -92.00018549937745,
-          "unrealized_pnl": -136.8442056510834,
+          "mark_price": 4.015,
+          "pnl_pct": -92.15548650572438,
+          "unrealized_pnl": -137.07520565108342,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2188.69397198972,
-          "usd_val": 2187.0524515107277
+          "amount": 2194.1736790603,
+          "usd_val": 2192.681640958539
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2082.817627909039
+          "usd_val": 2066.374330846599
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 999.89082743605
+          "usd_val": 995.1066607976001
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 679.4167830798343
+          "usd_val": 666.4261847530141
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.60072331818503
+          "usd_val": 446.120636542245
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.8051909999999998
+          "usd_val": 3.844152
         }
       ]
     },
@@ -161,12 +161,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.3162408147014
+          "usd_val": 2366.505688199505
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.73309419588
+          "usd_val": 28.702206698759998
         }
       ]
     }
