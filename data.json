@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-14 08:50:56",
+  "updated_at": "2026-12-14 12:50:56",
   "market": {
     "fear_greed": {
-      "value": 7,
+      "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0043%",
-      "ETH": "-0.0020%"
+      "BTC": "-0.0033%",
+      "ETH": "-0.0010%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "FLOKI",
-      "change_pct": 2.0818377602297122,
-      "current_price": 1.422e-05
-    },
-    {
-      "symbol": "DOS",
-      "change_pct": -2.0419528494523926,
-      "current_price": 0.05277
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -1.820250284414102,
-      "current_price": 0.002589
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -1.5043877977434184,
-      "current_price": 0.002357
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 1.4784151389710243,
-      "current_price": 0.1716
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -1.427269966595811,
-      "current_price": 0.0003246
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -1.2948087759261384,
-      "current_price": 0.8233
-    },
-    {
-      "symbol": "W",
-      "change_pct": -1.1886231781519845,
-      "current_price": 0.006983
+      "symbol": "BTW",
+      "change_pct": -4.869762174405433,
+      "current_price": 4.2
     },
     {
       "symbol": "PI",
-      "change_pct": -1.1055112989757765,
-      "current_price": 0.06083
+      "change_pct": 4.264392324093813,
+      "current_price": 0.06357
+    },
+    {
+      "symbol": "ZBT",
+      "change_pct": 2.3046302116069493,
+      "current_price": 0.04883
     },
     {
       "symbol": "LAYER",
-      "change_pct": -0.9866511897852583,
-      "current_price": 0.03412
+      "change_pct": 2.207377287249482,
+      "current_price": 0.03519
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": 2.198768689533863,
+      "current_price": 0.1162
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": 2.141327623126342,
+      "current_price": 1.431e-05
+    },
+    {
+      "symbol": "ZHONGJI",
+      "change_pct": -1.9936082788007732,
+      "current_price": 64.4
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 1.9728729963008758,
+      "current_price": 0.002481
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -1.8777412280701702,
+      "current_price": 0.07159
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": 1.8348623853211146,
+      "current_price": 0.00999
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "title_ko": "비트코인 보유자들이 일주일 만에 양자 취약 주소에서 300억 달러를 인출했습니다.",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 02:25 (한국시간 11:25)"
+    },
+    {
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "title_ko": "비트코인, 9주 연속 하락세 끊고 거의 3% 상승",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 00:02 (한국시간 09:02)"
+    },
     {
       "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
       "title_ko": "비탈릭 '판매하지 않음', OG 비트코인 개발자들은 긴급 포크 및 P-521 지지: 홀더 다이제스트",
@@ -77,21 +89,9 @@
     },
     {
       "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "title_ko": "스포츠 베팅이 미국 내 파산 및 자살 증가와 연관된 것으로 보고됨",
+      "title_ko": "스포츠 베팅이 미국 내 파산 및 자살 증가와 관련이 있는 것으로 보고됨",
       "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-13 12:15 (한국시간 21:15)"
-    },
-    {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "title_ko": "호주 총리, G20에서 AI 기업 대표들과 사이버 공격 물결에 대해 논의할 예정",
-      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-13 10:11 (한국시간 19:11)"
-    },
-    {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "title_ko": "Hylo, 986만 달러 규모의 솔라나 해킹 피해 자금 회수를 위한 10% 보상금 제공",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-13 07:07 (한국시간 16:07)"
     }
   ],
   "accounts": [
@@ -100,56 +100,46 @@
       "status": "SUCCESS",
       "positions": [
         {
-          "symbol": "TRUST/USDT:USDT",
-          "side": "SHORT",
-          "leverage": "3",
-          "entry_price": 0.0749712385321103,
-          "mark_price": 0.0758,
-          "pnl_pct": -3.3163176337339904,
-          "unrealized_pnl": -9.737947247704097,
-          "funding_rate": 0.02125486134524
-        },
-        {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.015,
-          "pnl_pct": -92.15548650572438,
-          "unrealized_pnl": -137.07520565108342,
+          "mark_price": 4.031,
+          "pnl_pct": -91.32721447187421,
+          "unrealized_pnl": -135.84320565108342,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2194.1736790603,
-          "usd_val": 2192.681640958539
+          "amount": 2195.5226808921498,
+          "usd_val": 2193.8101732010537
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2066.374330846599
+          "usd_val": 2122.898164498736
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 995.1066607976001
+          "usd_val": 1009.9375773767952
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 666.4261847530141
+          "usd_val": 644.8600934130643
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.120636542245
+          "usd_val": 451.161547689615
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.844152
+          "usd_val": 3.86613
         }
       ]
     },
@@ -161,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.505688199505
+          "usd_val": 2366.2451980454002
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.702206698759998
+          "usd_val": 29.026525418520002
         }
       ]
     }
