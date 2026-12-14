@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-14 12:50:56",
+  "updated_at": "2026-12-14 16:50:54",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0033%",
-      "ETH": "-0.0010%"
+      "BTC": "-0.0001%",
+      "ETH": "+0.0003%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -4.869762174405433,
-      "current_price": 4.2
+      "symbol": "ZKP",
+      "change_pct": 5.123825789923141,
+      "current_price": 0.02462
     },
     {
-      "symbol": "PI",
-      "change_pct": 4.264392324093813,
-      "current_price": 0.06357
+      "symbol": "BTW",
+      "change_pct": -4.8054758432516325,
+      "current_price": 4.0471
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": -3.3474576271186476,
+      "current_price": 0.002281
     },
     {
       "symbol": "ZBT",
-      "change_pct": 2.3046302116069493,
-      "current_price": 0.04883
+      "change_pct": 3.3333333333333277,
+      "current_price": 0.0496
     },
     {
-      "symbol": "LAYER",
-      "change_pct": 2.207377287249482,
-      "current_price": 0.03519
+      "symbol": "EDGE",
+      "change_pct": -3.3178114086146744,
+      "current_price": 0.1661
     },
     {
-      "symbol": "SNX",
-      "change_pct": 2.198768689533863,
-      "current_price": 0.1162
+      "symbol": "OL",
+      "change_pct": 3.2336790726052396,
+      "current_price": 0.001692
     },
     {
-      "symbol": "FLOKI",
-      "change_pct": 2.141327623126342,
-      "current_price": 1.431e-05
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": -1.9936082788007732,
-      "current_price": 64.4
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 1.9728729963008758,
-      "current_price": 0.002481
+      "symbol": "VANA",
+      "change_pct": 1.993620414673039,
+      "current_price": 0.6395
     },
     {
       "symbol": "KITE",
-      "change_pct": -1.8777412280701702,
-      "current_price": 0.07159
+      "change_pct": 1.882551278449014,
+      "current_price": 0.07252
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": 1.8348623853211146,
-      "current_price": 0.00999
+      "symbol": "LPT",
+      "change_pct": 1.7122040072859748,
+      "current_price": 0.8376
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": 1.693610469591985,
+      "current_price": 0.002642
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "title_ko": "비트코인 ETF, 7주 만에 첫 주간 유입액 5억 7,100만 달러 기록",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 07:36 (한국시간 16:36)"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 05:54 (한국시간 14:54)"
+    },
     {
       "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
       "title_ko": "비트코인 보유자들이 일주일 만에 양자 취약 주소에서 300억 달러를 인출했습니다.",
@@ -71,7 +83,7 @@
     },
     {
       "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "title_ko": "비트코인, 9주 연속 하락세 끊고 거의 3% 상승",
+      "title_ko": "비트코인, 9주 연속 하락세 끊고 약 3% 상승",
       "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-14 00:02 (한국시간 09:02)"
     },
@@ -80,18 +92,6 @@
       "title_ko": "비탈릭 '판매하지 않음', OG 비트코인 개발자들은 긴급 포크 및 P-521 지지: 홀더 다이제스트",
       "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-13 23:16 (한국시간 08:16)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-13 14:25 (한국시간 23:25)"
-    },
-    {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "title_ko": "스포츠 베팅이 미국 내 파산 및 자살 증가와 관련이 있는 것으로 보고됨",
-      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-13 12:15 (한국시간 21:15)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.031,
-          "pnl_pct": -91.32721447187421,
-          "unrealized_pnl": -135.84320565108342,
+          "mark_price": 4.048,
+          "pnl_pct": -90.44717543590838,
+          "unrealized_pnl": -134.5342056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2195.5226808921498,
-          "usd_val": 2193.8101732010537
+          "amount": 2196.8316808921495,
+          "usd_val": 2195.293898715525
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2122.898164498736
+          "usd_val": 2127.694126141948
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1009.9375773767952
+          "usd_val": 1017.11382733447
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 644.8600934130643
+          "usd_val": 650.8884102836803
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 451.161547689615
+          "usd_val": 453.561981569315
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.86613
+          "usd_val": 3.841155
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.2451980454002
+          "usd_val": 2366.4346454302035
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.026525418520002
+          "usd_val": 29.180962904119998
         }
       ]
     }
