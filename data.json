@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-14 16:50:54",
+  "updated_at": "2026-12-14 20:51:00",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0001%",
-      "ETH": "+0.0003%"
+      "BTC": "+0.0038%",
+      "ETH": "+0.0065%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ZKP",
-      "change_pct": 5.123825789923141,
-      "current_price": 0.02462
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -4.8054758432516325,
-      "current_price": 4.0471
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -3.3474576271186476,
-      "current_price": 0.002281
-    },
-    {
-      "symbol": "ZBT",
-      "change_pct": 3.3333333333333277,
-      "current_price": 0.0496
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -3.3178114086146744,
-      "current_price": 0.1661
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 3.2336790726052396,
-      "current_price": 0.001692
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": 1.993620414673039,
-      "current_price": 0.6395
+      "symbol": "PI",
+      "change_pct": -11.628259551243183,
+      "current_price": 0.05829
     },
     {
       "symbol": "KITE",
-      "change_pct": 1.882551278449014,
-      "current_price": 0.07252
+      "change_pct": -3.8580246913580285,
+      "current_price": 0.06853
     },
     {
-      "symbol": "LPT",
-      "change_pct": 1.7122040072859748,
-      "current_price": 0.8376
+      "symbol": "EDGE",
+      "change_pct": -3.6406341749853266,
+      "current_price": 0.1641
     },
     {
-      "symbol": "ATH",
-      "change_pct": 1.693610469591985,
-      "current_price": 0.002642
+      "symbol": "VANA",
+      "change_pct": -2.714861929878989,
+      "current_price": 0.6271
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -2.5446036852880916,
+      "current_price": 0.3332
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": -2.491408934707904,
+      "current_price": 0.1135
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": -2.2165387894288036,
+      "current_price": 0.03441
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -2.1476104053236567,
+      "current_price": 0.0003235
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -1.8076580587711475,
+      "current_price": 1.1027
+    },
+    {
+      "symbol": "NEIRO",
+      "change_pct": -1.726844583987451,
+      "current_price": 3.756e-05
     }
   ],
   "news": [
+    {
+      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+      "title_ko": "Bitwise, 이탈리아 소매 시장을 위한 10개의 암호화폐 ETP 준비",
+      "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 10:50 (한국시간 19:50)"
+    },
+    {
+      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+      "title_ko": "일본의 SBI와 업비트의 은행 파트너, 국경 간 스테이블코인 결제 검토",
+      "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 10:25 (한국시간 19:25)"
+    },
+    {
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "title_ko": "13년 만에 최악의 12월? 이번 주 비트코인에 대해 알아두어야 할 세 가지 사항",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 08:13 (한국시간 17:13)"
+    },
     {
       "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
       "title_ko": "비트코인 ETF, 7주 만에 첫 주간 유입액 5억 7,100만 달러 기록",
@@ -71,27 +89,9 @@
     },
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "title_ko": "오늘의 암호화폐 소식을 전해드립니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-14 05:54 (한국시간 14:54)"
-    },
-    {
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "title_ko": "비트코인 보유자들이 일주일 만에 양자 취약 주소에서 300억 달러를 인출했습니다.",
-      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 02:25 (한국시간 11:25)"
-    },
-    {
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "title_ko": "비트코인, 9주 연속 하락세 끊고 약 3% 상승",
-      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 00:02 (한국시간 09:02)"
-    },
-    {
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "title_ko": "비탈릭 '판매하지 않음', OG 비트코인 개발자들은 긴급 포크 및 P-521 지지: 홀더 다이제스트",
-      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-13 23:16 (한국시간 08:16)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.048,
-          "pnl_pct": -90.44717543590838,
-          "unrealized_pnl": -134.5342056510834,
+          "mark_price": 4.023,
+          "pnl_pct": -91.74135048879928,
+          "unrealized_pnl": -136.4592056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2196.8316808921495,
-          "usd_val": 2195.293898715525
+          "amount": 2194.90668089215,
+          "usd_val": 2193.1946536810538
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2127.694126141948
+          "usd_val": 2098.2332189050767
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1017.11382733447
+          "usd_val": 995.1066607976001
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 650.8884102836803
+          "usd_val": 648.3412341411665
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 453.561981569315
+          "usd_val": 444.680376214425
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.841155
+          "usd_val": 3.725271
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.4346454302035
+          "usd_val": 2366.2451980454002
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.180962904119998
+          "usd_val": 28.6095442074
         }
       ]
     }
