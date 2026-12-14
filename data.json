@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-15 04:51:00",
+  "updated_at": "2026-12-15 08:51:01",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0051%",
-      "ETH": "-0.0026%"
+      "BTC": "+0.0013%",
+      "ETH": "-0.0045%"
     }
   },
   "movers_6h": [
     {
       "symbol": "H",
-      "change_pct": -6.122448979591848,
-      "current_price": 0.00437
+      "change_pct": -7.737964387777531,
+      "current_price": 0.004197
     },
     {
-      "symbol": "PURR",
-      "change_pct": 4.184042257436755,
-      "current_price": 7.495
+      "symbol": "ZKP",
+      "change_pct": -7.494646680942176,
+      "current_price": 0.0216
     },
     {
-      "symbol": "KGEN",
-      "change_pct": -3.962927452860333,
-      "current_price": 0.0601
+      "symbol": "OL",
+      "change_pct": -5.648414985590778,
+      "current_price": 0.001637
     },
     {
       "symbol": "PUMP",
-      "change_pct": -3.8072093965168046,
-      "current_price": 0.002375
+      "change_pct": -5.291222313371625,
+      "current_price": 0.002309
     },
     {
-      "symbol": "LIT",
-      "change_pct": -3.045232732732741,
-      "current_price": 2.0663
+      "symbol": "KGEN",
+      "change_pct": -4.673358565081447,
+      "current_price": 0.05793
     },
     {
-      "symbol": "PI",
-      "change_pct": 2.901146131805151,
-      "current_price": 0.05746
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": -2.7288732394366244,
-      "current_price": 0.1105
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": -2.570501622161212,
-      "current_price": 3.904
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.5520833333333197,
-      "current_price": 0.01871
+      "symbol": "ETH",
+      "change_pct": -4.206782236342295,
+      "current_price": 1386.99
     },
     {
       "symbol": "BTW",
-      "change_pct": 2.4165095935430774,
-      "current_price": 4.2382
+      "change_pct": -4.062002796393624,
+      "current_price": 3.9797
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -3.898108838286375,
+      "current_price": 1.992
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -3.871457489878543,
+      "current_price": 3.799
+    },
+    {
+      "symbol": "W",
+      "change_pct": -3.732526300619681,
+      "current_price": 0.00668
     }
   ],
   "news": [
     {
-      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-      "title_ko": "Drift의 1억 5천만 달러 회수 계획이 후임 거래소 폐쇄로 무산되었습니다.",
-      "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 18:18 (한국시간 03:18)"
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "title_ko": "Trezor, Skladon에서 더 많은 데이터 유출로 11만 4천 명의 고객이 피해를 입었다고 밝힘",
+      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 23:39 (한국시간 08:39)"
     },
     {
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "title_ko": "트럼프-시진핑 회담을 앞두고 미국 주식이 상승하면서 비트코인이 47,000달러 아래로 하락했습니다.",
-      "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 17:27 (한국시간 02:27)"
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 22:52 (한국시간 07:52)"
     },
     {
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "title_ko": "Strategy, 비트코인 500개 매수 및 우선주 매수 한도 $50억으로 상향",
-      "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 13:22 (한국시간 22:22)"
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "title_ko": "매사추세츠주 최고 법원, 칼시 스포츠 계약 금지령 유지",
+      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 22:29 (한국시간 07:29)"
     },
     {
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "title_ko": "영국, 스테이블코인, 디지털 파운드 및 토큰화에 대한 조사 개시",
-      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 13:00 (한국시간 22:00)"
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "title_ko": "미국 규제 당국, 새로운 연방 규정에 따라 스테이블코인 라이선스 발급 개시",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 21:51 (한국시간 06:51)"
     },
     {
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "title_ko": "비탈릭 부테린, 암호화폐 이체 취소 가능 기간을 2일로 제안",
-      "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 11:49 (한국시간 20:49)"
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "title_ko": "미국, 3백만 달러 상당의 USDT 압수 후 아키라 랜섬웨어 네트워크 차단",
+      "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-14 21:27 (한국시간 06:27)"
     }
   ],
   "accounts": [
@@ -100,56 +100,46 @@
       "status": "SUCCESS",
       "positions": [
         {
-          "symbol": "CRWD/USDT:USDT",
-          "side": "LONG",
-          "leverage": "3",
-          "entry_price": 237.1,
-          "mark_price": 229.29,
-          "pnl_pct": -9.88190636862084,
-          "unrealized_pnl": -29.59990000000001,
-          "funding_rate": 0.0
-        },
-        {
           "symbol": "ONDS/USDT:USDT",
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.759,
-          "pnl_pct": -105.40783904732697,
-          "unrealized_pnl": -156.7872056510834,
+          "mark_price": 3.727,
+          "pnl_pct": -107.06438311502733,
+          "unrealized_pnl": -159.2512056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2144.79905909215,
-          "usd_val": 2143.0617718542853
+          "amount": 2139.1988060921494,
+          "usd_val": 2137.4446630711536
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2045.8202095185495
+          "usd_val": 1989.9815132440144
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 968.31532762228
+          "usd_val": 941.52399444696
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 651.3129396407659
+          "usd_val": 639.5959293852027
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 438.07918304525003
+          "usd_val": 423.55655807306505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.625371
+          "usd_val": 3.482514
         }
       ]
     },
@@ -161,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1741552760986
+          "usd_val": 2366.150474352998
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.184841122
+          "usd_val": 27.25049433412
         }
       ]
     }
