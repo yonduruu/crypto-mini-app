@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-15 08:51:01",
+  "updated_at": "2026-12-15 12:51:00",
   "market": {
     "fear_greed": {
-      "value": 6,
+      "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0013%",
-      "ETH": "-0.0045%"
+      "BTC": "+0.0039%",
+      "ETH": "-0.0055%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "H",
-      "change_pct": -7.737964387777531,
-      "current_price": 0.004197
+      "symbol": "MEME",
+      "change_pct": 14.677728142948322,
+      "current_price": 0.0003594
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -6.056085918854428,
+      "current_price": 0.06298
     },
     {
       "symbol": "ZKP",
-      "change_pct": -7.494646680942176,
-      "current_price": 0.0216
+      "change_pct": -5.757307351638614,
+      "current_price": 0.02128
     },
     {
-      "symbol": "OL",
-      "change_pct": -5.648414985590778,
-      "current_price": 0.001637
+      "symbol": "LPT",
+      "change_pct": -4.349451645064811,
+      "current_price": 0.7675
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -5.291222313371625,
-      "current_price": 0.002309
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": -4.673358565081447,
-      "current_price": 0.05793
+      "symbol": "SKHYNIX",
+      "change_pct": -4.111600587371511,
+      "current_price": 848.9
     },
     {
       "symbol": "ETH",
-      "change_pct": -4.206782236342295,
-      "current_price": 1386.99
+      "change_pct": -3.702669106247467,
+      "current_price": 1378.92
+    },
+    {
+      "symbol": "H",
+      "change_pct": 3.50104335729191,
+      "current_price": 0.004464
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -3.3895446880269784,
+      "current_price": 0.05729
+    },
+    {
+      "symbol": "KBLAMINATES",
+      "change_pct": -3.3144232422210775,
+      "current_price": 2.8121
     },
     {
       "symbol": "BTW",
-      "change_pct": -4.062002796393624,
-      "current_price": 3.9797
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -3.898108838286375,
-      "current_price": 1.992
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": -3.871457489878543,
-      "current_price": 3.799
-    },
-    {
-      "symbol": "W",
-      "change_pct": -3.732526300619681,
-      "current_price": 0.00668
+      "change_pct": -3.3119632272892177,
+      "current_price": 3.9966
     }
   ],
   "news": [
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "title_ko": "미국 주들이 CFTC의 새로운 예측 시장 규제를 차단하기 위해 소송을 제기했습니다.",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 01:43 (한국시간 10:43)"
+    },
     {
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "title_ko": "Trezor, Skladon에서 더 많은 데이터 유출로 11만 4천 명의 고객이 피해를 입었다고 밝힘",
@@ -86,12 +92,6 @@
       "title_ko": "미국 규제 당국, 새로운 연방 규정에 따라 스테이블코인 라이선스 발급 개시",
       "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-14 21:51 (한국시간 06:51)"
-    },
-    {
-      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-      "title_ko": "미국, 3백만 달러 상당의 USDT 압수 후 아키라 랜섬웨어 네트워크 차단",
-      "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 21:27 (한국시간 06:27)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.727,
-          "pnl_pct": -107.06438311502733,
-          "unrealized_pnl": -159.2512056510834,
+          "mark_price": 3.745,
+          "pnl_pct": -106.13257707694588,
+          "unrealized_pnl": -157.8652056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2139.1988060921494,
-          "usd_val": 2137.4446630711536
+          "amount": 2140.58480609215,
+          "usd_val": 2138.636873918606
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1989.9815132440144
+          "usd_val": 1995.1200435760268
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 941.52399444696
+          "usd_val": 942.48082777465
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 639.5959293852027
+          "usd_val": 637.4732825997745
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 423.55655807306505
+          "usd_val": 418.275603537725
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.482514
+          "usd_val": 3.3666300000000002
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.150474352998
+          "usd_val": 2365.937346045094
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.25049433412
+          "usd_val": 26.9107318658
         }
       ]
     }
