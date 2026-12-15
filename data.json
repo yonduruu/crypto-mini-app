@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-15 16:51:02",
+  "updated_at": "2026-12-15 20:51:01",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0069%",
-      "ETH": "-0.0006%"
+      "BTC": "-0.0019%",
+      "ETH": "-0.0039%"
     }
   },
   "movers_6h": [
     {
       "symbol": "MEME",
-      "change_pct": 11.456680418914633,
-      "current_price": 0.0003512
+      "change_pct": 6.0927892677473405,
+      "current_price": 0.0003796
     },
     {
-      "symbol": "H",
-      "change_pct": 8.867832847424681,
-      "current_price": 0.004481
+      "symbol": "PUMP",
+      "change_pct": 3.917253521126746,
+      "current_price": 0.002361
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 3.9081885856079404,
+      "current_price": 0.1675
     },
     {
       "symbol": "KGEN",
-      "change_pct": -4.9009384775808185,
-      "current_price": 0.05472
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -3.1596452328159703,
-      "current_price": 0.01747
+      "change_pct": -2.7743634767339738,
+      "current_price": 0.05537
     },
     {
       "symbol": "BTW",
-      "change_pct": 2.8712565606668763,
-      "current_price": 3.9984
+      "change_pct": -2.4328816803505773,
+      "current_price": 3.874
     },
     {
-      "symbol": "DOGE",
-      "change_pct": -2.7157249233464698,
-      "current_price": 0.04442
+      "symbol": "KITE",
+      "change_pct": -2.2289444355994354,
+      "current_price": 0.06141
     },
     {
       "symbol": "MSTR",
-      "change_pct": -2.5355490834332652,
-      "current_price": 56.89
+      "change_pct": 2.191828862002455,
+      "current_price": 58.28
     },
     {
-      "symbol": "PI",
-      "change_pct": -2.4814345227313948,
-      "current_price": 0.05384
+      "symbol": "SYRUP",
+      "change_pct": 2.12367270455965,
+      "current_price": 0.0654
     },
     {
-      "symbol": "LENOVO",
-      "change_pct": 2.1261812117843273,
-      "current_price": 2.2047
+      "symbol": "SKHYNIX",
+      "change_pct": 2.07887859349014,
+      "current_price": 859.3
     },
     {
-      "symbol": "LIT",
-      "change_pct": -2.0669740108414785,
-      "current_price": 1.9331
+      "symbol": "APE",
+      "change_pct": -1.9047619047619022,
+      "current_price": 0.04532
     }
   ],
   "news": [
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 05:43 (한국시간 14:43)"
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "title_ko": "유로클리어, 프랑스 중앙은행이 3,220억 달러 규모의 시장에서 토큰화된 채권을 발행합니다.",
+      "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 11:39 (한국시간 20:39)"
     },
     {
-      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-      "title_ko": "‘그 반창고를 떼어내세요’: 비탈릭 부테린, 160비트 이더리움 보안 제안",
-      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 05:38 (한국시간 14:38)"
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "title_ko": "Perpetuals는 의무적 손절매 계약을 통해 무기한 거래 손실을 목표로 합니다.",
+      "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 11:30 (한국시간 20:30)"
     },
     {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "title_ko": "미국 주 정부, CFTC의 새로운 예측 시장 규제 시행을 막기 위해 소송 제기",
-      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 01:43 (한국시간 10:43)"
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "title_ko": "EU 규제 기관, 암호화폐 사용자에게 무허가 제공업체 이용을 피하라고 촉구",
+      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 10:57 (한국시간 19:57)"
     },
     {
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "title_ko": "Trezor, Skladon에서 더 많은 데이터 유출로 11만 4천 명의 고객이 피해를 입었다고 밝혀",
-      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 23:39 (한국시간 08:39)"
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "title_ko": "암호화폐 해커, 2026년 96억 달러 도난으로 도난 기록 경신: CertiK",
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 09:48 (한국시간 18:48)"
     },
     {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "title_ko": "매사추세츠주 최고 법원, 칼시 스포츠 계약 금지령 유지",
-      "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 22:29 (한국시간 07:29)"
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "title_ko": "기술주 매도세가 아시아로 확산되면서 비트코인이 45,000달러 아래로 하락했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 07:49 (한국시간 16:49)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.783,
-          "pnl_pct": -104.16543099655173,
-          "unrealized_pnl": -154.9392056510834,
+          "mark_price": 3.738,
+          "pnl_pct": -106.49494609175534,
+          "unrealized_pnl": -158.4042056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2143.51080609215,
-          "usd_val": 2141.517341042484
+          "amount": 2140.0458060921496,
+          "usd_val": 2137.884359827997
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1956.0672130527325
+          "usd_val": 1986.2132576672054
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 921.43049456547
+          "usd_val": 942.002411110805
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 631.6147774719929
+          "usd_val": 625.6713664727941
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 414.79497441216
+          "usd_val": 421.51618927532
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.111885
+          "usd_val": 3.225771
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.8663032757922
+          "usd_val": 2365.7005368140894
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.68679751168
+          "usd_val": 27.11922247136
         }
       ]
     }
