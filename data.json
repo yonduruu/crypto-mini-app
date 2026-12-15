@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-16 00:50:57",
+  "updated_at": "2026-12-16 04:51:01",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0036%",
-      "ETH": "-0.0001%"
+      "BTC": "+0.0096%",
+      "ETH": "+0.0036%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -7.2637195121951175,
-      "current_price": 3.6501
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 5.724572457245716,
-      "current_price": 0.05873
+      "change_pct": -10.646608603853258,
+      "current_price": 3.3856
     },
     {
       "symbol": "LIT",
-      "change_pct": 5.7051972705351055,
-      "current_price": 2.0603
+      "change_pct": 10.559651640358258,
+      "current_price": 2.2343
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -9.73668095529699,
+      "current_price": 0.001474
+    },
+    {
+      "symbol": "H",
+      "change_pct": -5.967848491521681,
+      "current_price": 0.00427
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -5.146476642913694,
+      "current_price": 0.0003594
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -2.890466531440152,
+      "current_price": 57.45
     },
     {
       "symbol": "EDGE",
-      "change_pct": 3.3742331288343586,
-      "current_price": 0.1685
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -3.0293804231998656,
-      "current_price": 0.0637
+      "change_pct": 2.6132404181184694,
+      "current_price": 0.1767
     },
     {
       "symbol": "PI",
-      "change_pct": -2.5502606105733365,
-      "current_price": 0.05235
+      "change_pct": -2.4879316747122187,
+      "current_price": 0.05252
     },
     {
-      "symbol": "UNI",
-      "change_pct": 2.4507192328183294,
-      "current_price": 3.846
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": 2.3260284505959246,
-      "current_price": 1.0646
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 2.2598870056497127,
-      "current_price": 0.3258
+      "symbol": "KITE",
+      "change_pct": -2.1753142120528475,
+      "current_price": 0.06071
     },
     {
       "symbol": "SNX",
-      "change_pct": 2.093244529019988,
-      "current_price": 0.1073
+      "change_pct": 2.1515434985968294,
+      "current_price": 0.1092
     }
   ],
   "news": [
+    {
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "title_ko": "이더리움, 20억 달러 규모의 ETH 인출 대기 중인 가운데 더 빠른 스테이킹 종료 테스트 진행",
+      "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 19:10 (한국시간 04:10)"
+    },
+    {
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "title_ko": "미국 스테이블코인 규정으로 인해 Circle과 SoFi가 국채로 눈을 돌릴 수 있음",
+      "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 18:19 (한국시간 03:19)"
+    },
+    {
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "title_ko": "비트코인이 44,000달러로 하락하면서 미국 생산자물가지수가 예상보다 적게 하락했습니다.",
+      "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 18:03 (한국시간 03:03)"
+    },
+    {
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "title_ko": "Google Cloud, 기관의 압박 속에서 블록체인 노드 서비스 중단",
+      "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 17:38 (한국시간 02:38)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-15 13:46 (한국시간 22:46)"
-    },
-    {
-      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-      "title_ko": "AI 상장이 6개월 동안 암호화폐에 대한 관심을 빼앗아갈 수 있다고 말하는 Bybit CEO",
-      "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 13:30 (한국시간 22:30)"
-    },
-    {
-      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-      "title_ko": "홍콩, 장 마감 후 파생상품 거래에 도매 CBDC 활용",
-      "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 13:17 (한국시간 22:17)"
-    },
-    {
-      "title": "Ledger traces private key vulnerability to operating system bug",
-      "title_ko": "Ledger, 운영 체제 버그로 인한 개인 키 취약점 추적",
-      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 12:49 (한국시간 21:49)"
-    },
-    {
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "title_ko": "유로클리어, 프랑스 중앙은행이 3,220억 달러 규모의 시장에서 토큰화된 채권을 출시합니다.",
-      "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 11:39 (한국시간 20:39)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.682,
-          "pnl_pct": -109.39389821023089,
-          "unrealized_pnl": -162.71620565108338,
+          "mark_price": 3.621,
+          "pnl_pct": -112.55168533928466,
+          "unrealized_pnl": -167.4132056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2135.6568060921495,
-          "usd_val": 2133.264870469326
+          "amount": 2131.0368060921496,
+          "usd_val": 2128.3303893484126
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1978.6767465135872
+          "usd_val": 2006.0822416176534
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 938.1750778000451
+          "usd_val": 948.7002444046351
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 625.8411782156284
+          "usd_val": 626.944954544051
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 422.35634113321504
+          "usd_val": 425.35688348284
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.2337629999999997
+          "usd_val": 3.269727
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.4163657368836
+          "usd_val": 2365.084832813477
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.18871933988
+          "usd_val": 27.36632244832
         }
       ]
     }
