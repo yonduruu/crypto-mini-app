@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-15 12:51:00",
+  "updated_at": "2026-12-15 16:51:02",
   "market": {
     "fear_greed": {
       "value": 5,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0039%",
-      "ETH": "-0.0055%"
+      "BTC": "+0.0069%",
+      "ETH": "-0.0006%"
     }
   },
   "movers_6h": [
     {
       "symbol": "MEME",
-      "change_pct": 14.677728142948322,
-      "current_price": 0.0003594
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -6.056085918854428,
-      "current_price": 0.06298
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": -5.757307351638614,
-      "current_price": 0.02128
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -4.349451645064811,
-      "current_price": 0.7675
-    },
-    {
-      "symbol": "SKHYNIX",
-      "change_pct": -4.111600587371511,
-      "current_price": 848.9
-    },
-    {
-      "symbol": "ETH",
-      "change_pct": -3.702669106247467,
-      "current_price": 1378.92
+      "change_pct": 11.456680418914633,
+      "current_price": 0.0003512
     },
     {
       "symbol": "H",
-      "change_pct": 3.50104335729191,
-      "current_price": 0.004464
+      "change_pct": 8.867832847424681,
+      "current_price": 0.004481
     },
     {
       "symbol": "KGEN",
-      "change_pct": -3.3895446880269784,
-      "current_price": 0.05729
+      "change_pct": -4.9009384775808185,
+      "current_price": 0.05472
     },
     {
-      "symbol": "KBLAMINATES",
-      "change_pct": -3.3144232422210775,
-      "current_price": 2.8121
+      "symbol": "WAL",
+      "change_pct": -3.1596452328159703,
+      "current_price": 0.01747
     },
     {
       "symbol": "BTW",
-      "change_pct": -3.3119632272892177,
-      "current_price": 3.9966
+      "change_pct": 2.8712565606668763,
+      "current_price": 3.9984
+    },
+    {
+      "symbol": "DOGE",
+      "change_pct": -2.7157249233464698,
+      "current_price": 0.04442
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -2.5355490834332652,
+      "current_price": 56.89
+    },
+    {
+      "symbol": "PI",
+      "change_pct": -2.4814345227313948,
+      "current_price": 0.05384
+    },
+    {
+      "symbol": "LENOVO",
+      "change_pct": 2.1261812117843273,
+      "current_price": 2.2047
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.0669740108414785,
+      "current_price": 1.9331
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 05:43 (한국시간 14:43)"
+    },
+    {
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "title_ko": "‘그 반창고를 떼어내세요’: 비탈릭 부테린, 160비트 이더리움 보안 제안",
+      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-15 05:38 (한국시간 14:38)"
+    },
+    {
       "title": "US states sue to block CFTC’s new prediction market rule",
-      "title_ko": "미국 주들이 CFTC의 새로운 예측 시장 규제를 차단하기 위해 소송을 제기했습니다.",
+      "title_ko": "미국 주 정부, CFTC의 새로운 예측 시장 규제 시행을 막기 위해 소송 제기",
       "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-15 01:43 (한국시간 10:43)"
     },
     {
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "title_ko": "Trezor, Skladon에서 더 많은 데이터 유출로 11만 4천 명의 고객이 피해를 입었다고 밝힘",
+      "title_ko": "Trezor, Skladon에서 더 많은 데이터 유출로 11만 4천 명의 고객이 피해를 입었다고 밝혀",
       "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-14 23:39 (한국시간 08:39)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 22:52 (한국시간 07:52)"
     },
     {
       "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
       "title_ko": "매사추세츠주 최고 법원, 칼시 스포츠 계약 금지령 유지",
       "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-14 22:29 (한국시간 07:29)"
-    },
-    {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "title_ko": "미국 규제 당국, 새로운 연방 규정에 따라 스테이블코인 라이선스 발급 개시",
-      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-14 21:51 (한국시간 06:51)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.745,
-          "pnl_pct": -106.13257707694588,
-          "unrealized_pnl": -157.8652056510834,
+          "mark_price": 3.783,
+          "pnl_pct": -104.16543099655173,
+          "unrealized_pnl": -154.9392056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2140.58480609215,
-          "usd_val": 2138.636873918606
+          "amount": 2143.51080609215,
+          "usd_val": 2141.517341042484
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1995.1200435760268
+          "usd_val": 1956.0672130527325
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 942.48082777465
+          "usd_val": 921.43049456547
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 637.4732825997745
+          "usd_val": 631.6147774719929
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 418.275603537725
+          "usd_val": 414.79497441216
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.3666300000000002
+          "usd_val": 3.111885
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.937346045094
+          "usd_val": 2365.8663032757922
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.9107318658
+          "usd_val": 26.68679751168
         }
       ]
     }
