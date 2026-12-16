@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-16 20:51:01",
+  "updated_at": "2026-12-17 00:51:02",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0046%",
-      "ETH": "+0.0068%"
+      "BTC": "+0.0065%",
+      "ETH": "+0.0046%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "EDGE",
+      "change_pct": 6.831955922865012,
+      "current_price": 0.1939
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -6.394727467046675,
+      "current_price": 52.55
+    },
+    {
       "symbol": "BTW",
-      "change_pct": 20.268485239455647,
-      "current_price": 3.9151
+      "change_pct": -5.280519273230298,
+      "current_price": 3.5606
     },
     {
       "symbol": "MEME",
-      "change_pct": -6.8927181767648715,
-      "current_price": 0.000335
+      "change_pct": -5.072046109510085,
+      "current_price": 0.0003294
     },
     {
-      "symbol": "EDGE",
-      "change_pct": 4.585635359116023,
-      "current_price": 0.1893
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -4.292970670162216,
-      "current_price": 0.5841
-    },
-    {
-      "symbol": "W",
-      "change_pct": -3.940074906367044,
-      "current_price": 0.006412
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -3.7753222836095697,
-      "current_price": 0.3135
-    },
-    {
-      "symbol": "H",
-      "change_pct": 3.2101616628175575,
-      "current_price": 0.004469
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -3.0664395229982935,
-      "current_price": 0.7397
-    },
-    {
-      "symbol": "FLOKI",
-      "change_pct": 2.8551034975017813,
-      "current_price": 1.441e-05
+      "symbol": "IREN",
+      "change_pct": -4.893964110929851,
+      "current_price": 11.66
     },
     {
       "symbol": "ATH",
-      "change_pct": -2.852795739825028,
-      "current_price": 0.002554
+      "change_pct": -4.847328244274808,
+      "current_price": 0.002493
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": 4.512893982808016,
+      "current_price": 1.459e-05
+    },
+    {
+      "symbol": "H",
+      "change_pct": -4.384268214055452,
+      "current_price": 0.004449
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -4.190823256584393,
+      "current_price": 0.05784
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": -4.07271988624823,
+      "current_price": 1322.3
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 13:44 (한국시간 22:44)"
+    },
+    {
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "title_ko": "150만 ETH 출금 대기열에도 불구하고 이더리움 스테이킹은 견고한 상태 유지: Figment",
+      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 13:15 (한국시간 22:15)"
+    },
+    {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "title_ko": "AI 논문, 암호화 기술 발전 주장, 비트코인에 즉각적인 위협은 아님",
+      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 13:05 (한국시간 22:05)"
+    },
     {
       "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
       "title_ko": "ZKsync, 프로토콜 업그레이드에 대한 의무적 토큰 보유자 승인 종료 투표",
@@ -74,24 +92,6 @@
       "title_ko": "Strategy, STRC 초과 발행 인정, 비트코인 하락에 대비해 현금 확보 모색",
       "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 10:05 (한국시간 19:05)"
-    },
-    {
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "title_ko": "CryptoQuant CEO, 비트코인이 4만 달러에서 바닥을 찍거나 3만 달러까지 하락할 수 있다고 밝혀",
-      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 08:43 (한국시간 17:43)"
-    },
-    {
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "title_ko": "Zcash, Zebra 업데이트를 통해 양자 내성 결제의 주요 장애물 제거",
-      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 08:07 (한국시간 17:07)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 05:54 (한국시간 14:54)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.679,
-          "pnl_pct": -109.54919921657782,
-          "unrealized_pnl": -162.9472056510834,
+          "mark_price": 3.531,
+          "pnl_pct": -117.2107155296918,
+          "unrealized_pnl": -174.34320565108337,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2135.5028060921495,
-          "usd_val": 2132.9615577529
+          "amount": 2124.10680609215,
+          "usd_val": 2121.4941547206568
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1984.8429829120018
+          "usd_val": 1906.394753176612
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 938.1750778000451
+          "usd_val": 928.1283278593
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 623.3789079445318
+          "usd_val": 621.5958846447721
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 416.59529982193504
+          "usd_val": 413.11467069637
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.275721
+          "usd_val": 3.191805
         }
       ]
     },
@@ -156,7 +156,7 @@
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.80262562588
+          "usd_val": 26.57869127176
         }
       ]
     }
