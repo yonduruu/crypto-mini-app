@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-16 12:50:51",
+  "updated_at": "2026-12-16 16:51:03",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0012%",
-      "ETH": "+0.0041%"
+      "BTC": "-0.0010%",
+      "ETH": "+0.0044%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "APE",
-      "change_pct": 7.325762636383882,
-      "current_price": 0.0482
+      "symbol": "BTW",
+      "change_pct": 15.738491247741859,
+      "current_price": 3.7159
+    },
+    {
+      "symbol": "H",
+      "change_pct": 7.303370786516869,
+      "current_price": 0.004584
     },
     {
       "symbol": "ZHONGJI",
-      "change_pct": 6.548279689234188,
-      "current_price": 67.2
+      "change_pct": 7.171506497673671,
+      "current_price": 66.8
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 6.029462144570051,
+      "current_price": 0.0619
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 4.707233065442028,
+      "current_price": 0.1824
     },
     {
       "symbol": "SKHYNIX",
-      "change_pct": 3.642384105960259,
-      "current_price": 876.4
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 3.508156463778288,
-      "current_price": 0.05901
+      "change_pct": 4.104699583581202,
+      "current_price": 875.0
     },
     {
       "symbol": "ATH",
-      "change_pct": 3.3957845433255205,
-      "current_price": 0.002649
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -3.3130190595686204,
-      "current_price": 3.2365
+      "change_pct": 3.8431372549019605,
+      "current_price": 0.002648
     },
     {
       "symbol": "OL",
-      "change_pct": 2.691790040376858,
-      "current_price": 0.001526
+      "change_pct": 3.5810810810810874,
+      "current_price": 0.001533
     },
     {
-      "symbol": "LIT",
-      "change_pct": -2.638770664396754,
-      "current_price": 2.1732
+      "symbol": "KGEN",
+      "change_pct": 3.512757777001045,
+      "current_price": 0.05923
     },
     {
-      "symbol": "SNX",
-      "change_pct": 2.573529411764716,
-      "current_price": 0.1116
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": 2.338269680436479,
-      "current_price": 1.313
+      "symbol": "WAL",
+      "change_pct": 2.9109589041095894,
+      "current_price": 0.01803
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 05:54 (한국시간 14:54)"
+    },
+    {
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "title_ko": "암호화폐 보험사는 다음 갱신 시점에 양자 컴퓨팅 이후의 계획을 면밀히 검토할 수 있습니다.",
+      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 04:32 (한국시간 13:32)"
+    },
+    {
       "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "title_ko": "Ava Labs CEO, 터키 수사 와중에 예측 시장 홍보했다는 혐의 부인",
+      "title_ko": "Ava Labs CEO, 터키 수사 와중에 예측 시장 홍보 부인",
       "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 03:29 (한국시간 12:29)"
     },
     {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "title_ko": "이더리움 개발자가 말하는 양자 안전 지갑으로의 성급한 전환은 위험을 감수할 가치가 없습니다",
+      "title_ko": "이더리움 개발자, \"양자 안전 지갑으로 서둘러 전환하는 것은 위험을 감수할 가치가 없다\"고 밝혀",
       "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 01:55 (한국시간 10:55)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 22:31 (한국시간 07:31)"
     },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "title_ko": "15년 동안 휴면 상태였던 비트코인이 기록적인 속도로 이동: Galaxy",
       "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-15 22:02 (한국시간 07:02)"
-    },
-    {
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "title_ko": "WisdomTree, 토큰화된 ETF 주식에 대한 SEC 규제 완화 확보",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-15 21:47 (한국시간 06:47)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.686,
-          "pnl_pct": -109.18683020176836,
-          "unrealized_pnl": -162.4082056510834,
+          "mark_price": 3.708,
+          "pnl_pct": -108.04795615522438,
+          "unrealized_pnl": -160.71420565108338,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2136.0418060921497,
-          "usd_val": 2133.0513475636208
+          "amount": 2137.7358060921497,
+          "usd_val": 2134.849862753925
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2032.1174619665164
+          "usd_val": 2023.8958134352965
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 955.398077698465
+          "usd_val": 946.7865777492551
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 623.548719687366
+          "usd_val": 629.4921306865647
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 425.716948564795
+          "usd_val": 421.51618927532
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.3116849999999998
+          "usd_val": 3.338658
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2364.8243426593717
+          "usd_val": 2364.942747274874
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.38948807116
+          "usd_val": 27.11922247136
         }
       ]
     }
