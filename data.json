@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-17 00:51:02",
+  "updated_at": "2026-12-17 04:51:02",
   "market": {
     "fear_greed": {
       "value": 6,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0065%",
-      "ETH": "+0.0046%"
+      "BTC": "+0.0091%",
+      "ETH": "-0.0014%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "EDGE",
-      "change_pct": 6.831955922865012,
-      "current_price": 0.1939
-    },
-    {
-      "symbol": "MSTR",
-      "change_pct": -6.394727467046675,
-      "current_price": 52.55
+      "symbol": "FLNC",
+      "change_pct": 13.045793397231087,
+      "current_price": 6.369
     },
     {
       "symbol": "BTW",
-      "change_pct": -5.280519273230298,
-      "current_price": 3.5606
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -5.072046109510085,
-      "current_price": 0.0003294
-    },
-    {
-      "symbol": "IREN",
-      "change_pct": -4.893964110929851,
-      "current_price": 11.66
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -4.847328244274808,
-      "current_price": 0.002493
-    },
-    {
-      "symbol": "FLOKI",
-      "change_pct": 4.512893982808016,
-      "current_price": 1.459e-05
+      "change_pct": -12.639134505357333,
+      "current_price": 3.3592
     },
     {
       "symbol": "H",
-      "change_pct": -4.384268214055452,
-      "current_price": 0.004449
+      "change_pct": -7.580110497237577,
+      "current_price": 0.004182
     },
     {
-      "symbol": "KITE",
-      "change_pct": -4.190823256584393,
-      "current_price": 0.05784
+      "symbol": "LIT",
+      "change_pct": 4.922207816262253,
+      "current_price": 2.2659
     },
     {
-      "symbol": "ETH",
-      "change_pct": -4.07271988624823,
-      "current_price": 1322.3
+      "symbol": "EDGE",
+      "change_pct": -4.478398314014757,
+      "current_price": 0.1813
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -4.1166994809378865,
+      "current_price": 53.57
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -3.285665645216209,
+      "current_price": 0.05681
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -3.05153355130001,
+      "current_price": 0.06227
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": 3.0054644808743114,
+      "current_price": 1.508e-05
+    },
+    {
+      "symbol": "SKHYNIX",
+      "change_pct": 2.9675952245594113,
+      "current_price": 905.6
     }
   ],
   "news": [
+    {
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "title_ko": "제미니, 5천만 달러의 차입금 조달 모색 및 잠재적 비트코인 매각 가능성 시사",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 18:54 (한국시간 03:54)"
+    },
+    {
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "title_ko": "네덜란드 상원이 세금 개혁안을 통과시키고, 암호화폐에 대한 미실현 이익세 부과를 유지하다",
+      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 18:17 (한국시간 03:17)"
+    },
+    {
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "title_ko": "투자자들이 ETF에서 7억 8천만 달러를 인출하면서 비트코인이 43,000달러 아래로 하락했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 16:24 (한국시간 01:24)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -71,27 +89,9 @@
     },
     {
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "title_ko": "150만 ETH 출금 대기열에도 불구하고 이더리움 스테이킹은 견고한 상태 유지: Figment",
+      "title_ko": "150만 ETH 출금 대기열에도 불구하고 이더리움 스테이킹은 견고한 상태를 유지합니다. Figment",
       "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 13:15 (한국시간 22:15)"
-    },
-    {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "title_ko": "AI 논문, 암호화 기술 발전 주장, 비트코인에 즉각적인 위협은 아님",
-      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 13:05 (한국시간 22:05)"
-    },
-    {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "title_ko": "ZKsync, 프로토콜 업그레이드에 대한 의무적 토큰 보유자 승인 종료 투표",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 10:26 (한국시간 19:26)"
-    },
-    {
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "title_ko": "Strategy, STRC 초과 발행 인정, 비트코인 하락에 대비해 현금 확보 모색",
-      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 10:05 (한국시간 19:05)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.531,
-          "pnl_pct": -117.2107155296918,
-          "unrealized_pnl": -174.34320565108337,
+          "mark_price": 3.772,
+          "pnl_pct": -104.73486801982372,
+          "unrealized_pnl": -155.7862056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2124.10680609215,
-          "usd_val": 2121.4941547206568
+          "amount": 2142.6638060921496,
+          "usd_val": 2139.9640496964735
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1906.394753176612
+          "usd_val": 1947.1604271439107
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 928.1283278593
+          "usd_val": 944.39449443003
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 621.5958846447721
+          "usd_val": 623.548719687366
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 413.11467069637
+          "usd_val": 413.714779166295
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.191805
+          "usd_val": 3.209787
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2505992751803
+          "usd_val": 2365.108513736577
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.57869127176
+          "usd_val": 26.61730064316
         }
       ]
     }
