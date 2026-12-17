@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-18 04:51:03",
+  "updated_at": "2026-12-18 08:51:17",
   "market": {
     "fear_greed": {
       "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0087%",
-      "ETH": "+0.0100%"
+      "BTC": "+0.0056%",
+      "ETH": "+0.0048%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "RAY",
-      "change_pct": 5.902265428348239,
-      "current_price": 1.2201
+      "symbol": "W",
+      "change_pct": -4.376336421952957,
+      "current_price": 0.006708
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": 4.636609301664047,
-      "current_price": 73.57
+      "symbol": "DOGE",
+      "change_pct": -3.3502968617472395,
+      "current_price": 0.04558
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -3.2435215376694706,
+      "current_price": 56.38
     },
     {
       "symbol": "H",
-      "change_pct": 4.162790697674427,
-      "current_price": 0.004479
+      "change_pct": -3.179509825568559,
+      "current_price": 0.004385
     },
     {
-      "symbol": "APE",
-      "change_pct": 4.124545086938941,
-      "current_price": 0.0515
-    },
-    {
-      "symbol": "W",
-      "change_pct": 3.8231780167264064,
-      "current_price": 0.006952
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": 3.7883845126835873,
-      "current_price": 0.6219
-    },
-    {
-      "symbol": "FLOKI",
-      "change_pct": 3.7465940054495896,
-      "current_price": 1.523e-05
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 3.544303797468358,
-      "current_price": 0.001636
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 3.4666666666666632,
-      "current_price": 0.3492
+      "symbol": "KGEN",
+      "change_pct": 3.1076768016126284,
+      "current_price": 0.06138
     },
     {
       "symbol": "ETH",
-      "change_pct": 3.3583695455996967,
-      "current_price": 1488.96
+      "change_pct": -3.018205154186499,
+      "current_price": 1435.67
+    },
+    {
+      "symbol": "SKHYNIX",
+      "change_pct": -2.920400632577759,
+      "current_price": 920.8
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -2.6921194322075457,
+      "current_price": 3.976
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": -2.6770293609671896,
+      "current_price": 0.1127
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.608134800661112,
+      "current_price": 2.416
     }
   ],
   "news": [
     {
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "title_ko": "러시아와 브라질, 암호화폐 규제 사각지대 해소에 나서다",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 18:45 (한국시간 03:45)"
-    },
-    {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "title_ko": "기술주가 상승하고 유럽중앙은행(ECB)이 금리를 인상하면서 비트코인이 45,000달러 이상을 유지합니다.",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 17:35 (한국시간 02:35)"
-    },
-    {
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "title_ko": "민주당이 의회를 장악하면서 암호화폐 로비가 워싱턴 전략을 재정비하다",
-      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 17:12 (한국시간 02:12)"
-    },
-    {
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "title_ko": "AI가 보안 위협을 재구성함에 따라 2026년 암호화폐 도난이 사상 최고액인 100억 달러에 달할 전망: Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 14:00 (한국시간 23:00)"
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "title_ko": "북한 해커의 80억 달러 기록, AI IPO가 암호화폐에 타격을 줄 수 있다: Asia Express",
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 22:02 (한국시간 07:02)"
     },
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 13:20 (한국시간 22:20)"
+      "published": "12-17 21:59 (한국시간 06:59)"
+    },
+    {
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "title_ko": "Base는 Coinbase, Ledger 및 Uniswap과 함께 양자 보안 그룹을 구성합니다.",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 21:44 (한국시간 06:44)"
+    },
+    {
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "title_ko": "스테이블코인 거래 승인을 앞두고 있는 일본 대형 은행: 보고서",
+      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 20:55 (한국시간 05:55)"
+    },
+    {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "title_ko": "S&P는 솔라나(Solana)와 베이스(Base)에 앞서 이더리움의 DeFi 대출 위험이 가장 낮은 것으로 평가했습니다.",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 20:05 (한국시간 05:05)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.182,
-          "pnl_pct": -83.51039715241325,
-          "unrealized_pnl": -124.21620565108336,
+          "mark_price": 4.163,
+          "pnl_pct": -84.49397019261032,
+          "unrealized_pnl": -125.67920565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2174.2338060921497,
-          "usd_val": 2171.950860595753
+          "amount": 2172.7708060921495,
+          "usd_val": 2169.4030113427066
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2092.7521198842633
+          "usd_val": 2045.8202095185495
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1077.872743642785
+          "usd_val": 1050.124577139775
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 750.9924326844707
+          "usd_val": 757.7849023978407
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 445.16046299036503
+          "usd_val": 437.35905288134
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.47652
+          "usd_val": 3.433563
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.629494044788
+          "usd_val": 2364.445447889764
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.64043170452
+          "usd_val": 28.13850987632
         }
       ]
     }
