@@ -1,71 +1,89 @@
 {
-  "updated_at": "2026-12-18 00:50:59",
+  "updated_at": "2026-12-18 04:51:03",
   "market": {
     "fear_greed": {
       "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0061%",
+      "BTC": "+0.0087%",
       "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ETH",
-      "change_pct": 4.5590342890145426,
-      "current_price": 1466.43
+      "symbol": "RAY",
+      "change_pct": 5.902265428348239,
+      "current_price": 1.2201
     },
     {
-      "symbol": "KGEN",
-      "change_pct": 3.8826574633304487,
-      "current_price": 0.0602
+      "symbol": "ZHONGJI",
+      "change_pct": 4.636609301664047,
+      "current_price": 73.57
     },
     {
-      "symbol": "MSTR",
-      "change_pct": 3.7424618659098963,
-      "current_price": 58.49
+      "symbol": "H",
+      "change_pct": 4.162790697674427,
+      "current_price": 0.004479
     },
     {
-      "symbol": "APT",
-      "change_pct": 3.486624586714758,
-      "current_price": 0.3443
+      "symbol": "APE",
+      "change_pct": 4.124545086938941,
+      "current_price": 0.0515
     },
     {
       "symbol": "W",
-      "change_pct": 3.22145639796224,
-      "current_price": 0.006889
+      "change_pct": 3.8231780167264064,
+      "current_price": 0.006952
     },
     {
-      "symbol": "SKHYNIX",
-      "change_pct": 3.065134099616858,
-      "current_price": 941.5
+      "symbol": "VANA",
+      "change_pct": 3.7883845126835873,
+      "current_price": 0.6219
     },
     {
-      "symbol": "MEME",
-      "change_pct": 2.931596091205203,
-      "current_price": 0.0003476
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 2.8742950700382095,
-      "current_price": 0.5655
+      "symbol": "FLOKI",
+      "change_pct": 3.7465940054495896,
+      "current_price": 1.523e-05
     },
     {
       "symbol": "OL",
-      "change_pct": 2.8132992327365716,
-      "current_price": 0.001608
+      "change_pct": 3.544303797468358,
+      "current_price": 0.001636
     },
     {
-      "symbol": "BTW",
-      "change_pct": 2.775826707498672,
-      "current_price": 3.6581
+      "symbol": "APT",
+      "change_pct": 3.4666666666666632,
+      "current_price": 0.3492
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": 3.3583695455996967,
+      "current_price": 1488.96
     }
   ],
   "news": [
     {
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "title_ko": "러시아와 브라질, 암호화폐 규제 사각지대 해소에 나서다",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 18:45 (한국시간 03:45)"
+    },
+    {
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "title_ko": "기술주가 상승하고 유럽중앙은행(ECB)이 금리를 인상하면서 비트코인이 45,000달러 이상을 유지합니다.",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 17:35 (한국시간 02:35)"
+    },
+    {
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "title_ko": "민주당이 의회를 장악하면서 암호화폐 로비가 워싱턴 전략을 재정비하다",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 17:12 (한국시간 02:12)"
+    },
+    {
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "title_ko": "AI가 보안 위협을 재구성함에 따라 2026년 암호화폐 도난 피해가 100억 달러에 달할 것으로 예상: Chainalysis",
+      "title_ko": "AI가 보안 위협을 재구성함에 따라 2026년 암호화폐 도난이 사상 최고액인 100억 달러에 달할 전망: Chainalysis",
       "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-17 14:00 (한국시간 23:00)"
     },
@@ -74,24 +92,6 @@
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-17 13:20 (한국시간 22:20)"
-    },
-    {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "title_ko": "미국에서 수십억 달러가 유출된 후 2027년 회복이 불확실한 암호화폐 ETF",
-      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 13:13 (한국시간 22:13)"
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "title_ko": "토큰화된 주식, 밈코인에서 예상치 못한 성장 동력을 찾다",
-      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 13:00 (한국시간 22:00)"
-    },
-    {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "title_ko": "Fireblocks, 자사 보안 도구가 잠재적인 암호화폐 도난 5억 달러를 예방했다고 주장",
-      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 12:30 (한국시간 21:30)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.053,
-          "pnl_pct": -90.18834042533021,
-          "unrealized_pnl": -134.1492056510834,
+          "mark_price": 4.182,
+          "pnl_pct": -83.51039715241325,
+          "unrealized_pnl": -124.21620565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2164.3008060921497,
-          "usd_val": 2161.9633612215703
+          "amount": 2174.2338060921497,
+          "usd_val": 2171.950860595753
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2082.1324905314373
+          "usd_val": 2092.7521198842633
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1030.987910585975
+          "usd_val": 1077.872743642785
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 716.4357430177008
+          "usd_val": 750.9924326844707
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 437.239031187355
+          "usd_val": 445.16046299036503
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.4605360000000003
+          "usd_val": 3.47652
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.5584512754863
+          "usd_val": 2365.629494044788
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.13078800204
+          "usd_val": 28.64043170452
         }
       ]
     }
