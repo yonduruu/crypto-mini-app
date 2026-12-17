@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-17 20:50:55",
+  "updated_at": "2026-12-18 00:50:59",
   "market": {
     "fear_greed": {
       "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0097%",
+      "BTC": "+0.0061%",
       "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "SUI",
-      "change_pct": 4.608808771603778,
-      "current_price": 0.5629
+      "symbol": "ETH",
+      "change_pct": 4.5590342890145426,
+      "current_price": 1466.43
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": 4.200737534070874,
-      "current_price": 0.06499
+      "symbol": "KGEN",
+      "change_pct": 3.8826574633304487,
+      "current_price": 0.0602
     },
     {
-      "symbol": "MEME",
-      "change_pct": 3.6155468514612896,
-      "current_price": 0.0003439
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": 3.2804811372334597,
-      "current_price": 0.01889
-    },
-    {
-      "symbol": "XLM",
-      "change_pct": 2.989083347773357,
-      "current_price": 0.11887
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 2.965958881024612,
-      "current_price": 0.0611
+      "symbol": "MSTR",
+      "change_pct": 3.7424618659098963,
+      "current_price": 58.49
     },
     {
       "symbol": "APT",
-      "change_pct": 2.831050228310495,
-      "current_price": 0.3378
+      "change_pct": 3.486624586714758,
+      "current_price": 0.3443
     },
     {
-      "symbol": "FLNC",
-      "change_pct": 2.82156368221941,
-      "current_price": 6.523
+      "symbol": "W",
+      "change_pct": 3.22145639796224,
+      "current_price": 0.006889
     },
     {
-      "symbol": "RAY",
-      "change_pct": 2.8171509567682538,
-      "current_price": 1.1606
+      "symbol": "SKHYNIX",
+      "change_pct": 3.065134099616858,
+      "current_price": 941.5
     },
     {
-      "symbol": "ETH",
-      "change_pct": 2.68973517996018,
-      "current_price": 1433.98
+      "symbol": "MEME",
+      "change_pct": 2.931596091205203,
+      "current_price": 0.0003476
+    },
+    {
+      "symbol": "SUI",
+      "change_pct": 2.8742950700382095,
+      "current_price": 0.5655
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 2.8132992327365716,
+      "current_price": 0.001608
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": 2.775826707498672,
+      "current_price": 3.6581
     }
   ],
   "news": [
     {
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "title_ko": "솔라나 공동 창업자, 2027년 1분기 양자 내성 블록 확정성 목표",
-      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 11:39 (한국시간 20:39)"
-    },
-    {
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "title_ko": "EU, 암호화폐 기업을 대상으로 하는 22차 러시아 제재 패키지 채택",
-      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 10:51 (한국시간 19:51)"
-    },
-    {
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "title_ko": "Zcash, 최신 네트워크 업그레이드에서 양자 내성 결제 활성화",
-      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 09:26 (한국시간 18:26)"
-    },
-    {
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "title_ko": "미-중 반도체 협상 낙관론에 힘입어 기술주가 상승하면서 비트코인이 45,000달러를 회복했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 08:17 (한국시간 17:17)"
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "title_ko": "AI가 보안 위협을 재구성함에 따라 2026년 암호화폐 도난 피해가 100억 달러에 달할 것으로 예상: Chainalysis",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 14:00 (한국시간 23:00)"
     },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 06:00 (한국시간 15:00)"
+      "published": "12-17 13:20 (한국시간 22:20)"
+    },
+    {
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "title_ko": "미국에서 수십억 달러가 유출된 후 2027년 회복이 불확실한 암호화폐 ETF",
+      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 13:13 (한국시간 22:13)"
+    },
+    {
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "title_ko": "토큰화된 주식, 밈코인에서 예상치 못한 성장 동력을 찾다",
+      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 13:00 (한국시간 22:00)"
+    },
+    {
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "title_ko": "Fireblocks, 자사 보안 도구가 잠재적인 암호화폐 도난 5억 달러를 예방했다고 주장",
+      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 12:30 (한국시간 21:30)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.883,
-          "pnl_pct": -98.9887307849882,
-          "unrealized_pnl": -147.23920565108338,
+          "mark_price": 4.053,
+          "pnl_pct": -90.18834042533021,
+          "unrealized_pnl": -134.1492056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2151.2108060921496,
-          "usd_val": 2148.672377340961
+          "amount": 2164.3008060921497,
+          "usd_val": 2161.9633612215703
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2057.467544937778
+          "usd_val": 2082.1324905314373
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1006.1102440660351
+          "usd_val": 1030.987910585975
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 704.7187327621375
+          "usd_val": 716.4357430177008
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 429.91770785427
+          "usd_val": 437.239031187355
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.301695
+          "usd_val": 3.4605360000000003
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2979611213814
+          "usd_val": 2365.5584512754863
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.65975367096
+          "usd_val": 28.13078800204
         }
       ]
     }
