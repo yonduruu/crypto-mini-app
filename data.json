@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-17 08:51:00",
+  "updated_at": "2026-12-17 12:50:54",
   "market": {
     "fear_greed": {
-      "value": 6,
+      "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0075%",
-      "ETH": "+0.0016%"
+      "BTC": "+0.0065%",
+      "ETH": "-0.0010%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "BTW",
+      "change_pct": 11.764884660973172,
+      "current_price": 3.6774
+    },
+    {
       "symbol": "LIT",
-      "change_pct": 8.679103425590917,
-      "current_price": 2.3128
-    },
-    {
-      "symbol": "IREN",
-      "change_pct": 5.536626916524705,
-      "current_price": 12.39
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 5.350978135788264,
-      "current_price": 0.1831
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 5.226480836236948,
-      "current_price": 0.002416
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": 4.156040426938702,
-      "current_price": 1.1027
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": 3.914686825053996,
-      "current_price": 3.849
-    },
-    {
-      "symbol": "MSTR",
-      "change_pct": 3.7383177570093475,
-      "current_price": 54.39
-    },
-    {
-      "symbol": "SKHYNIX",
-      "change_pct": 3.6823022886924996,
-      "current_price": 915.1
+      "change_pct": 10.130111524163583,
+      "current_price": 2.4885
     },
     {
       "symbol": "LPT",
-      "change_pct": 3.5645736221551836,
-      "current_price": 0.7554
+      "change_pct": 8.01199073443248,
+      "current_price": 0.7927
     },
     {
-      "symbol": "ETH",
-      "change_pct": 3.356323591052849,
-      "current_price": 1356.19
+      "symbol": "PUMP",
+      "change_pct": 7.925010651896036,
+      "current_price": 0.002533
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 4.946889226100151,
+      "current_price": 0.03458
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 4.425436965414644,
+      "current_price": 56.16
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": -3.9935322472390027,
+      "current_price": 6.2938
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": 3.8246268656716347,
+      "current_price": 0.1113
+    },
+    {
+      "symbol": "NEIRO",
+      "change_pct": 3.6827195467422227,
+      "current_price": 3.66e-05
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 3.6278423884742255,
+      "current_price": 0.0597
     }
   ],
   "news": [
     {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "title_ko": "SEC 직원이 특정 DeFi 대출 활동은 등록이 필요하지 않다고 말함",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 00:44 (한국시간 09:44)"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "title_ko": "로빈후드, 미국 국립은행 인가를 추구하는 암호화폐 기업 대열에 합류",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-16 23:54 (한국시간 08:54)"
+    },
+    {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 22:18 (한국시간 07:18)"
     },
     {
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "title_ko": "AI 경제가 변화함에 따라 비트코인 ​​채굴이 다시 돌아올 수 있습니다: Schwab 전략가",
+      "title_ko": "AI 경제가 변화함에 따라 비트코인 채굴이 다시 부활할 수 있다고 슈왑 전략가가 전망합니다.",
       "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 21:44 (한국시간 06:44)"
     },
     {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "title_ko": "암호화폐 플랫폼이 입지를 굳히면서 상품 시장은 연중무휴 24시간 거래로 분할됩니다.",
+      "title_ko": "암호화폐 플랫폼이 입지를 다지면서 상품 시장이 연중무휴 거래로 분할됨",
       "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-16 21:19 (한국시간 06:19)"
-    },
-    {
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "title_ko": "Drift Foundation은 Velocity 폐쇄에도 불구하고 복구 노력이 계속될 것이라고 밝혔습니다.",
-      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 20:20 (한국시간 05:20)"
-    },
-    {
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "title_ko": "Gemini는 5천만 달러의 부채 인상을 추구하고 잠재적인 비트코인 ​​판매를 표시합니다.",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 18:54 (한국시간 03:54)"
     }
   ],
   "accounts": [
@@ -104,37 +104,37 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.78,
-          "pnl_pct": -104.32073200289867,
-          "unrealized_pnl": -155.1702056510834,
+          "mark_price": 3.801,
+          "pnl_pct": -103.23362495847029,
+          "unrealized_pnl": -153.55320565108337,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2143.2798060921496,
-          "usd_val": 2140.49354234423
+          "amount": 2144.8968060921497,
+          "usd_val": 2142.065542308108
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1951.6138200983216
+          "usd_val": 2016.0167335928775
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 956.83332769
+          "usd_val": 993.1929941422201
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 627.7940132582222
+          "usd_val": 654.0299275261139
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 416.59529982193504
+          "usd_val": 423.796601461035
         },
         {
           "coin": "SPACE",
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.0137900441755
+          "usd_val": 2364.9664281979744
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 26.80262562588
+          "usd_val": 27.265938082679998
         }
       ]
     }
