@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-17 16:51:00",
+  "updated_at": "2026-12-17 20:50:55",
   "market": {
     "fear_greed": {
       "value": 8,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0060%",
-      "ETH": "+0.0031%"
+      "BTC": "+0.0097%",
+      "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "LAYER",
-      "change_pct": 6.788825473115044,
-      "current_price": 0.03555
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": -5.0350242113676025,
-      "current_price": 6.06
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 4.990403071017277,
-      "current_price": 0.06017
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 4.956629491945472,
-      "current_price": 0.002541
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 4.79425714651968,
-      "current_price": 2.4525
-    },
-    {
-      "symbol": "XLM",
-      "change_pct": 4.757272968432231,
-      "current_price": 0.11847
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 4.754408060453401,
-      "current_price": 0.3327
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": 4.448563484708061,
-      "current_price": 0.1127
-    },
-    {
       "symbol": "SUI",
-      "change_pct": 4.272692745917219,
-      "current_price": 0.5491
+      "change_pct": 4.608808771603778,
+      "current_price": 0.5629
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 4.200737534070874,
+      "current_price": 0.06499
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": 3.6155468514612896,
+      "current_price": 0.0003439
     },
     {
       "symbol": "WAL",
-      "change_pct": 4.272062956717258,
-      "current_price": 0.01855
+      "change_pct": 3.2804811372334597,
+      "current_price": 0.01889
+    },
+    {
+      "symbol": "XLM",
+      "change_pct": 2.989083347773357,
+      "current_price": 0.11887
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 2.965958881024612,
+      "current_price": 0.0611
+    },
+    {
+      "symbol": "APT",
+      "change_pct": 2.831050228310495,
+      "current_price": 0.3378
+    },
+    {
+      "symbol": "FLNC",
+      "change_pct": 2.82156368221941,
+      "current_price": 6.523
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": 2.8171509567682538,
+      "current_price": 1.1606
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": 2.68973517996018,
+      "current_price": 1433.98
     }
   ],
   "news": [
+    {
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "title_ko": "솔라나 공동 창업자, 2027년 1분기 양자 내성 블록 확정성 목표",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 11:39 (한국시간 20:39)"
+    },
+    {
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "title_ko": "EU, 암호화폐 기업을 대상으로 하는 22차 러시아 제재 패키지 채택",
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 10:51 (한국시간 19:51)"
+    },
+    {
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "title_ko": "Zcash, 최신 네트워크 업그레이드에서 양자 내성 결제 활성화",
+      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 09:26 (한국시간 18:26)"
+    },
+    {
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "title_ko": "미-중 반도체 협상 낙관론에 힘입어 기술주가 상승하면서 비트코인이 45,000달러를 회복했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-17 08:17 (한국시간 17:17)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-17 06:00 (한국시간 15:00)"
-    },
-    {
-      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "title_ko": "저스틴 드레이크, 토네이도 캐시 사용자들에게 '향후 며칠 내' 탈퇴를 촉구",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 05:14 (한국시간 14:14)"
-    },
-    {
-      "title": "SEC staff says certain DeFi lending activities don’t require registration",
-      "title_ko": "SEC 직원은 특정 DeFi 대출 활동에 등록이 필요하지 않다고 말합니다.",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-17 00:44 (한국시간 09:44)"
-    },
-    {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "title_ko": "로빈후드, 미국 국립은행 인가를 추구하는 암호화폐 기업 대열에 합류",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 23:54 (한국시간 08:54)"
-    },
-    {
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "title_ko": "AI 경제가 변화함에 따라 비트코인 채굴이 다시 부활할 수 있다고 슈왑 전략가가 전망합니다.",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-16 21:44 (한국시간 06:44)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 3.816,
-          "pnl_pct": -102.4571199267358,
-          "unrealized_pnl": -152.3982056510834,
+          "mark_price": 3.883,
+          "pnl_pct": -98.9887307849882,
+          "unrealized_pnl": -147.23920565108338,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2146.0518060921495,
-          "usd_val": 2143.4550834067777
+          "amount": 2151.2108060921496,
+          "usd_val": 2148.672377340961
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2035.5431488545248
+          "usd_val": 2057.467544937778
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1003.239744082965
+          "usd_val": 1006.1102440660351
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 725.0112360308303
+          "usd_val": 704.7187327621375
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 424.39670993096
+          "usd_val": 429.91770785427
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.2887079999999997
+          "usd_val": 3.301695
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.22691835208
+          "usd_val": 2365.2979611213814
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.30454745408
+          "usd_val": 27.65975367096
         }
       ]
     }
