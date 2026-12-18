@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-18 16:51:14",
+  "updated_at": "2026-12-18 20:51:04",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0010%",
-      "ETH": "-0.0058%"
+      "BTC": "+0.0034%",
+      "ETH": "-0.0007%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ZHONGJI",
-      "change_pct": -6.042212718995717,
-      "current_price": 68.11
+      "symbol": "H",
+      "change_pct": -6.73120216118865,
+      "current_price": 0.004143
     },
     {
-      "symbol": "FLOKI",
-      "change_pct": 5.123216601815807,
-      "current_price": 1.621e-05
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": 4.62562784721412,
-      "current_price": 3.5828
-    },
-    {
-      "symbol": "SKHYNIX",
-      "change_pct": -3.777378055232256,
-      "current_price": 909.4
-    },
-    {
-      "symbol": "XLM",
-      "change_pct": -2.7447089947089975,
-      "current_price": 0.11764
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 2.646436132674667,
-      "current_price": 0.08727
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -2.4960169941582486,
-      "current_price": 0.1836
+      "symbol": "PI",
+      "change_pct": 4.438280166435504,
+      "current_price": 0.05271
     },
     {
       "symbol": "LPT",
-      "change_pct": -2.2948717948717983,
-      "current_price": 0.7621
+      "change_pct": -3.0498836908762037,
+      "current_price": 0.7502
     },
     {
-      "symbol": "LAYER",
-      "change_pct": -2.2021456804065584,
-      "current_price": 0.03464
+      "symbol": "FLOKI",
+      "change_pct": 2.890932982917209,
+      "current_price": 1.566e-05
     },
     {
-      "symbol": "NVD",
-      "change_pct": 2.094129063561376,
-      "current_price": 5.2604
+      "symbol": "KGEN",
+      "change_pct": -2.828808323849789,
+      "current_price": 0.05977
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": -2.820670048497685,
+      "current_price": 3.4866
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -2.2988505747126373,
+      "current_price": 0.00034
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 2.2978926062626517,
+      "current_price": 0.08592
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -1.806853582554527,
+      "current_price": 0.001576
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 1.7543859649122768,
+      "current_price": 0.00261
     }
   ],
   "news": [
     {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "title_ko": "OKX, 유럽 거래량 급증의 원인을 규제 대상 파생상품으로 꼽다",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 11:03 (한국시간 20:03)"
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "title_ko": "비트코인 개발자들이 양자 도난으로부터 BTC를 보호하기 위한 '웨이스톤'을 공개했습니다.",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 09:54 (한국시간 18:54)"
+    },
+    {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "title_ko": "비트코인이 45,000달러 아래로 떨어지면서 Ether는 USDT에서 2위 자리를 되찾았습니다.",
+      "title_ko": "이더리움, 비트코인이 45,000달러 아래로 하락하면서 USDT로부터 2위 자리를 되찾다",
       "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 07:24 (한국시간 16:24)"
     },
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "title_ko": "오늘의 암호화폐 소식을 전해드립니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 06:00 (한국시간 15:00)"
     },
     {
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "title_ko": "암호화 회사는 Ethereum의 양자 업그레이드에 유연성을 제공합니다.",
+      "title_ko": "암호화폐 기업, 이더리움의 양자 업그레이드에 유연성 확보 필요성 제기",
       "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 04:43 (한국시간 13:43)"
-    },
-    {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "title_ko": "Coinbase, 호주에서 소매 무기한 선물 제공에 OKX에 합류",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 01:45 (한국시간 10:45)"
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "title_ko": "Block은 Cash App 자금 세탁 방지 실패에 대해 9억 6400만 달러의 벌금에 동의합니다.",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 00:18 (한국시간 09:18)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.127,
-          "pnl_pct": -86.35758226877323,
-          "unrealized_pnl": -128.4512056510834,
+          "mark_price": 4.153,
+          "pnl_pct": -85.0116402137667,
+          "unrealized_pnl": -126.44920565108342,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2169.9988060921496,
-          "usd_val": 2167.0910076919863
+          "amount": 2172.0008060921496,
+          "usd_val": 2169.4812851570828
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2073.5682733114168
+          "usd_val": 2033.4877367217198
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1062.0849937359
+          "usd_val": 1041.99149385441
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 756.3415025837494
+          "usd_val": 757.9547141406748
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 437.71911796329505
+          "usd_val": 433.39833697983505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.587409
+          "usd_val": 3.539457
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2364.942747274874
+          "usd_val": 2365.3690038906825
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.16167549916
+          "usd_val": 27.88368802508
         }
       ]
     }
