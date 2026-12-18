@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-19 00:51:08",
+  "updated_at": "2026-12-19 04:51:06",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0045%",
-      "ETH": "+0.0018%"
+      "BTC": "+0.0048%",
+      "ETH": "+0.0053%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "IREN",
-      "change_pct": 5.942142298670849,
-      "current_price": 13.55
+      "symbol": "OL",
+      "change_pct": 16.97276757441417,
+      "current_price": 0.001847
     },
     {
-      "symbol": "ETH",
-      "change_pct": 3.533894401875802,
-      "current_price": 1483.62
+      "symbol": "H",
+      "change_pct": 8.062200956937811,
+      "current_price": 0.004517
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": 5.736216573126436,
+      "current_price": 1.2811
+    },
+    {
+      "symbol": "IREN",
+      "change_pct": 5.5555555555555465,
+      "current_price": 13.68
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 5.305343511450391,
+      "current_price": 0.002759
     },
     {
       "symbol": "UNI",
-      "change_pct": 2.9514757378689205,
-      "current_price": 4.116
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 2.838747439274213,
-      "current_price": 0.3514
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 2.5851197982345537,
-      "current_price": 0.001627
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 2.464725843900703,
-      "current_price": 0.5737
+      "change_pct": 5.28689551490854,
+      "current_price": 4.202
     },
     {
       "symbol": "MSTR",
-      "change_pct": 2.331790672837313,
-      "current_price": 57.49
+      "change_pct": 5.189441551445503,
+      "current_price": 58.58
     },
     {
-      "symbol": "ACU",
-      "change_pct": -2.1104832199284953,
-      "current_price": 0.08488
+      "symbol": "ETH",
+      "change_pct": 4.833264602889465,
+      "current_price": 1499.86
     },
     {
-      "symbol": "KITE",
-      "change_pct": 2.012882447665058,
-      "current_price": 0.06335
+      "symbol": "APT",
+      "change_pct": 4.673439767779391,
+      "current_price": 0.3606
     },
     {
-      "symbol": "KGEN",
-      "change_pct": -1.93855758173156,
-      "current_price": 0.05969
+      "symbol": "APE",
+      "change_pct": 4.1865079365079385,
+      "current_price": 0.05251
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "title_ko": "일본이 31년 만에 최고 금리를 인상하면서 비트코인이 45,000달러를 회복했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 17:40 (한국시간 02:40)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -71,7 +77,7 @@
     },
     {
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "title_ko": "Bitget, 현물 및 마진 암호화폐 거래를 위한 두바이 라이선스 확보",
+      "title_ko": "Bitget, 현물 및 마진 암호화폐 거래를 위한 두바이 라이선스 획득",
       "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 14:35 (한국시간 23:35)"
     },
@@ -83,15 +89,9 @@
     },
     {
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "title_ko": "Aave, 이더리움에서 켈프 부채를 청산하기 위해 5,300만 달러의 재무 기여 검토",
+      "title_ko": "Aave, 이더리움에서 켈프(Kelp) 부채를 청산하기 위해 5,300만 달러의 재무 기여 검토",
       "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 12:00 (한국시간 21:00)"
-    },
-    {
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "title_ko": "OKX, 유럽 거래량 급증의 원인을 규제 대상 파생상품으로 꼽다",
-      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 11:03 (한국시간 20:03)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.421,
-          "pnl_pct": -71.13808364677642,
-          "unrealized_pnl": -105.81320565108336,
+          "mark_price": 4.6,
+          "pnl_pct": -61.87179026807773,
+          "unrealized_pnl": -92.03020565108342,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2192.6368060921495,
-          "usd_val": 2190.26875834157
+          "amount": 2206.4198060921494,
+          "usd_val": 2204.2354504841182
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2044.7925034521472
+          "usd_val": 2078.0216662658277
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1061.606577072055
+          "usd_val": 1089.3547435750652
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 779.1811819949561
+          "usd_val": 792.1717803217763
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 434.358510531715
+          "usd_val": 446.72074501217
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.6543419999999998
+          "usd_val": 3.5674289999999997
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.582132198587
+          "usd_val": 2365.74789866029
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.945463019319998
+          "usd_val": 28.74081607016
         }
       ]
     }
