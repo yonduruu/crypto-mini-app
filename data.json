@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-19 04:51:06",
+  "updated_at": "2026-12-19 08:51:04",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0048%",
-      "ETH": "+0.0053%"
+      "BTC": "+0.0060%",
+      "ETH": "+0.0025%"
     }
   },
   "movers_6h": [
     {
       "symbol": "OL",
-      "change_pct": 16.97276757441417,
-      "current_price": 0.001847
-    },
-    {
-      "symbol": "H",
-      "change_pct": 8.062200956937811,
-      "current_price": 0.004517
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": 5.736216573126436,
-      "current_price": 1.2811
-    },
-    {
-      "symbol": "IREN",
-      "change_pct": 5.5555555555555465,
-      "current_price": 13.68
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 5.305343511450391,
-      "current_price": 0.002759
+      "change_pct": 7.433920704845823,
+      "current_price": 0.001951
     },
     {
       "symbol": "UNI",
-      "change_pct": 5.28689551490854,
-      "current_price": 4.202
+      "change_pct": 5.730174081237913,
+      "current_price": 4.373
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": 3.6771837736064428,
+      "current_price": 3.6343
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 3.6521084337349343,
+      "current_price": 0.002753
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": 3.4256443092684448,
+      "current_price": 1.2922
     },
     {
       "symbol": "MSTR",
-      "change_pct": 5.189441551445503,
-      "current_price": 58.58
+      "change_pct": 3.2424974129010047,
+      "current_price": 59.86
     },
     {
-      "symbol": "ETH",
-      "change_pct": 4.833264602889465,
-      "current_price": 1499.86
+      "symbol": "ACU",
+      "change_pct": -3.110747281019775,
+      "current_price": 0.08285
     },
     {
-      "symbol": "APT",
-      "change_pct": 4.673439767779391,
-      "current_price": 0.3606
+      "symbol": "MEME",
+      "change_pct": 3.0915920254261744,
+      "current_price": 0.0003568
     },
     {
-      "symbol": "APE",
-      "change_pct": 4.1865079365079385,
-      "current_price": 0.05251
+      "symbol": "LIT",
+      "change_pct": 2.866436267534052,
+      "current_price": 2.53
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": 2.854230377166165,
+      "current_price": 0.02018
     }
   ],
   "news": [
     {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "title_ko": "일본이 31년 만에 최고 금리를 인상하면서 비트코인이 45,000달러를 회복했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 17:40 (한국시간 02:40)"
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "title_ko": "Binance, EU 제재에 따라 KuCoin 거래 제한",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 22:05 (한국시간 07:05)"
     },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 14:43 (한국시간 23:43)"
+      "published": "12-18 21:58 (한국시간 06:58)"
     },
     {
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "title_ko": "Bitget, 현물 및 마진 암호화폐 거래를 위한 두바이 라이선스 획득",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 14:35 (한국시간 23:35)"
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "title_ko": "Bittensor, 양자 내성 서명으로 업그레이드 및 비상 '킬 스위치' 도입",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 21:31 (한국시간 06:31)"
     },
     {
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "title_ko": "월드 리버티 파이낸셜, 저스틴 선의 법적 비용 36,500달러 지불에 동의",
-      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 13:51 (한국시간 22:51)"
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "title_ko": "텍사스, 비트코인 채굴자 및 AI 데이터 센터에 대한 새로운 전력망 요금 도입",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 21:09 (한국시간 06:09)"
     },
     {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "title_ko": "Aave, 이더리움에서 켈프(Kelp) 부채를 청산하기 위해 5,300만 달러의 재무 기여 검토",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 12:00 (한국시간 21:00)"
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "title_ko": "프랑스 의회, 스테이블코인 스왑세 없이 2027년 예산안 통과",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-18 20:49 (한국시간 05:49)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.6,
-          "pnl_pct": -61.87179026807773,
-          "unrealized_pnl": -92.03020565108342,
+          "mark_price": 4.722,
+          "pnl_pct": -55.55621600997019,
+          "unrealized_pnl": -82.63620565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2206.4198060921494,
-          "usd_val": 2204.2354504841182
+          "amount": 2215.8138060921497,
+          "usd_val": 2213.797415528606
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2078.0216662658277
+          "usd_val": 2074.2534106890184
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1089.3547435750652
+          "usd_val": 1080.2648269620101
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 792.1717803217763
+          "usd_val": 781.9830757517213
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.72074501217
+          "usd_val": 446.00061484826006
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.5674289999999997
+          "usd_val": 3.575421
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.74789866029
+          "usd_val": 2365.9610269681943
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.74081607016
+          "usd_val": 28.69448482448
         }
       ]
     }
