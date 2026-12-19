@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-19 20:50:56",
+  "updated_at": "2026-12-20 00:51:10",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0100%",
-      "ETH": "+0.0100%"
+      "BTC": "+0.0040%",
+      "ETH": "+0.0065%"
     }
   },
   "movers_6h": [
     {
       "symbol": "OL",
-      "change_pct": 3.6996735582154474,
-      "current_price": 0.001906
-    },
-    {
-      "symbol": "FLOKI",
-      "change_pct": 3.0131826741996157,
-      "current_price": 1.641e-05
-    },
-    {
-      "symbol": "AIXBT",
-      "change_pct": -2.912621359223305,
-      "current_price": 0.011
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -2.7904171920399072,
-      "current_price": 3.5464
+      "change_pct": 9.368308351177731,
+      "current_price": 0.002043
     },
     {
       "symbol": "PI",
-      "change_pct": -2.4555616639179054,
-      "current_price": 0.05323
+      "change_pct": -4.6335610116300625,
+      "current_price": 0.05166
     },
     {
-      "symbol": "LIT",
-      "change_pct": 2.274550706033384,
-      "current_price": 2.5495
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": 2.2541966426858426,
-      "current_price": 0.02132
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -2.0798668885191223,
-      "current_price": 0.002354
+      "symbol": "SUI",
+      "change_pct": -3.041519150305748,
+      "current_price": 0.6025
     },
     {
       "symbol": "ACU",
-      "change_pct": -1.8804243008678951,
-      "current_price": 0.0814
+      "change_pct": -2.704967085577496,
+      "current_price": 0.08129
     },
     {
-      "symbol": "DOGE",
-      "change_pct": 1.824447597810659,
-      "current_price": 0.05023
+      "symbol": "APT",
+      "change_pct": -2.51100181206316,
+      "current_price": 0.3766
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": -2.2589052997393555,
+      "current_price": 0.0225
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -2.0057306590257857,
+      "current_price": 0.0684
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": -1.992789621597065,
+      "current_price": 3.4525
+    },
+    {
+      "symbol": "H",
+      "change_pct": -1.9901610017889209,
+      "current_price": 0.004383
+    },
+    {
+      "symbol": "LPT",
+      "change_pct": -1.8530270338875565,
+      "current_price": 0.7733
     }
   ],
   "news": [
@@ -77,7 +77,7 @@
     },
     {
       "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "title_ko": "Bittensor, 양자 내성 서명으로 업그레이드 및 비상 '킬 스위치' 도입",
+      "title_ko": "Bittensor, 긴급 '킬 스위치'를 갖춘 양자 내성 서명으로 업그레이드",
       "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 21:31 (한국시간 06:31)"
     },
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.73,
-          "pnl_pct": -55.14207999304509,
-          "unrealized_pnl": -82.02020565108336,
+          "mark_price": 4.734,
+          "pnl_pct": -54.93501198458257,
+          "unrealized_pnl": -81.7122056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2216.4298060921496,
-          "usd_val": 2214.612333651154
+          "amount": 2216.7378060921496,
+          "usd_val": 2215.0974201156414
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2098.918356282678
+          "usd_val": 2094.4649633282675
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1108.01299346502
+          "usd_val": 1112.79716010347
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 791.1529098647707
+          "usd_val": 787.3321456510001
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 454.522155121195
+          "usd_val": 452.841851405405
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.542454
+          "usd_val": 3.529467
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.150474352998
+          "usd_val": 2366.292559891601
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.24273789836
+          "usd_val": 29.13463165844
         }
       ]
     }
