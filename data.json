@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-19 16:51:01",
+  "updated_at": "2026-12-19 20:50:56",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0054%",
-      "ETH": "+0.0069%"
+      "BTC": "+0.0100%",
+      "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
       "symbol": "OL",
-      "change_pct": -8.659079663532895,
-      "current_price": 0.001846
+      "change_pct": 3.6996735582154474,
+      "current_price": 0.001906
     },
     {
-      "symbol": "PUMP",
-      "change_pct": 3.8181818181818206,
-      "current_price": 0.002855
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 3.3680175246440243,
-      "current_price": 0.3775
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -3.347327491476719,
-      "current_price": 3.4303
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": 3.217942467089229,
-      "current_price": 0.02117
+      "symbol": "FLOKI",
+      "change_pct": 3.0131826741996157,
+      "current_price": 1.641e-05
     },
     {
       "symbol": "AIXBT",
-      "change_pct": 3.1423290203327174,
-      "current_price": 0.01116
+      "change_pct": -2.912621359223305,
+      "current_price": 0.011
     },
     {
-      "symbol": "SUI",
-      "change_pct": 2.9908103592313977,
-      "current_price": 0.6164
+      "symbol": "BTW",
+      "change_pct": -2.7904171920399072,
+      "current_price": 3.5464
+    },
+    {
+      "symbol": "PI",
+      "change_pct": -2.4555616639179054,
+      "current_price": 0.05323
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": 2.274550706033384,
+      "current_price": 2.5495
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": 2.2541966426858426,
+      "current_price": 0.02132
     },
     {
       "symbol": "TRIA",
-      "change_pct": -2.8128821850794967,
-      "current_price": 0.002384
+      "change_pct": -2.0798668885191223,
+      "current_price": 0.002354
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -1.8804243008678951,
+      "current_price": 0.0814
     },
     {
       "symbol": "DOGE",
-      "change_pct": 2.5646286417726736,
-      "current_price": 0.04999
-    },
-    {
-      "symbol": "W",
-      "change_pct": 2.515355367066385,
-      "current_price": 0.00701
+      "change_pct": 1.824447597810659,
+      "current_price": 0.05023
     }
   ],
   "news": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.742,
-          "pnl_pct": -54.5208759676575,
-          "unrealized_pnl": -81.0962056510834,
+          "mark_price": 4.73,
+          "pnl_pct": -55.14207999304509,
+          "unrealized_pnl": -82.02020565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2217.3538060921496,
-          "usd_val": 2215.6464436614588
+          "amount": 2216.4298060921496,
+          "usd_val": 2214.612333651154
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2126.6664200755454
+          "usd_val": 2098.918356282678
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1114.71082675885
+          "usd_val": 1108.01299346502
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 772.2189005387519
+          "usd_val": 791.1529098647707
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 455.242285285105
+          "usd_val": 454.522155121195
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.5824140000000004
+          "usd_val": 3.542454
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.3162408147014
+          "usd_val": 2366.150474352998
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.29679101832
+          "usd_val": 29.24273789836
         }
       ]
     }
