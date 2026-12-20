@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-21 00:51:03",
+  "updated_at": "2026-12-21 04:50:59",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0044%",
-      "ETH": "+0.0022%"
+      "BTC": "+0.0039%",
+      "ETH": "+0.0013%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -39.93979485654823,
-      "current_price": 1.6161
+      "symbol": "H",
+      "change_pct": 6.779661016949157,
+      "current_price": 0.004032
     },
     {
       "symbol": "OL",
-      "change_pct": -6.827309236947789,
-      "current_price": 0.002088
+      "change_pct": -6.015037593984966,
+      "current_price": 0.002
     },
     {
-      "symbol": "H",
-      "change_pct": -5.6368433677140795,
-      "current_price": 0.003934
+      "symbol": "LIT",
+      "change_pct": -3.5364820093998035,
+      "current_price": 2.504
     },
     {
-      "symbol": "W",
-      "change_pct": -3.405479037384598,
-      "current_price": 0.006382
+      "symbol": "ACU",
+      "change_pct": 2.1016863830858177,
+      "current_price": 0.08113
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": 1.6877637130801766,
+      "current_price": 0.002651
+    },
+    {
+      "symbol": "ZBT",
+      "change_pct": 1.5426674477641067,
+      "current_price": 0.052
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 1.3254786450662777,
+      "current_price": 61.92
     },
     {
       "symbol": "KGEN",
-      "change_pct": -3.2241981053681306,
-      "current_price": 0.05823
+      "change_pct": 1.088805716230013,
+      "current_price": 0.05942
     },
     {
-      "symbol": "TRIA",
-      "change_pct": -3.216123499142366,
-      "current_price": 0.002257
+      "symbol": "APE",
+      "change_pct": 1.0784313725490233,
+      "current_price": 0.05155
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": -2.655677655677643,
-      "current_price": 0.01063
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": -2.613827993254638,
-      "current_price": 0.03465
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.5641025641025585,
-      "current_price": 0.02052
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -2.37489397794741,
-      "current_price": 0.0003453
+      "symbol": "SNX",
+      "change_pct": 0.9708737864077703,
+      "current_price": 0.1144
     }
   ],
   "news": [
+    {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "title_ko": "홀더 다이제스트 2026: AI 종말, 비트코인 사이클 입증, 트럼프가 모든 것을 이김",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 19:00 (한국시간 04:00)"
+    },
     {
       "title": "How the fight against financial crime is helping criminals",
       "title_ko": "금융 범죄와의 전쟁이 범죄자들에게 도움이 되는 방식",
@@ -86,12 +92,6 @@
       "title_ko": "이더리움 지갑은 2027년에 자금을 이동하지 않고도 양자 안전성을 확보해야 합니다.",
       "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-20 09:05 (한국시간 18:05)"
-    },
-    {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "title_ko": "은퇴가 다가오면서 양자 컴퓨팅에 대한 불안감을 느끼는 한국의 암호화폐 투자자들: 보고서",
-      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-20 07:43 (한국시간 16:43)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.713,
-          "pnl_pct": -56.022119029010916,
-          "unrealized_pnl": -83.32920565108338,
+          "mark_price": 4.869,
+          "pnl_pct": -47.94646669897182,
+          "unrealized_pnl": -71.31720565108341,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2215.12080609215,
-          "usd_val": 2213.2601046150326
+          "amount": 2227.1328060921496,
+          "usd_val": 2225.328828519215
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2033.145168032919
+          "usd_val": 2043.4222286969439
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1075.4806603235602
+          "usd_val": 1078.829576970475
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 787.4170515224172
+          "usd_val": 767.0396423823073
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 445.400506378335
+          "usd_val": 446.36067993021504
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.321675
+          "usd_val": 3.332664
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1031125067975
+          "usd_val": 2366.1741552760986
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.65587545308
+          "usd_val": 28.71765044732
         }
       ]
     }
