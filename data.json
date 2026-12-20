@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-20 20:50:58",
+  "updated_at": "2026-12-21 00:51:03",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0010%",
-      "ETH": "+0.0031%"
+      "BTC": "+0.0044%",
+      "ETH": "+0.0022%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -32.09273527793066,
-      "current_price": 1.9742
+      "change_pct": -39.93979485654823,
+      "current_price": 1.6161
     },
     {
       "symbol": "OL",
-      "change_pct": -6.890536415176612,
-      "current_price": 0.002135
+      "change_pct": -6.827309236947789,
+      "current_price": 0.002088
     },
     {
       "symbol": "H",
-      "change_pct": -6.774349083895843,
-      "current_price": 0.003867
+      "change_pct": -5.6368433677140795,
+      "current_price": 0.003934
     },
     {
-      "symbol": "LPT",
-      "change_pct": 4.060777195105554,
-      "current_price": 0.7739
+      "symbol": "W",
+      "change_pct": -3.405479037384598,
+      "current_price": 0.006382
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -3.2241981053681306,
+      "current_price": 0.05823
     },
     {
       "symbol": "TRIA",
-      "change_pct": -3.1479085812850243,
-      "current_price": 0.002246
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.2781205505457893,
-      "current_price": 0.02059
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -2.2607022607022653,
-      "current_price": 0.2032
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -1.8263138278046962,
-      "current_price": 0.002634
+      "change_pct": -3.216123499142366,
+      "current_price": 0.002257
     },
     {
       "symbol": "AIXBT",
-      "change_pct": -1.8231540565177804,
-      "current_price": 0.01077
+      "change_pct": -2.655677655677643,
+      "current_price": 0.01063
     },
     {
-      "symbol": "ACU",
-      "change_pct": 1.6044823634279857,
-      "current_price": 0.07979
+      "symbol": "LAYER",
+      "change_pct": -2.613827993254638,
+      "current_price": 0.03465
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": -2.5641025641025585,
+      "current_price": 0.02052
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -2.37489397794741,
+      "current_price": 0.0003453
     }
   ],
   "news": [
+    {
+      "title": "How the fight against financial crime is helping criminals",
+      "title_ko": "금융 범죄와의 전쟁이 범죄자들에게 도움이 되는 방식",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 14:00 (한국시간 23:00)"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 12:15 (한국시간 21:15)"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "title_ko": "Microsoft, 양자 컴퓨팅 이후 암호화 기술 개발 가속화: 로이터 통신",
+      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 11:53 (한국시간 20:53)"
+    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "title_ko": "이더리움 지갑은 2027년에 자금을 이동하지 않고도 양자 안전성을 확보해야 합니다.",
@@ -74,24 +92,6 @@
       "title_ko": "은퇴가 다가오면서 양자 컴퓨팅에 대한 불안감을 느끼는 한국의 암호화폐 투자자들: 보고서",
       "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-20 07:43 (한국시간 16:43)"
-    },
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "title_ko": "Binance, EU 제재에 따라 KuCoin 거래 제한",
-      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 22:05 (한국시간 07:05)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 21:58 (한국시간 06:58)"
-    },
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "title_ko": "Bittensor, 양자 내성 서명으로 업그레이드 및 비상 '킬 스위치' 도입",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 21:31 (한국시간 06:31)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.706,
-          "pnl_pct": -56.38448804382033,
-          "unrealized_pnl": -83.86820565108336,
+          "mark_price": 4.713,
+          "pnl_pct": -56.022119029010916,
+          "unrealized_pnl": -83.32920565108338,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2214.5818060921497,
-          "usd_val": 2212.787994829215
+          "amount": 2215.12080609215,
+          "usd_val": 2213.2601046150326
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2041.7093852529397
+          "usd_val": 2033.145168032919
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1078.829576970475
+          "usd_val": 1075.4806603235602
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 783.9359107943152
+          "usd_val": 787.4170515224172
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.72074501217
+          "usd_val": 445.400506378335
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.302694
+          "usd_val": 3.321675
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1741552760986
+          "usd_val": 2366.1031125067975
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.74081607016
+          "usd_val": 28.65587545308
         }
       ]
     }
