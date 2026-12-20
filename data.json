@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-20 16:51:00",
+  "updated_at": "2026-12-20 20:50:58",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0025%",
-      "ETH": "+0.0019%"
+      "BTC": "+0.0010%",
+      "ETH": "+0.0031%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "OL",
-      "change_pct": -4.475115014638222,
-      "current_price": 0.002284
+      "symbol": "BTW",
+      "change_pct": -32.09273527793066,
+      "current_price": 1.9742
     },
     {
-      "symbol": "BTW",
-      "change_pct": -4.175380143905288,
-      "current_price": 2.7035
+      "symbol": "OL",
+      "change_pct": -6.890536415176612,
+      "current_price": 0.002135
     },
     {
       "symbol": "H",
-      "change_pct": -3.6557149467838994,
-      "current_price": 0.004164
+      "change_pct": -6.774349083895843,
+      "current_price": 0.003867
     },
     {
-      "symbol": "KITE",
-      "change_pct": -3.3094402928168445,
-      "current_price": 0.0634
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -3.1686859273066172,
-      "current_price": 0.2078
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -2.9963636363636454,
-      "current_price": 0.06669
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -2.873772280829395,
-      "current_price": 0.00267
+      "symbol": "LPT",
+      "change_pct": 4.060777195105554,
+      "current_price": 0.7739
     },
     {
       "symbol": "TRIA",
-      "change_pct": -2.8428093645484913,
-      "current_price": 0.002324
+      "change_pct": -3.1479085812850243,
+      "current_price": 0.002246
     },
     {
-      "symbol": "ZKP",
-      "change_pct": -2.683363148479427,
-      "current_price": 0.02176
+      "symbol": "WAL",
+      "change_pct": -2.2781205505457893,
+      "current_price": 0.02059
     },
     {
-      "symbol": "W",
-      "change_pct": -2.456819535437751,
-      "current_price": 0.006551
+      "symbol": "EDGE",
+      "change_pct": -2.2607022607022653,
+      "current_price": 0.2032
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": -1.8263138278046962,
+      "current_price": 0.002634
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": -1.8231540565177804,
+      "current_price": 0.01077
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 1.6044823634279857,
+      "current_price": 0.07979
     }
   ],
   "news": [
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "title_ko": "이더리움 지갑은 2027년에 자금을 이동하지 않고도 양자 안전성을 확보해야 합니다.",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 09:05 (한국시간 18:05)"
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "title_ko": "은퇴가 다가오면서 양자 컴퓨팅에 대한 불안감을 느끼는 한국의 암호화폐 투자자들: 보고서",
+      "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-20 07:43 (한국시간 16:43)"
+    },
     {
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "title_ko": "Binance, EU 제재에 따라 KuCoin 거래 제한",
@@ -80,18 +92,6 @@
       "title_ko": "Bittensor, 양자 내성 서명으로 업그레이드 및 비상 '킬 스위치' 도입",
       "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-18 21:31 (한국시간 06:31)"
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "title_ko": "텍사스, 비트코인 채굴자 및 AI 데이터 센터에 대한 새로운 전력망 요금 도입",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 21:09 (한국시간 06:09)"
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "title_ko": "프랑스 의회, 스테이블코인 스왑세 없이 2027년 예산안 통과",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-18 20:49 (한국시간 05:49)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.718,
-          "pnl_pct": -55.76328401843275,
-          "unrealized_pnl": -82.9442056510834,
+          "mark_price": 4.706,
+          "pnl_pct": -56.38448804382033,
+          "unrealized_pnl": -83.86820565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2215.5058060921497,
-          "usd_val": 2213.666936273093
+          "amount": 2214.5818060921497,
+          "usd_val": 2212.787994829215
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2087.27102086345
+          "usd_val": 2041.7093852529397
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1090.7899935665998
+          "usd_val": 1078.829576970475
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 766.95473651089
+          "usd_val": 783.9359107943152
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.120636542245
+          "usd_val": 446.72074501217
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.3666300000000002
+          "usd_val": 3.302694
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1267934298976
+          "usd_val": 2366.1741552760986
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.702206698759998
+          "usd_val": 28.74081607016
         }
       ]
     }
