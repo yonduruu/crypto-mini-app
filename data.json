@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-22 04:51:03",
+  "updated_at": "2026-12-22 08:51:01",
   "market": {
     "fear_greed": {
       "value": 14,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0047%",
-      "ETH": "-0.0013%"
+      "BTC": "-0.0016%",
+      "ETH": "+0.0031%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": 13.73758865248227,
-      "current_price": 1.6037
-    },
-    {
       "symbol": "EDGE",
-      "change_pct": 4.816404387219837,
-      "current_price": 0.2198
+      "change_pct": 13.102480112306973,
+      "current_price": 0.2417
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -3.691399040236243,
-      "current_price": 0.002609
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 3.517158955096477,
-      "current_price": 0.06063
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -2.894161198048123,
-      "current_price": 0.05771
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.7904616945712757,
-      "current_price": 0.01916
+      "symbol": "ZKP",
+      "change_pct": -2.803328953131836,
+      "current_price": 0.02219
     },
     {
       "symbol": "SNX",
-      "change_pct": 2.705139765554556,
-      "current_price": 0.1139
+      "change_pct": 2.6761819803746554,
+      "current_price": 0.1151
     },
     {
-      "symbol": "H",
-      "change_pct": -2.359437751004014,
-      "current_price": 0.00389
+      "symbol": "BTW",
+      "change_pct": 2.6221614939163254,
+      "current_price": 1.5772
     },
     {
-      "symbol": "APE",
-      "change_pct": -2.1730382293762665,
-      "current_price": 0.04862
+      "symbol": "SYRUP",
+      "change_pct": -2.418708954028508,
+      "current_price": 0.06092
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -2.1717506631299734,
+      "current_price": 0.5901
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 2.1284930791329417,
+      "current_price": 0.07821
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -2.0447906523855957,
+      "current_price": 0.06036
     },
     {
       "symbol": "ZBT",
-      "change_pct": -2.142443543717429,
-      "current_price": 0.0507
+      "change_pct": -1.9055026249270752,
+      "current_price": 0.05045
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": -1.589103291713959,
+      "current_price": 0.002601
     }
   ],
   "news": [
     {
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "title_ko": "블랙록, VanEck 펀드가 솔라나 토큰 위험 평가에서 가장 높은 순위를 차지했습니다.",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 19:25 (한국시간 04:25)"
-    },
-    {
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "title_ko": "Bitmine, 110억 달러의 장부상 손실에도 불구하고 이더리움 공급량의 5%에 도달",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 18:26 (한국시간 03:26)"
-    },
-    {
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "title_ko": "이란이 미국 해군 봉쇄를 돌파하겠다고 선언하자 비트코인이 45,000달러 선으로 하락했습니다.",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 17:42 (한국시간 02:42)"
-    },
-    {
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "title_ko": "TAC 브리지, 2026년 들어 세 번째 보안 침해로 토큰 가격 88% 폭락",
-      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 16:48 (한국시간 01:48)"
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "title_ko": "유럽중앙은행(ECB), AI 및 가상자산 관련 위험 경고 속 유럽 은행 사이버 사고 2배 증가",
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 23:08 (한국시간 08:08)"
     },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 14:08 (한국시간 23:08)"
+      "published": "12-21 22:20 (한국시간 07:20)"
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "title_ko": "미국 의회, 전쟁 및 사망에 대한 예측 시장 베팅을 금지하는 법안 통과",
+      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 21:40 (한국시간 06:40)"
+    },
+    {
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "title_ko": "AI 모델은 2027년에 에이전트 결제가 인기를 끌 것이라는 점에 의문을 제기합니다.",
+      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 21:00 (한국시간 06:00)"
+    },
+    {
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "title_ko": "JPMorgan, 일본 대출 기관에 블록체인 예금 서비스 확대: 보고서",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 20:38 (한국시간 05:38)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.213,
-          "pnl_pct": -30.138617971193284,
-          "unrealized_pnl": -44.829205651083385,
+          "mark_price": 5.197,
+          "pnl_pct": -30.966890005043464,
+          "unrealized_pnl": -46.061205651083384,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2253.5803488920556,
-          "usd_val": 2251.2816969361857
+          "amount": 2252.348348892055,
+          "usd_val": 2249.7131013238513
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1926.2637371270603
+          "usd_val": 1943.3921715671017
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1028.59582726675
+          "usd_val": 1031.944743913665
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 724.5867066737447
+          "usd_val": 722.8036833739851
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 444.680376214425
+          "usd_val": 446.840766706155
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.16683
+          "usd_val": 3.114882
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.6768558909885
+          "usd_val": 2365.345322967582
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.6095442074
+          "usd_val": 28.748537944440002
         }
       ]
     }
