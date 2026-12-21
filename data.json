@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-21 20:51:06",
+  "updated_at": "2026-12-22 00:51:00",
   "market": {
     "fear_greed": {
       "value": 14,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0073%",
-      "ETH": "+0.0075%"
+      "BTC": "-0.0003%",
+      "ETH": "+0.0022%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -27.884399551066224,
-      "current_price": 1.2851
+      "change_pct": -8.189316575019639,
+      "current_price": 1.4025
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 4.7493403693931295,
+      "current_price": 0.001985
     },
     {
       "symbol": "EDGE",
-      "change_pct": 5.615763546798027,
-      "current_price": 0.2144
+      "change_pct": 4.728720756595325,
+      "current_price": 0.2104
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": -3.792851932895694,
+      "current_price": 0.002638
     },
     {
       "symbol": "KITE",
-      "change_pct": -4.738194667523291,
-      "current_price": 0.05931
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": -4.712107849313334,
-      "current_price": 0.07563
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -4.233148811462068,
-      "current_price": 0.5882
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -4.181994191674738,
-      "current_price": 0.04949
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -2.999117906498098,
-      "current_price": 0.0003299
+      "change_pct": -3.305785123966934,
+      "current_price": 0.0585
     },
     {
       "symbol": "SYRUP",
-      "change_pct": -2.8589580686149985,
-      "current_price": 0.06116
+      "change_pct": -3.3047140774339874,
+      "current_price": 0.05969
     },
     {
-      "symbol": "APT",
-      "change_pct": -2.8172942817294278,
-      "current_price": 0.3484
+      "symbol": "ZKP",
+      "change_pct": 3.125000000000002,
+      "current_price": 0.02211
     },
     {
-      "symbol": "WAL",
-      "change_pct": -2.7000490918016613,
-      "current_price": 0.01982
+      "symbol": "APE",
+      "change_pct": -2.435643564356439,
+      "current_price": 0.04927
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 2.4059116686715907,
+      "current_price": 0.05959
+    },
+    {
+      "symbol": "ZHONGJI",
+      "change_pct": -2.3974113840270563,
+      "current_price": 66.36
     }
   ],
   "news": [
     {
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "title_ko": "미국 상원, 4명의 새로운 SEC, CFTC 위원 임명 승인",
-      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 10:32 (한국시간 19:32)"
-    },
-    {
-      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-      "title_ko": "고(故) 온도의 창립자의 어머니, 경영권 분쟁에서 핵심 판결 승소: 보도",
-      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 10:22 (한국시간 19:22)"
-    },
-    {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "title_ko": "주간 ETF 유출액 9억 달러 이후 비트코인 가격 46,000달러 아래로 하락",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 10:08 (한국시간 19:08)"
-    },
-    {
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "title_ko": "Bitget, 오스트리아에서 MiCA 라이선스 획득, 유럽 진출 모색",
-      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 09:00 (한국시간 18:00)"
-    },
-    {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 06:00 (한국시간 15:00)"
+      "published": "12-21 14:08 (한국시간 23:08)"
+    },
+    {
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "title_ko": "Aptos 커뮤니티, 100% 지지로 양자 내성 서명 승인",
+      "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 13:51 (한국시간 22:51)"
+    },
+    {
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "title_ko": "Strategy, 주식 매각으로 6억 3,000만 달러를 조달하며 비트코인 매수량을 1,500BTC로 3배 증가",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 13:28 (한국시간 22:28)"
+    },
+    {
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "title_ko": "홍콩, 암호화폐 브로커에게 안전 조치를 충족하지 않는 한 인출을 중단하라고 지시",
+      "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 12:53 (한국시간 21:53)"
+    },
+    {
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "title_ko": "코인베이스, 카카오페이와 한국 원화 스테이블코인 사업 파트너십 체결",
+      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 12:14 (한국시간 21:14)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.98,
-          "pnl_pct": -42.20032946413629,
-          "unrealized_pnl": -62.77020565108336,
+          "mark_price": 5.18,
+          "pnl_pct": -31.846929041009247,
+          "unrealized_pnl": -47.37020565108341,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2235.6393488920553,
-          "usd_val": 2233.493135117119
+          "amount": 2251.116348892055,
+          "usd_val": 2248.4825427638516
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1969.0848232271637
+          "usd_val": 1963.9462928951514
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1046.7756604928602
+          "usd_val": 1033.858410569045
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 737.2376815148964
+          "usd_val": 729.2565296016867
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 435.07864069562504
+          "usd_val": 443.36013758059
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.237759
+          "usd_val": 3.048948
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.842622352692
+          "usd_val": 2365.345322967582
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.991794265000003
+          "usd_val": 28.524603590319998
         }
       ]
     }
