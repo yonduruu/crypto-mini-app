@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-21 16:51:00",
+  "updated_at": "2026-12-21 20:51:06",
   "market": {
     "fear_greed": {
       "value": 14,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0060%",
-      "ETH": "+0.0028%"
+      "BTC": "+0.0073%",
+      "ETH": "+0.0075%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -7.918654851170187,
-      "current_price": 1.621
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": 2.5606694560669423,
-      "current_price": 0.6128
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 2.3772340794724904,
-      "current_price": 0.059
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": 1.9844890510948847,
-      "current_price": 4.471
-    },
-    {
-      "symbol": "H",
-      "change_pct": 1.5037593984962447,
-      "current_price": 0.00405
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": -1.4808362369337922,
-      "current_price": 67.86
+      "change_pct": -27.884399551066224,
+      "current_price": 1.2851
     },
     {
       "symbol": "EDGE",
-      "change_pct": 1.4328063241106788,
-      "current_price": 0.2053
+      "change_pct": 5.615763546798027,
+      "current_price": 0.2144
     },
     {
-      "symbol": "PI",
-      "change_pct": 1.3602798289933915,
-      "current_price": 0.05216
+      "symbol": "KITE",
+      "change_pct": -4.738194667523291,
+      "current_price": 0.05931
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -4.712107849313334,
+      "current_price": 0.07563
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -4.233148811462068,
+      "current_price": 0.5882
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -4.181994191674738,
+      "current_price": 0.04949
     },
     {
       "symbol": "MEME",
-      "change_pct": -1.1834319526627188,
-      "current_price": 0.000334
+      "change_pct": -2.999117906498098,
+      "current_price": 0.0003299
     },
     {
-      "symbol": "ZBT",
-      "change_pct": 1.1398763523956728,
-      "current_price": 0.05235
+      "symbol": "SYRUP",
+      "change_pct": -2.8589580686149985,
+      "current_price": 0.06116
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -2.8172942817294278,
+      "current_price": 0.3484
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": -2.7000490918016613,
+      "current_price": 0.01982
     }
   ],
   "news": [
+    {
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "title_ko": "미국 상원, 4명의 새로운 SEC, CFTC 위원 임명 승인",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 10:32 (한국시간 19:32)"
+    },
+    {
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "title_ko": "고(故) 온도의 창립자의 어머니, 경영권 분쟁에서 핵심 판결 승소: 보도",
+      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 10:22 (한국시간 19:22)"
+    },
+    {
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "title_ko": "주간 ETF 유출액 9억 달러 이후 비트코인 가격 46,000달러 아래로 하락",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 10:08 (한국시간 19:08)"
+    },
+    {
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "title_ko": "Bitget, 오스트리아에서 MiCA 라이선스 획득, 유럽 진출 모색",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 09:00 (한국시간 18:00)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-21 06:00 (한국시간 15:00)"
-    },
-    {
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "title_ko": "마이클 세일러, 비트코인 보유자에게 마이그레이션을 강제할 '근거가 없다'고 봄",
-      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 03:52 (한국시간 12:52)"
-    },
-    {
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "title_ko": "마이크로소프트 CEO, AI가 해커에게 유리한 상황을 초래할 위험이 있다고 경고",
-      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 01:32 (한국시간 10:32)"
-    },
-    {
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "title_ko": "홀더 다이제스트 2026: AI 종말, 비트코인 사이클 입증, 트럼프가 모든 것을 이김",
-      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-20 19:00 (한국시간 04:00)"
-    },
-    {
-      "title": "How the fight against financial crime is helping criminals",
-      "title_ko": "금융 범죄와의 전쟁이 범죄자들에게 도움이 되는 방식",
-      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-20 14:00 (한국시간 23:00)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.056,
-          "pnl_pct": -38.266037303348035,
-          "unrealized_pnl": -56.91820565108338,
+          "mark_price": 4.98,
+          "pnl_pct": -42.20032946413629,
+          "unrealized_pnl": -62.77020565108336,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2241.491348892055,
-          "usd_val": 2239.586081245497
+          "amount": 2235.6393488920553,
+          "usd_val": 2233.493135117119
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1992.7220627544211
+          "usd_val": 1969.0848232271637
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1063.99866039128
+          "usd_val": 1046.7756604928602
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 751.5867737843905
+          "usd_val": 737.2376815148964
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 438.679291515175
+          "usd_val": 435.07864069562504
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.214782
+          "usd_val": 3.237759
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.0794315836965
+          "usd_val": 2365.842622352692
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.223450493399998
+          "usd_val": 27.991794265000003
         }
       ]
     }
