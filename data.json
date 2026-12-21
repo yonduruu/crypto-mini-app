@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-21 12:51:13",
+  "updated_at": "2026-12-21 16:51:00",
   "market": {
     "fear_greed": {
       "value": 14,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0025%",
-      "ETH": "-0.0002%"
+      "BTC": "+0.0060%",
+      "ETH": "+0.0028%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -6.1340725806451575,
-      "current_price": 1.8623
+      "change_pct": -7.918654851170187,
+      "current_price": 1.621
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -3.56643356643357,
-      "current_price": 0.002758
+      "symbol": "VANA",
+      "change_pct": 2.5606694560669423,
+      "current_price": 0.6128
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": -3.515805705474177,
-      "current_price": 0.06257
+      "symbol": "KGEN",
+      "change_pct": 2.3772340794724904,
+      "current_price": 0.059
     },
     {
-      "symbol": "W",
-      "change_pct": -3.077165851349217,
-      "current_price": 0.006142
+      "symbol": "UNI",
+      "change_pct": 1.9844890510948847,
+      "current_price": 4.471
     },
     {
-      "symbol": "MSTR",
-      "change_pct": -2.6358607224210826,
-      "current_price": 59.84
+      "symbol": "H",
+      "change_pct": 1.5037593984962447,
+      "current_price": 0.00405
     },
     {
-      "symbol": "ETH",
-      "change_pct": -2.550385990363186,
-      "current_price": 1504.7
+      "symbol": "ZHONGJI",
+      "change_pct": -1.4808362369337922,
+      "current_price": 67.86
     },
     {
-      "symbol": "LAYER",
-      "change_pct": -2.511682242990653,
-      "current_price": 0.03338
+      "symbol": "EDGE",
+      "change_pct": 1.4328063241106788,
+      "current_price": 0.2053
     },
     {
-      "symbol": "DOGE",
-      "change_pct": -2.2948822095857007,
-      "current_price": 0.04811
+      "symbol": "PI",
+      "change_pct": 1.3602798289933915,
+      "current_price": 0.05216
     },
     {
-      "symbol": "LIT",
-      "change_pct": -2.200206891063894,
-      "current_price": 2.4581
+      "symbol": "MEME",
+      "change_pct": -1.1834319526627188,
+      "current_price": 0.000334
     },
     {
-      "symbol": "ACU",
-      "change_pct": -2.147087857847983,
-      "current_price": 0.0793
+      "symbol": "ZBT",
+      "change_pct": 1.1398763523956728,
+      "current_price": 0.05235
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 06:00 (한국시간 15:00)"
+    },
+    {
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "title_ko": "마이클 세일러, 비트코인 보유자에게 마이그레이션을 강제할 '근거가 없다'고 봄",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-21 03:52 (한국시간 12:52)"
+    },
+    {
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "title_ko": "마이크로소프트 CEO, AI 위험이 해커에게 유리하게 작용할 것이라고 경고",
+      "title_ko": "마이크로소프트 CEO, AI가 해커에게 유리한 상황을 초래할 위험이 있다고 경고",
       "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-21 01:32 (한국시간 10:32)"
     },
     {
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "title_ko": "Hodler's Digest 2026: AI 종말, 비트코인 ​​사이클 입증, 트럼프가 모든 것을 능가함",
+      "title_ko": "홀더 다이제스트 2026: AI 종말, 비트코인 사이클 입증, 트럼프가 모든 것을 이김",
       "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-20 19:00 (한국시간 04:00)"
     },
     {
       "title": "How the fight against financial crime is helping criminals",
-      "title_ko": "금융 범죄와의 싸움이 범죄자들에게 어떻게 도움이 되는지",
+      "title_ko": "금융 범죄와의 전쟁이 범죄자들에게 도움이 되는 방식",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-20 14:00 (한국시간 23:00)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-20 12:15 (한국시간 21:15)"
-    },
-    {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "title_ko": "Microsoft, 포스트퀀텀 암호화 개발 가속화: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-20 11:53 (한국시간 20:53)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.032,
-          "pnl_pct": -39.50844535412328,
-          "unrealized_pnl": -58.76620565108339,
+          "mark_price": 5.056,
+          "pnl_pct": -38.266037303348035,
+          "unrealized_pnl": -56.91820565108338,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2239.7203488920554,
-          "usd_val": 2237.816586595497
+          "amount": 2241.491348892055,
+          "usd_val": 2239.586081245497
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1992.3794940656203
+          "usd_val": 1992.7220627544211
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1058.736077088985
+          "usd_val": 1063.99866039128
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 756.5962201980009
+          "usd_val": 751.5867737843905
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 439.03935659713
+          "usd_val": 438.679291515175
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.231765
+          "usd_val": 3.214782
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.1031125067975
+          "usd_val": 2366.0794315836965
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.24661611624
+          "usd_val": 28.223450493399998
         }
       ]
     }
