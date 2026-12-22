@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-22 12:51:02",
+  "updated_at": "2026-12-22 16:51:09",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0026%",
-      "ETH": "+0.0066%"
+      "BTC": "+0.0015%",
+      "ETH": "+0.0033%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -9.239838659633884,
-      "current_price": 1.4626
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 8.66695996480422,
-      "current_price": 0.247
-    },
-    {
       "symbol": "ZHONGJI",
-      "change_pct": -3.7984148347540097,
-      "current_price": 64.33
+      "change_pct": -11.11443083358231,
+      "current_price": 59.5
     },
     {
-      "symbol": "MSTR",
-      "change_pct": 3.0308248665403785,
-      "current_price": 59.83
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 2.973370364319559,
-      "current_price": 0.06303
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": 2.948207171314735,
-      "current_price": 0.002584
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 2.8586278586278504,
-      "current_price": 0.07916
+      "symbol": "BTW",
+      "change_pct": -10.09475923419067,
+      "current_price": 1.3947
     },
     {
       "symbol": "OL",
-      "change_pct": 2.7491408934707717,
-      "current_price": 0.002093
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": -2.667814113597239,
-      "current_price": 0.1131
+      "change_pct": -5.689063266307013,
+      "current_price": 0.001923
     },
     {
       "symbol": "LIT",
-      "change_pct": -2.6581384724010486,
-      "current_price": 2.3437
+      "change_pct": -4.5792859846095535,
+      "current_price": 2.2692
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": -3.593829462620789,
+      "current_price": 0.05687
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": -2.9556650246305414,
+      "current_price": 0.00985
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": -2.1801522603247254,
+      "current_price": 1451.94
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -2.128654970760238,
+      "current_price": 4.184
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -1.714119697850092,
+      "current_price": 0.3383
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": -1.4977973568282,
+      "current_price": 0.1118
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 06:00 (한국시간 15:00)"
+    },
+    {
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "title_ko": "BitGo, 합병 실패로 Galaxy Digital 상대로 1억 달러 판결 승소",
+      "title_ko": "BitGo, 합병 실패로 인해 Galaxy Digital을 상대로 1억 달러 규모의 판결 승리",
       "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-22 03:36 (한국시간 12:36)"
     },
     {
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "title_ko": "비트코인 지갑 제공업체 Casa, 고객 데이터 유출 후 피싱 주의 경고",
+      "title_ko": "비트코인 지갑 제공업체 Casa, 고객 데이터 유출 후 피싱 경고",
       "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-22 00:25 (한국시간 09:25)"
     },
     {
       "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "title_ko": "방글라데시 은행, 사이버 공격 우려로 온라인 서비스 복구 시작",
+      "title_ko": "방글라데시 은행, 사이버 공격 우려로 온라인 서비스 복원 시작",
       "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-21 23:56 (한국시간 08:56)"
     },
     {
       "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "title_ko": "유럽중앙은행(ECB), AI 및 가상자산 관련 위험을 경고하며 유럽 내 은행 사이버 사고 2배 증가",
+      "title_ko": "ECB가 AI, 암호화폐 위험을 경고함에 따라 유럽에서 은행 사이버 사고가 두 배로 늘었습니다.",
       "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-21 23:08 (한국시간 08:08)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 22:20 (한국시간 07:20)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.164,
-          "pnl_pct": -32.67520107485943,
-          "unrealized_pnl": -48.602205651083416,
+          "mark_price": 4.997,
+          "pnl_pct": -41.32029042817053,
+          "unrealized_pnl": -61.4612056510834,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2249.8073488920554,
-          "usd_val": 2247.1750742938516
+          "amount": 2236.9483488920555,
+          "usd_val": 2234.510075191763
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1975.9361970031805
+          "usd_val": 1935.5130917246827
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1041.03466052672
+          "usd_val": 1019.02749398985
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 721.7848129169796
+          "usd_val": 719.4923543887172
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.840766706155
+          "usd_val": 440.23957353698
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.160836
+          "usd_val": 3.110886
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.3216420444815
+          "usd_val": 2365.511089429285
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.748537944440002
+          "usd_val": 28.323834859039998
         }
       ]
     }
