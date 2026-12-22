@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-22 16:51:09",
+  "updated_at": "2026-12-22 20:51:02",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0015%",
-      "ETH": "+0.0033%"
+      "BTC": "+0.0050%",
+      "ETH": "+0.0022%"
     }
   },
   "movers_6h": [
     {
       "symbol": "ZHONGJI",
-      "change_pct": -11.11443083358231,
-      "current_price": 59.5
+      "change_pct": -7.596513075965124,
+      "current_price": 59.36
     },
     {
       "symbol": "BTW",
-      "change_pct": -10.09475923419067,
-      "current_price": 1.3947
+      "change_pct": -4.342929541775187,
+      "current_price": 1.359
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 3.109072375127436,
+      "current_price": 0.08092
     },
     {
       "symbol": "OL",
-      "change_pct": -5.689063266307013,
-      "current_price": 0.001923
+      "change_pct": 2.4390243902439113,
+      "current_price": 0.001974
+    },
+    {
+      "symbol": "APE",
+      "change_pct": 2.428983120625773,
+      "current_price": 0.04976
     },
     {
       "symbol": "LIT",
-      "change_pct": -4.5792859846095535,
-      "current_price": 2.2692
+      "change_pct": -2.1832191780821795,
+      "current_price": 2.285
     },
     {
-      "symbol": "KITE",
-      "change_pct": -3.593829462620789,
-      "current_price": 0.05687
+      "symbol": "EDGE",
+      "change_pct": -1.9074675324675363,
+      "current_price": 0.2417
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": -2.9556650246305414,
-      "current_price": 0.00985
+      "symbol": "SYRUP",
+      "change_pct": -1.7673978223133915,
+      "current_price": 0.06225
     },
     {
-      "symbol": "ETH",
-      "change_pct": -2.1801522603247254,
-      "current_price": 1451.94
+      "symbol": "W",
+      "change_pct": 1.7105263157894723,
+      "current_price": 0.006184
     },
     {
       "symbol": "UNI",
-      "change_pct": -2.128654970760238,
-      "current_price": 4.184
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -1.714119697850092,
-      "current_price": 0.3383
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": -1.4977973568282,
-      "current_price": 0.1118
+      "change_pct": -1.489064681247093,
+      "current_price": 4.234
     }
   ],
   "news": [
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 06:00 (한국시간 15:00)"
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "title_ko": "한국 최대 비트코인 보유 기업, 보유 비트코인 전량 매각 계획",
+      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 11:40 (한국시간 20:40)"
     },
     {
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "title_ko": "BitGo, 합병 실패로 인해 Galaxy Digital을 상대로 1억 달러 규모의 판결 승리",
-      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 03:36 (한국시간 12:36)"
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "title_ko": "Eclipse, 메인넷 출시 2년 만에 종료 발표",
+      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 10:53 (한국시간 19:53)"
     },
     {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "title_ko": "비트코인 지갑 제공업체 Casa, 고객 데이터 유출 후 피싱 경고",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 00:25 (한국시간 09:25)"
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "title_ko": "미국 반도체 법안으로 아시아 증시가 하락하자 비트코인이 45,000달러를 상회하며 반등했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 10:14 (한국시간 19:14)"
     },
     {
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "title_ko": "방글라데시 은행, 사이버 공격 우려로 온라인 서비스 복원 시작",
-      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 23:56 (한국시간 08:56)"
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "title_ko": "비트코인 유출이 재개되면서 이더리움 ETF가 3일 연속 유입을 기록했습니다.",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 09:27 (한국시간 18:27)"
     },
     {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "title_ko": "ECB가 AI, 암호화폐 위험을 경고함에 따라 유럽에서 은행 사이버 사고가 두 배로 늘었습니다.",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-21 23:08 (한국시간 08:08)"
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "title_ko": "온도(Ondo) 설립자의 어머니, 법원 승소 후 신임 CEO 고용 계획",
+      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 07:55 (한국시간 16:55)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.997,
-          "pnl_pct": -41.32029042817053,
-          "unrealized_pnl": -61.4612056510834,
+          "mark_price": 5.012,
+          "pnl_pct": -40.54378539643601,
+          "unrealized_pnl": -60.306205651083424,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2236.9483488920555,
-          "usd_val": 2234.510075191763
+          "amount": 2238.0263488920555,
+          "usd_val": 2235.385477800363
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1935.5130917246827
+          "usd_val": 1954.0118009199275
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1019.02749398985
+          "usd_val": 1040.556243862875
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 719.4923543887172
+          "usd_val": 727.3886004305099
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 440.23957353698
+          "usd_val": 443.36013758059
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.110886
+          "usd_val": 3.102894
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.511089429285
+          "usd_val": 2365.2979611213814
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.323834859039998
+          "usd_val": 28.524603590319998
         }
       ]
     }
