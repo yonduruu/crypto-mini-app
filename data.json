@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-22 20:51:02",
+  "updated_at": "2026-12-23 00:51:03",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0050%",
-      "ETH": "+0.0022%"
+      "BTC": "+0.0065%",
+      "ETH": "+0.0005%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ZHONGJI",
-      "change_pct": -7.596513075965124,
-      "current_price": 59.36
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -4.342929541775187,
-      "current_price": 1.359
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 3.109072375127436,
-      "current_price": 0.08092
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 2.4390243902439113,
-      "current_price": 0.001974
-    },
-    {
-      "symbol": "APE",
-      "change_pct": 2.428983120625773,
-      "current_price": 0.04976
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -2.1832191780821795,
-      "current_price": 2.285
+      "change_pct": -19.018932874354565,
+      "current_price": 1.1292
     },
     {
       "symbol": "EDGE",
-      "change_pct": -1.9074675324675363,
-      "current_price": 0.2417
+      "change_pct": -10.00820344544708,
+      "current_price": 0.2194
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": -1.7673978223133915,
-      "current_price": 0.06225
+      "symbol": "OL",
+      "change_pct": 5.495634309193625,
+      "current_price": 0.002054
     },
     {
-      "symbol": "W",
-      "change_pct": 1.7105263157894723,
-      "current_price": 0.006184
+      "symbol": "ACU",
+      "change_pct": 5.2898642648737875,
+      "current_price": 0.083
     },
     {
-      "symbol": "UNI",
-      "change_pct": -1.489064681247093,
-      "current_price": 4.234
+      "symbol": "PUMP",
+      "change_pct": -3.6994660564454724,
+      "current_price": 0.002525
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 3.308494783904619,
+      "current_price": 0.03466
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": 2.943773918163077,
+      "current_price": 0.0003497
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.575704838148283,
+      "current_price": 2.2392
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -2.1557486631016034,
+      "current_price": 0.05855
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": -2.0069808027923184,
+      "current_price": 0.1123
     }
   ],
   "news": [
     {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "title_ko": "한국 최대 비트코인 보유 기업, 보유 비트코인 전량 매각 계획",
-      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 11:40 (한국시간 20:40)"
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "title_ko": "USDC 발행사 Circle, Variational과의 Arc 파생상품 거래에 3억 달러 투자",
+      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 14:04 (한국시간 23:04)"
     },
     {
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
-      "title_ko": "Eclipse, 메인넷 출시 2년 만에 종료 발표",
-      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 10:53 (한국시간 19:53)"
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 13:37 (한국시간 22:37)"
     },
     {
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "title_ko": "미국 반도체 법안으로 아시아 증시가 하락하자 비트코인이 45,000달러를 상회하며 반등했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 10:14 (한국시간 19:14)"
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "title_ko": "Stacks, 양자 내성 업그레이드 목표 시기를 2027년 1분기로 앞당김",
+      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 13:32 (한국시간 22:32)"
     },
     {
-      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-      "title_ko": "비트코인 유출이 재개되면서 이더리움 ETF가 3일 연속 유입을 기록했습니다.",
-      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 09:27 (한국시간 18:27)"
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "title_ko": "샤울로프는 비트코인의 양자 딜레마가 네트워크를 둘로 나눌 수 있다고 말합니다.",
+      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 13:00 (한국시간 22:00)"
     },
     {
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-      "title_ko": "온도(Ondo) 설립자의 어머니, 법원 승소 후 신임 CEO 고용 계획",
-      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 07:55 (한국시간 16:55)"
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "title_ko": "러시아, 불법 암호화폐 채굴에 대해 최대 5년의 징역형을 규정하는 법안 통과",
+      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-22 12:21 (한국시간 21:21)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.012,
-          "pnl_pct": -40.54378539643601,
-          "unrealized_pnl": -60.306205651083424,
+          "mark_price": 4.921,
+          "pnl_pct": -45.25458258895878,
+          "unrealized_pnl": -33.219504087547634,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2238.0263488920555,
-          "usd_val": 2235.385477800363
+          "amount": 2232.1158313920555,
+          "usd_val": 2229.660503977524
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1954.0118009199275
+          "usd_val": 1939.281347301492
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1040.556243862875
+          "usd_val": 1039.12099387134
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 727.3886004305099
+          "usd_val": 720.3414131028885
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 443.36013758059
+          "usd_val": 444.920419602395
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.102894
+          "usd_val": 3.239757
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2979611213814
+          "usd_val": 2365.5347703523857
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.524603590319998
+          "usd_val": 28.62498795596
         }
       ]
     }
