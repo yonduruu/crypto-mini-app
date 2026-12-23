@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-24 04:50:58",
+  "updated_at": "2026-12-24 08:51:03",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0089%",
+      "BTC": "+0.0063%",
       "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": 9.837611314824514,
-      "current_price": 1.0484
+      "change_pct": 42.09716702986797,
+      "current_price": 1.1085
     },
     {
       "symbol": "PUMP",
-      "change_pct": 8.368684920941002,
-      "current_price": 0.00281
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": 3.5638423412792024,
-      "current_price": 4.388
-    },
-    {
-      "symbol": "H",
-      "change_pct": 2.7266204257354794,
-      "current_price": 0.004295
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 2.41389981873647,
-      "current_price": 2.3165
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -2.030947775628633,
-      "current_price": 0.7091
-    },
-    {
-      "symbol": "MSTR",
-      "change_pct": -1.896801157370197,
-      "current_price": 61.03
+      "change_pct": 8.068269976726139,
+      "current_price": 0.002786
     },
     {
       "symbol": "EDGE",
-      "change_pct": -1.8716577540106871,
-      "current_price": 0.2202
+      "change_pct": 2.532228360957645,
+      "current_price": 0.2227
     },
     {
-      "symbol": "RAY",
-      "change_pct": 1.6957523872242304,
-      "current_price": 1.2354
+      "symbol": "KITE",
+      "change_pct": 2.5182239893969527,
+      "current_price": 0.06188
     },
     {
-      "symbol": "VANA",
-      "change_pct": 1.6248153618906975,
-      "current_price": 0.6192
+      "symbol": "H",
+      "change_pct": 2.4466298872631245,
+      "current_price": 0.004271
+    },
+    {
+      "symbol": "DOGE",
+      "change_pct": 2.385849444672977,
+      "current_price": 0.04978
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": 2.357049323439537,
+      "current_price": 0.002345
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 2.3112736947123387,
+      "current_price": 61.53
+    },
+    {
+      "symbol": "ZHONGJI",
+      "change_pct": 2.2751510842516907,
+      "current_price": 57.54
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": 2.194840200231043,
+      "current_price": 0.002654
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 21:19 (한국시간 06:19)"
+    },
     {
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "title_ko": "암호화폐 지갑 추적기 Cielo, 트레이딩 봇 인수한 지 5개월 만에 서비스 종료",
@@ -86,12 +92,6 @@
       "title_ko": "OCC, GENIUS 법안 시행에 앞서 스테이블코인 규제 완화 검토",
       "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-23 17:14 (한국시간 02:14)"
-    },
-    {
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "title_ko": "미국 당국의 조사가 시작되기 전에 아랍에미리트(UAE) 투자자가 WLFI 지분 49%를 매각했다는 보도",
-      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 12:54 (한국시간 21:54)"
     }
   ],
   "accounts": [
@@ -104,22 +104,22 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.734,
-          "pnl_pct": -54.93501198458257,
-          "unrealized_pnl": -40.32550408754765,
+          "mark_price": 4.729,
+          "pnl_pct": -55.19384699516075,
+          "unrealized_pnl": -40.51550408754764,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2225.0098313920553,
-          "usd_val": 2222.4733201842682
+          "amount": 2224.8198313920557,
+          "usd_val": 2222.216792189327
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2026.978931634504
+          "usd_val": 2039.3114044313336
         },
         {
           "coin": "ORDI",
@@ -129,17 +129,17 @@
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 715.9263077891981
+          "usd_val": 724.8414242879962
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.24065823623
+          "usd_val": 445.880593154275
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.144852
+          "usd_val": 3.103893
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.392684813783
+          "usd_val": 2365.2979611213814
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.70992857304
+          "usd_val": 28.6867629502
         }
       ]
     }
