@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-24 00:51:02",
+  "updated_at": "2026-12-24 04:50:58",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0100%",
-      "ETH": "+0.0039%"
+      "BTC": "+0.0089%",
+      "ETH": "+0.0100%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -14.267407090986763,
-      "current_price": 0.8028
+      "change_pct": 9.837611314824514,
+      "current_price": 1.0484
     },
     {
-      "symbol": "EDGE",
-      "change_pct": -5.008865248226953,
-      "current_price": 0.2143
+      "symbol": "PUMP",
+      "change_pct": 8.368684920941002,
+      "current_price": 0.00281
     },
     {
-      "symbol": "MSTR",
-      "change_pct": -4.84207150873817,
-      "current_price": 59.35
+      "symbol": "UNI",
+      "change_pct": 3.5638423412792024,
+      "current_price": 4.388
     },
     {
-      "symbol": "MEME",
-      "change_pct": 3.408450704225343,
-      "current_price": 0.0003671
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -3.1456953642384025,
-      "current_price": 0.06435
+      "symbol": "H",
+      "change_pct": 2.7266204257354794,
+      "current_price": 0.004295
     },
     {
       "symbol": "LIT",
-      "change_pct": 2.5889967637540434,
-      "current_price": 2.2507
+      "change_pct": 2.41389981873647,
+      "current_price": 2.3165
     },
     {
       "symbol": "LPT",
-      "change_pct": -2.39956122309063,
-      "current_price": 0.7118
+      "change_pct": -2.030947775628633,
+      "current_price": 0.7091
     },
     {
-      "symbol": "DOGE",
-      "change_pct": -2.155519742143422,
-      "current_price": 0.04857
+      "symbol": "MSTR",
+      "change_pct": -1.896801157370197,
+      "current_price": 61.03
     },
     {
-      "symbol": "WAL",
-      "change_pct": -2.1489255372313836,
-      "current_price": 0.01958
+      "symbol": "EDGE",
+      "change_pct": -1.8716577540106871,
+      "current_price": 0.2202
     },
     {
-      "symbol": "PURR",
-      "change_pct": -2.0109024833434326,
-      "current_price": 8.089
+      "symbol": "RAY",
+      "change_pct": 1.6957523872242304,
+      "current_price": 1.2354
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": 1.6248153618906975,
+      "current_price": 0.6192
     }
   ],
   "news": [
+    {
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "title_ko": "암호화폐 지갑 추적기 Cielo, 트레이딩 봇 인수한 지 5개월 만에 서비스 종료",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 19:00 (한국시간 04:00)"
+    },
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "title_ko": "젤렌스키 대통령, 우크라이나 가상자산 시장을 규제하고 수익에 세금을 부과하는 법안에 서명",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 18:08 (한국시간 03:08)"
+    },
+    {
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "title_ko": "미국 인플레이션으로 금리 인상 기대감이 높아지면서 비트코인이 47,000달러 부근에서 거래되고 있습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 17:40 (한국시간 02:40)"
+    },
+    {
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "title_ko": "OCC, GENIUS 법안 시행에 앞서 스테이블코인 규제 완화 검토",
+      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 17:14 (한국시간 02:14)"
+    },
     {
       "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
       "title_ko": "미국 당국의 조사가 시작되기 전에 아랍에미리트(UAE) 투자자가 WLFI 지분 49%를 매각했다는 보도",
       "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-23 12:54 (한국시간 21:54)"
-    },
-    {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "title_ko": "이더리움 개발자, 포스트퀀텀 합의 업그레이드를 위한 PQ Orbit 지지",
-      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 12:30 (한국시간 21:30)"
-    },
-    {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "title_ko": "파리부, 인출 재개에 따라 핫 월렛 도난 금액을 1,360만 달러로 추정",
-      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 11:46 (한국시간 20:46)"
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "title_ko": "이번 크리스마스에 즐거운 작은 암호화폐 심문을 견뎌내는 방법",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 11:00 (한국시간 20:00)"
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "title_ko": "프랑스 실무 그룹, 2030년까지 파리를 토큰화된 주식 허브로 만들고자 함",
-      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 10:44 (한국시간 19:44)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.835,
-          "pnl_pct": -49.70654477090342,
-          "unrealized_pnl": -36.48750408754765,
+          "mark_price": 4.734,
+          "pnl_pct": -54.93501198458257,
+          "unrealized_pnl": -40.32550408754765,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2228.8858313920555,
-          "usd_val": 2226.0997241028153
+          "amount": 2225.0098313920553,
+          "usd_val": 2222.4733201842682
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2005.3971042400517
+          "usd_val": 2026.978931634504
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1047.254077156705
+          "usd_val": 1069.261243693575
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 728.3225650160982
+          "usd_val": 715.9263077891981
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 442.760029110665
+          "usd_val": 446.24065823623
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.115881
+          "usd_val": 3.144852
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.1321946596777
+          "usd_val": 2365.392684813783
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.48599421892
+          "usd_val": 28.70992857304
         }
       ]
     }
