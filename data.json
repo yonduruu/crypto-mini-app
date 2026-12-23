@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-23 12:50:59",
+  "updated_at": "2026-12-23 16:50:56",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0100%",
-      "ETH": "+0.0095%"
+      "BTC": "+0.0083%",
+      "ETH": "+0.0030%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "ZHONGJI",
+      "change_pct": -6.325953054769432,
+      "current_price": 56.27
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": -6.063947078280045,
+      "current_price": 0.03408
+    },
+    {
       "symbol": "BTW",
-      "change_pct": -6.755823986194999,
-      "current_price": 1.0807
+      "change_pct": -6.026058631921823,
+      "current_price": 1.0386
     },
     {
       "symbol": "KGEN",
-      "change_pct": -6.745306529323809,
-      "current_price": 0.05613
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": -5.731092436974785,
-      "current_price": 56.09
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": -3.92243278977523,
-      "current_price": 2.18
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": -3.392163212435237,
-      "current_price": 1.1933
+      "change_pct": -5.647729177140938,
+      "current_price": 0.0563
     },
     {
       "symbol": "MEME",
-      "change_pct": -2.6666666666666576,
-      "current_price": 0.0003577
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -2.5858741798533305,
-      "current_price": 0.002524
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": 2.527624578566829,
-      "current_price": 5.261
+      "change_pct": -2.2570878062207496,
+      "current_price": 0.0003551
     },
     {
       "symbol": "UNI",
-      "change_pct": -2.522935779816521,
-      "current_price": 4.25
+      "change_pct": -1.7189314750290323,
+      "current_price": 4.231
     },
     {
-      "symbol": "APE",
-      "change_pct": 2.4798387096774235,
-      "current_price": 0.05083
+      "symbol": "RAY",
+      "change_pct": -1.6678991044285583,
+      "current_price": 1.1968
+    },
+    {
+      "symbol": "SKHYNIX",
+      "change_pct": -1.583084246651163,
+      "current_price": 889.0
+    },
+    {
+      "symbol": "SUI",
+      "change_pct": -1.4416315049226416,
+      "current_price": 0.5606
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 1.4168658245134813,
+      "current_price": 0.05941
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 05:57 (한국시간 14:57)"
+    },
+    {
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "title_ko": "AI 해커들이 크리스마스를 위협하자 정부가 서비스를 오프라인으로 전환",
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 04:07 (한국시간 13:07)"
+    },
+    {
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "title_ko": "미국 의원들, 암호화폐 및 은행에 '실패 없는 임무'로 양자 후 시대 전환 촉구",
+      "title_ko": "미국 의원들, 암호화폐 및 은행에 '실패 없는 임무'로 양자 후 시대로 전환할 것을 촉구",
       "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-23 00:55 (한국시간 09:55)"
     },
     {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "title_ko": "암호화폐 거래소 파리부(Paribu), 핫 월렛 사고 이후 인출 중단",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+      "title_ko": "암호화폐 거래소 파리부(Paribu), 핫 월렛 도난으로 인한 손실 보상 예정",
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-22 23:02 (한국시간 08:02)"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 22:41 (한국시간 07:41)"
-    },
-    {
       "title": "Gemini expands prediction market business as crypto trading slows",
-      "title_ko": "암호화폐 거래가 둔화됨에 따라 제미니가 예측 시장 비즈니스를 확장합니다",
+      "title_ko": "암호화폐 거래가 둔화됨에 따라 제미니(Gemini)가 예측 시장 비즈니스를 확장합니다",
       "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-22 20:29 (한국시간 05:29)"
-    },
-    {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "title_ko": "노무라의 암호화폐 거래 동결로 직원들이 파델 코트로 향하다: 보고서",
-      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 19:45 (한국시간 04:45)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.661,
-          "pnl_pct": -58.714003139023994,
-          "unrealized_pnl": -43.099504087547665,
+          "mark_price": 4.713,
+          "pnl_pct": -56.022119029010916,
+          "unrealized_pnl": -41.123504087547644,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2222.2358313920554,
-          "usd_val": 2219.546926036071
+          "amount": 2224.2118313920555,
+          "usd_val": 2221.4315666028156
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1979.3618838911887
+          "usd_val": 1999.5734365304374
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1047.73249382055
+          "usd_val": 1055.865577105915
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 715.0772490750268
+          "usd_val": 719.0678250316315
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 446.840766706155
+          "usd_val": 448.04098364600503
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.149847
+          "usd_val": 3.1318650000000003
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2505992751803
+          "usd_val": 2365.1321946596777
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.748537944440002
+          "usd_val": 28.825756687240002
         }
       ]
     }
