@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-23 08:50:57",
+  "updated_at": "2026-12-23 12:50:59",
   "market": {
     "fear_greed": {
-      "value": 12,
+      "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
       "BTC": "+0.0100%",
-      "ETH": "+0.0085%"
+      "ETH": "+0.0095%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "MSTR",
-      "change_pct": 8.900343642611682,
-      "current_price": 63.38
+      "symbol": "BTW",
+      "change_pct": -6.755823986194999,
+      "current_price": 1.0807
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": 7.771520514883348,
-      "current_price": 0.06698
+      "symbol": "KGEN",
+      "change_pct": -6.745306529323809,
+      "current_price": 0.05613
     },
     {
-      "symbol": "DOGE",
-      "change_pct": 7.539598732840541,
-      "current_price": 0.05092
+      "symbol": "ZHONGJI",
+      "change_pct": -5.731092436974785,
+      "current_price": 56.09
     },
     {
-      "symbol": "APE",
-      "change_pct": 6.951649719858905,
-      "current_price": 0.05154
+      "symbol": "LIT",
+      "change_pct": -3.92243278977523,
+      "current_price": 2.18
     },
     {
-      "symbol": "VANA",
-      "change_pct": 6.288553803975318,
-      "current_price": 0.6203
+      "symbol": "RAY",
+      "change_pct": -3.392163212435237,
+      "current_price": 1.1933
     },
     {
-      "symbol": "OL",
-      "change_pct": 6.060606060606068,
-      "current_price": 0.002135
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": 5.521936459909225,
-      "current_price": 1.395
-    },
-    {
-      "symbol": "NEIRO",
-      "change_pct": 5.417001877178881,
-      "current_price": 3.931e-05
-    },
-    {
-      "symbol": "ETH",
-      "change_pct": 5.251122907309096,
-      "current_price": 1546.56
+      "symbol": "MEME",
+      "change_pct": -2.6666666666666576,
+      "current_price": 0.0003577
     },
     {
       "symbol": "PUMP",
-      "change_pct": 5.128205128205131,
-      "current_price": 0.002624
+      "change_pct": -2.5858741798533305,
+      "current_price": 0.002524
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": 2.527624578566829,
+      "current_price": 5.261
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -2.522935779816521,
+      "current_price": 4.25
+    },
+    {
+      "symbol": "APE",
+      "change_pct": 2.4798387096774235,
+      "current_price": 0.05083
     }
   ],
   "news": [
+    {
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "title_ko": "미국 의원들, 암호화폐 및 은행에 '실패 없는 임무'로 양자 후 시대 전환 촉구",
+      "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-23 00:55 (한국시간 09:55)"
+    },
     {
       "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
       "title_ko": "암호화폐 거래소 파리부(Paribu), 핫 월렛 사고 이후 인출 중단",
@@ -86,12 +92,6 @@
       "title_ko": "노무라의 암호화폐 거래 동결로 직원들이 파델 코트로 향하다: 보고서",
       "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-22 19:45 (한국시간 04:45)"
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "title_ko": "불리시 인수 3년 만에 코인데스크 매각 논의 부상",
-      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-22 19:22 (한국시간 04:22)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.727,
-          "pnl_pct": -55.29738099939202,
-          "unrealized_pnl": -40.591504087547634,
+          "mark_price": 4.661,
+          "pnl_pct": -58.714003139023994,
+          "unrealized_pnl": -43.099504087547665,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2224.7438313920557,
-          "usd_val": 2221.9406541645017
+          "amount": 2222.2358313920554,
+          "usd_val": 2219.546926036071
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2015.3315962152758
+          "usd_val": 1979.3618838911887
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1068.3044103658851
+          "usd_val": 1047.73249382055
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 719.322542645883
+          "usd_val": 715.0772490750268
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 455.962415449015
+          "usd_val": 446.840766706155
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.2157810000000002
+          "usd_val": 3.149847
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.084832813477
+          "usd_val": 2365.2505992751803
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.33540038972
+          "usd_val": 28.748537944440002
         }
       ]
     }
