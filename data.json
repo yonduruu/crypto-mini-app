@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-25 00:50:59",
+  "updated_at": "2026-12-25 04:51:03",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0100%",
-      "ETH": "+0.0076%"
+      "BTC": "+0.0001%",
+      "ETH": "+0.0002%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -9.474954737477365,
-      "current_price": 0.9
+      "symbol": "EDGE",
+      "change_pct": -7.70258236865538,
+      "current_price": 0.2073
     },
     {
-      "symbol": "H",
-      "change_pct": 7.132564841498547,
-      "current_price": 0.004461
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 4.961719670200253,
-      "current_price": 0.07129
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": 4.763676963155922,
-      "current_price": 0.002815
+      "symbol": "RAY",
+      "change_pct": -3.0207532667179007,
+      "current_price": 1.2617
     },
     {
       "symbol": "ZBT",
-      "change_pct": 4.450261780104713,
-      "current_price": 0.05586
+      "change_pct": 2.7046918123275048,
+      "current_price": 0.05582
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -2.586713697824812,
+      "current_price": 0.04971
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": -2.564102564102561,
+      "current_price": 1.52e-05
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": -2.358900451433778,
+      "current_price": 4.607
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -2.354260089686104,
+      "current_price": 0.3484
+    },
+    {
+      "symbol": "LPT",
+      "change_pct": -2.3265418502202677,
+      "current_price": 0.7095
+    },
+    {
+      "symbol": "ETH",
+      "change_pct": -2.2675693594451345,
+      "current_price": 1533.07
     },
     {
       "symbol": "OL",
-      "change_pct": 3.709273182957408,
-      "current_price": 0.002069
-    },
-    {
-      "symbol": "XLM",
-      "change_pct": 3.3359126472358427,
-      "current_price": 0.12019
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 3.088934147997297,
-      "current_price": 0.003037
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": 3.0541012216404915,
-      "current_price": 0.1181
-    },
-    {
-      "symbol": "MSTR",
-      "change_pct": 2.525651144435677,
-      "current_price": 64.95
+      "change_pct": -2.2466300549176186,
+      "current_price": 0.001958
     }
   ],
   "news": [
+    {
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "title_ko": "AI 발전으로 은행의 양자 보안 계획이 2027년으로 앞당겨짐: 대니 라이언",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 18:00 (한국시간 03:00)"
+    },
+    {
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "title_ko": "버터 네트워크, 사용자에게 토큰 승인 취소를 촉구… 취약점 공격으로 인한 손실액 3백만 달러 돌파",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 17:31 (한국시간 02:31)"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "title_ko": "글로벌 긴장이 완화되면서 비트코인이 5만 달러에 근접했지만, 크리스마스 랠리는 위험에 직면해 있습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 16:26 (한국시간 01:26)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -74,24 +92,6 @@
       "title_ko": "러시아 최대 은행인 스베르방크, 암호화폐 거래 서비스 개시",
       "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 12:24 (한국시간 21:24)"
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "title_ko": "미국 재무부, 스테이블코인에 대한 주 정부 감독 규정 최종 확정",
-      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 10:56 (한국시간 19:56)"
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "title_ko": "미중 무역 휴전으로 비트코인, 아시아 증시가 크리스마스 분위기를 만끽하다",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 09:08 (한국시간 18:08)"
-    },
-    {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "title_ko": "설문 조사에 참여한 한국 은행 및 증권사의 70% 이상이 스테이블코인 거래에 관심을 보임",
-      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 04:27 (한국시간 13:27)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.825,
-          "pnl_pct": -50.22421479205976,
-          "unrealized_pnl": -36.867504087547644,
+          "mark_price": 5.134,
+          "pnl_pct": -34.22821113832847,
+          "unrealized_pnl": -25.125504087547633,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2228.4678313920554,
-          "usd_val": 2226.5290643787444
+          "amount": 2240.2098313920555,
+          "usd_val": 2238.708890805023
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2107.8251421914997
+          "usd_val": 2053.3567206721677
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1088.8763269112198
+          "usd_val": 1070.2180770212651
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 736.303716929308
+          "usd_val": 728.3225650160982
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 457.04261069488007
+          "usd_val": 451.641634465555
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.090906
+          "usd_val": 3.019977
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.0557506605965
+          "usd_val": 2366.505688199505
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.443506629639998
+          "usd_val": 29.05741291564
         }
       ]
     }
