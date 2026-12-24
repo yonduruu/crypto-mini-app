@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-24 12:50:57",
+  "updated_at": "2026-12-24 16:51:02",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0075%",
-      "ETH": "+0.0100%"
+      "BTC": "+0.0031%",
+      "ETH": "+0.0072%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "OL",
-      "change_pct": -3.2035485460818114,
-      "current_price": 0.001964
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": -2.6457789382071417,
-      "current_price": 55.93
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": 2.052545155993437,
-      "current_price": 0.0003729
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 1.9627247237341192,
-      "current_price": 0.06182
-    },
-    {
-      "symbol": "H",
-      "change_pct": -1.9534883720930203,
-      "current_price": 0.004216
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": 1.8468468468468435,
-      "current_price": 0.2261
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -1.8316554809843404,
-      "current_price": 0.7021
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -1.4923980971924273,
-      "current_price": 1.0561
+      "change_pct": -13.032814614343701,
+      "current_price": 1.0283
     },
     {
-      "symbol": "APT",
-      "change_pct": -1.2975778546712815,
-      "current_price": 0.3423
+      "symbol": "TRIA",
+      "change_pct": 4.885430177258982,
+      "current_price": 0.002426
     },
     {
-      "symbol": "VANA",
-      "change_pct": -1.2890750886239133,
-      "current_price": 0.6126
+      "symbol": "PUMP",
+      "change_pct": 4.58980845681243,
+      "current_price": 0.002894
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": 3.9235324856296647,
+      "current_price": 2.3865
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 3.3680342927127884,
+      "current_price": 0.06752
+    },
+    {
+      "symbol": "NEO",
+      "change_pct": 3.2350826743350054,
+      "current_price": 1.436
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 2.901984009475871,
+      "current_price": 0.03475
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 2.6126714565643394,
+      "current_price": 62.84
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": 2.404629931529189,
+      "current_price": 1.2563
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": 2.2659647516594235,
+      "current_price": 4.468
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 06:00 (한국시간 15:00)"
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "title_ko": "설문 조사에 참여한 한국 은행 및 증권사의 70% 이상이 스테이블코인 거래에 관심을 보임",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 04:27 (한국시간 13:27)"
+    },
+    {
       "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "title_ko": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "title_ko": "싱가포르 경찰, 도난당한 암호화폐 380만 달러를 6시간 만에 회수하는 데 성공한 Tether",
       "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 02:53 (한국시간 11:53)"
     },
     {
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "title_ko": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "title_ko": "에버노드, 해킹 후 종료 및 재출시 예정, EVR 구매 경고",
       "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 01:28 (한국시간 10:28)"
     },
     {
       "title": "5 unsettling ways AI could change privacy forever",
-      "title_ko": "5 unsettling ways AI could change privacy forever",
+      "title_ko": "AI가 개인정보 보호를 영원히 바꿀 수 있는 5가지 불안한 방법",
       "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 00:20 (한국시간 09:20)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 21:19 (한국시간 06:19)"
-    },
-    {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "title_ko": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-23 19:00 (한국시간 04:00)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.702,
-          "pnl_pct": -56.59155605228292,
-          "unrealized_pnl": -41.54150408754765,
+          "mark_price": 4.726,
+          "pnl_pct": -55.34914800150767,
+          "unrealized_pnl": -40.629504087547645,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2223.7938313920554,
-          "usd_val": 2221.125278794385
+          "amount": 2224.7058313920556,
+          "usd_val": 2222.102925569327
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2035.200580165724
+          "usd_val": 2046.5053468961514
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1058.25766042514
+          "usd_val": 1062.5634103997452
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 717.1998958604548
+          "usd_val": 718.9829191602145
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 444.44033282645506
+          "usd_val": 450.80148260766
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.091905
+          "usd_val": 3.114882
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.22691835208
+          "usd_val": 2365.3216420444815
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.59410045884
+          "usd_val": 29.003359795679998
         }
       ]
     }
