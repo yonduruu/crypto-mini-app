@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-24 20:50:58",
+  "updated_at": "2026-12-25 00:50:59",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0040%",
-      "ETH": "+0.0068%"
+      "BTC": "+0.0100%",
+      "ETH": "+0.0076%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "LIT",
-      "change_pct": 8.59436349358695,
-      "current_price": 2.4892
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -8.342153372462224,
-      "current_price": 0.9526
+      "change_pct": -9.474954737477365,
+      "current_price": 0.9
     },
     {
-      "symbol": "PUMP",
-      "change_pct": 7.753335737468459,
-      "current_price": 0.002988
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": 5.552853437094683,
-      "current_price": 1.3021
-    },
-    {
-      "symbol": "APT",
-      "change_pct": 4.922355698798706,
-      "current_price": 0.3581
+      "symbol": "H",
+      "change_pct": 7.132564841498547,
+      "current_price": 0.004461
     },
     {
       "symbol": "SYRUP",
-      "change_pct": 4.881386861313876,
-      "current_price": 0.06897
+      "change_pct": 4.961719670200253,
+      "current_price": 0.07129
     },
     {
-      "symbol": "VANA",
-      "change_pct": 4.618899951036394,
-      "current_price": 0.641
+      "symbol": "ATH",
+      "change_pct": 4.763676963155922,
+      "current_price": 0.002815
+    },
+    {
+      "symbol": "ZBT",
+      "change_pct": 4.450261780104713,
+      "current_price": 0.05586
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 3.709273182957408,
+      "current_price": 0.002069
+    },
+    {
+      "symbol": "XLM",
+      "change_pct": 3.3359126472358427,
+      "current_price": 0.12019
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 3.088934147997297,
+      "current_price": 0.003037
+    },
+    {
+      "symbol": "SNX",
+      "change_pct": 3.0541012216404915,
+      "current_price": 0.1181
     },
     {
       "symbol": "MSTR",
-      "change_pct": 2.9368813889339527,
-      "current_price": 63.44
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": 2.8279096205769543,
-      "current_price": 0.7236
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": 2.6409495548961477,
-      "current_price": 0.03459
+      "change_pct": 2.525651144435677,
+      "current_price": 64.95
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 13:25 (한국시간 22:25)"
+    },
+    {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "title_ko": "러시아 최대 은행인 스베르방크, 암호화폐 거래 서비스 개시",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-24 12:24 (한국시간 21:24)"
+    },
     {
       "title": "US Treasury finalizes rules for state oversight of stablecoins",
       "title_ko": "미국 재무부, 스테이블코인에 대한 주 정부 감독 규정 최종 확정",
@@ -71,27 +83,15 @@
     },
     {
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "title_ko": "미중 무역 협상 타결로 비트코인, 아시아 증시 모두 크리스마스 선물 받아",
+      "title_ko": "미중 무역 휴전으로 비트코인, 아시아 증시가 크리스마스 분위기를 만끽하다",
       "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 09:08 (한국시간 18:08)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 06:00 (한국시간 15:00)"
     },
     {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "title_ko": "설문 조사에 참여한 한국 은행 및 증권사의 70% 이상이 스테이블코인 거래에 관심을 보임",
       "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 04:27 (한국시간 13:27)"
-    },
-    {
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "title_ko": "싱가포르 경찰, 도난당한 암호화폐 380만 달러를 6시간 만에 회수하다",
-      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 02:53 (한국시간 11:53)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 4.752,
-          "pnl_pct": -54.003205946501154,
-          "unrealized_pnl": -39.64150408754766,
+          "mark_price": 4.825,
+          "pnl_pct": -50.22421479205976,
+          "unrealized_pnl": -36.867504087547644,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2225.6938313920555,
-          "usd_val": 2223.4458806223497
+          "amount": 2228.4678313920554,
+          "usd_val": 2226.5290643787444
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2065.0040560913963
+          "usd_val": 2107.8251421914997
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1068.3044103658851
+          "usd_val": 1088.8763269112198
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 724.1621773166592
+          "usd_val": 736.303716929308
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 450.441417525705
+          "usd_val": 457.04261069488007
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.11688
+          "usd_val": 3.090906
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.7005368140894
+          "usd_val": 2366.0557506605965
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.980194172839997
+          "usd_val": 29.443506629639998
         }
       ]
     }
