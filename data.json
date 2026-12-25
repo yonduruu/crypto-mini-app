@@ -1,71 +1,77 @@
 {
-  "updated_at": "2026-12-26 04:51:00",
+  "updated_at": "2026-12-26 08:50:57",
   "market": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0032%",
-      "ETH": "-0.0038%"
+      "BTC": "+0.0041%",
+      "ETH": "-0.0006%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "LIT",
+      "change_pct": 8.335383353833539,
+      "current_price": 2.6423
+    },
+    {
       "symbol": "H",
-      "change_pct": -8.47187428831701,
-      "current_price": 0.004019
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 5.094786729857818,
-      "current_price": 0.06209
-    },
-    {
-      "symbol": "W",
-      "change_pct": -3.6697247706421985,
-      "current_price": 0.0063
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": -3.4297963558413627,
-      "current_price": 0.002703
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -3.2193158953722247,
-      "current_price": 0.01924
+      "change_pct": -5.2377670572019275,
+      "current_price": 0.004125
     },
     {
       "symbol": "BTW",
-      "change_pct": -2.8297826554766505,
-      "current_price": 0.9031
+      "change_pct": -4.721353885954506,
+      "current_price": 0.8839
     },
     {
-      "symbol": "UNI",
-      "change_pct": -2.6907807675341835,
-      "current_price": 4.412
+      "symbol": "EDGE",
+      "change_pct": 2.843394575678043,
+      "current_price": 0.2351
     },
     {
-      "symbol": "MEME",
-      "change_pct": -2.6548672566371763,
-      "current_price": 0.000374
+      "symbol": "PUMP",
+      "change_pct": 2.7894907557573836,
+      "current_price": 0.003169
     },
     {
-      "symbol": "SUI",
-      "change_pct": -2.595880087087583,
-      "current_price": 0.5816
+      "symbol": "RAY",
+      "change_pct": 2.753114974259489,
+      "current_price": 1.3772
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 2.128335451080041,
+      "current_price": 0.0643
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 1.985586115605242,
+      "current_price": 0.06934
     },
     {
       "symbol": "MSTR",
-      "change_pct": -2.322465386333188,
-      "current_price": 65.61
+      "change_pct": 1.354848530978841,
+      "current_price": 66.58
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": 1.288426763110296,
+      "current_price": 4.481
     }
   ],
   "news": [
     {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증인에서 탈퇴",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 21:50 (한국시간 06:50)"
+    },
+    {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신적인 성격을 유지할 수 있을까요?",
+      "title_ko": "비트코인은 주류가 되었지만, 혁신성을 유지할 수 있을까요?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 18:00 (한국시간 03:00)"
     },
@@ -83,15 +89,9 @@
     },
     {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격 확인, 사용자 자금은 안전하다고 밝힘",
+      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격 확인, 사용자 자금은 안전하다고 밝혀",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 13:31 (한국시간 22:31)"
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "title_ko": "산타 랠리가 지속되면서 비트코인이 2주 만에 처음으로 5만 달러를 돌파했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 09:42 (한국시간 18:42)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2238.109728640031
+          "usd_val": 2237.9977447648866
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2079.734509709832
+          "usd_val": 2080.0770783986322
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1082.1784936173901
+          "usd_val": 1090.311576902755
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 703.5300505622977
+          "usd_val": 708.1149676188224
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 453.20191648736
+          "usd_val": 455.722372061045
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.0559410000000002
+          "usd_val": 3.03696
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.4109645071035
+          "usd_val": 2366.339921737802
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.157797281279997
+          "usd_val": 29.31995664116
         }
       ]
     }
