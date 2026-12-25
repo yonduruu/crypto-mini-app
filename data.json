@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-25 20:51:00",
+  "updated_at": "2026-12-26 00:50:57",
   "market": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0023%",
-      "ETH": "-0.0035%"
+      "BTC": "+0.0025%",
+      "ETH": "+0.0012%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": 9.176692616183061,
-      "current_price": 0.9256
+      "change_pct": -8.346581875993637,
+      "current_price": 0.9224
     },
     {
-      "symbol": "KITE",
-      "change_pct": 3.6387055224601483,
-      "current_price": 0.06437
-    },
-    {
-      "symbol": "PI",
-      "change_pct": -3.47398745975259,
-      "current_price": 0.05696
+      "symbol": "KGEN",
+      "change_pct": 7.526881720430103,
+      "current_price": 0.063
     },
     {
       "symbol": "EDGE",
-      "change_pct": 3.2673722963644707,
-      "current_price": 0.2244
+      "change_pct": 5.032317636195763,
+      "current_price": 0.2275
     },
     {
-      "symbol": "ETH",
-      "change_pct": 2.745045356260946,
-      "current_price": 1606.09
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": 2.5816649104320333,
-      "current_price": 1.3629
+      "symbol": "H",
+      "change_pct": -4.516853932584265,
+      "current_price": 0.004249
     },
     {
       "symbol": "ATH",
-      "change_pct": 2.3809523809523685,
-      "current_price": 0.002838
+      "change_pct": -3.4531861872552465,
+      "current_price": 0.002712
     },
     {
-      "symbol": "SUI",
-      "change_pct": 2.275838466803555,
-      "current_price": 0.5977
+      "symbol": "LPT",
+      "change_pct": -3.358716344846349,
+      "current_price": 0.7107
     },
     {
-      "symbol": "MEME",
-      "change_pct": 2.175664786462525,
-      "current_price": 0.0003804
+      "symbol": "LIT",
+      "change_pct": -3.3211359478164164,
+      "current_price": 2.4307
     },
     {
-      "symbol": "WAL",
-      "change_pct": 1.9358125318390134,
-      "current_price": 0.02001
+      "symbol": "ZBT",
+      "change_pct": 3.174878556557955,
+      "current_price": 0.05947
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -3.099415204678365,
+      "current_price": 0.04971
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -2.838908450704216,
+      "current_price": 4.415
     }
   ],
   "news": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 13:33 (한국시간 22:33)"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격을 확인하고 사용자 자금은 안전하다고 밝힘",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 13:31 (한국시간 22:31)"
+    },
     {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "title_ko": "산타 랠리가 지속되면서 비트코인이 2주 만에 처음으로 5만 달러를 돌파했습니다.",
@@ -76,70 +88,47 @@
       "published": "12-25 08:44 (한국시간 17:44)"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 06:00 (한국시간 15:00)"
-    },
-    {
       "title": "6 of the biggest crypto security questions this year",
-      "title_ko": "올해 가장 중요한 6가지 암호화폐 보안 문제",
+      "title_ko": "올해 가장 중요한 암호화폐 보안 관련 질문 6가지",
       "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 01:49 (한국시간 10:49)"
-    },
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "title_ko": "AI 발전으로 은행의 양자 보안 계획이 2027년으로 앞당겨짐: 대니 라이언",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 18:00 (한국시간 03:00)"
     }
   ],
   "accounts": [
     {
       "user": "노꾸리",
       "status": "SUCCESS",
-      "positions": [
-        {
-          "symbol": "ONDS/USDT:USDT",
-          "side": "LONG",
-          "leverage": "3",
-          "entry_price": 5.795197475988096,
-          "mark_price": 5.153,
-          "pnl_pct": -33.24463809813143,
-          "unrealized_pnl": -24.403504087547663,
-          "funding_rate": 0.0
-        }
-      ],
+      "positions": [],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2240.9318313920553,
-          "usd_val": 2239.7441375214175
+          "amount": 2239.6775028920556,
+          "usd_val": 2238.5128705905518
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2105.7697300586947
+          "usd_val": 2066.0317621577988
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1093.66049354967
+          "usd_val": 1073.088577004335
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 703.3602388194636
+          "usd_val": 695.7187103919223
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 462.683630312175
+          "usd_val": 451.76165615954
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.063933
+          "usd_val": 2.955042
         }
       ]
     },
@@ -156,7 +145,7 @@
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.7678253494
+          "usd_val": 29.06513478992
         }
       ]
     }
