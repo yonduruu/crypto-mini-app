@@ -1,68 +1,74 @@
 {
-  "updated_at": "2026-12-25 08:50:53",
+  "updated_at": "2026-12-25 12:50:59",
   "market": {
     "fear_greed": {
-      "value": 13,
+      "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0020%",
-      "ETH": "+0.0018%"
+      "BTC": "+0.0016%",
+      "ETH": "+0.0020%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -5.9562783820889225,
-      "current_price": 0.8905
+      "change_pct": -8.151993814205232,
+      "current_price": 0.8315
     },
     {
       "symbol": "LIT",
-      "change_pct": 5.512710654098829,
-      "current_price": 2.5858
+      "change_pct": 6.10959131227722,
+      "current_price": 2.56
+    },
+    {
+      "symbol": "H",
+      "change_pct": 3.7354270758981687,
+      "current_price": 0.00436
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": 3.624733475479748,
+      "current_price": 1.3122
+    },
+    {
+      "symbol": "PI",
+      "change_pct": 3.1215970961887463,
+      "current_price": 0.05682
     },
     {
       "symbol": "PUMP",
-      "change_pct": 4.356370782836549,
-      "current_price": 0.003186
+      "change_pct": 3.0713342140026487,
+      "current_price": 0.003121
     },
     {
       "symbol": "ZBT",
-      "change_pct": 3.4389629096146956,
-      "current_price": 0.05745
+      "change_pct": 2.9941186954197128,
+      "current_price": 0.05779
     },
     {
-      "symbol": "NVD",
-      "change_pct": 2.733302070074358,
-      "current_price": 4.6005
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -2.5543324865932906,
-      "current_price": 0.06905
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -1.9831432821021369,
-      "current_price": 0.001977
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -1.854414613894266,
-      "current_price": 0.3546
+      "symbol": "UNI",
+      "change_pct": 2.0385050962627376,
+      "current_price": 4.505
     },
     {
       "symbol": "LPT",
-      "change_pct": -1.7567567567567584,
-      "current_price": 0.727
+      "change_pct": 1.7132425221176941,
+      "current_price": 0.7243
     },
     {
-      "symbol": "FLOKI",
-      "change_pct": -1.338432122370935,
-      "current_price": 1.548e-05
+      "symbol": "SNX",
+      "change_pct": 1.647875108412835,
+      "current_price": 0.1172
     }
   ],
   "news": [
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "title_ko": "올해 가장 중요한 암호화폐 보안 관련 질문 6가지",
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 01:49 (한국시간 10:49)"
+    },
     {
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "title_ko": "AI 발전으로 은행의 양자 보안 계획이 2027년으로 앞당겨짐: 대니 라이언",
@@ -71,7 +77,7 @@
     },
     {
       "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "title_ko": "버터 네트워크, 사용자에게 토큰 승인 취소를 촉구… 취약점 공격으로 인한 손실액 3백만 달러 돌파",
+      "title_ko": "버터 네트워크, 사용자에게 토큰 승인 취소를 촉구하다. 취약점 공격으로 인한 손실액이 3백만 달러를 넘어섬",
       "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 17:31 (한국시간 02:31)"
     },
@@ -86,12 +92,6 @@
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-24 13:25 (한국시간 22:25)"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "title_ko": "러시아 최대 은행인 스베르방크, 암호화폐 거래 서비스 개시",
-      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-24 12:24 (한국시간 21:24)"
     }
   ],
   "accounts": [
@@ -104,42 +104,42 @@
           "side": "LONG",
           "leverage": "3",
           "entry_price": 5.795197475988096,
-          "mark_price": 5.164,
-          "pnl_pct": -32.67520107485943,
-          "unrealized_pnl": -23.98550408754766,
+          "mark_price": 5.154,
+          "pnl_pct": -33.19287109601578,
+          "unrealized_pnl": -24.36550408754765,
           "funding_rate": 0.0
         }
       ],
       "spot": [
         {
           "coin": "USDT",
-          "amount": 2241.3498313920554,
-          "usd_val": 2240.0050214932203
+          "amount": 2240.9698313920553,
+          "usd_val": 2239.6700688898477
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2088.983864307454
+          "usd_val": 2080.0770783986322
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1115.6676600865399
+          "usd_val": 1091.74682689429
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 719.9168837458028
+          "usd_val": 704.379109276469
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 455.722372061045
+          "usd_val": 454.522155121195
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.063933
+          "usd_val": 3.090906
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.647773738108
+          "usd_val": 2366.7188165074094
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.31995664116
+          "usd_val": 29.24273789836
         }
       ]
     }
