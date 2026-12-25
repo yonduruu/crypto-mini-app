@@ -1,68 +1,80 @@
 {
-  "updated_at": "2026-12-26 00:50:57",
+  "updated_at": "2026-12-26 04:51:00",
   "market": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0025%",
-      "ETH": "+0.0012%"
+      "BTC": "+0.0032%",
+      "ETH": "-0.0038%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "BTW",
-      "change_pct": -8.346581875993637,
-      "current_price": 0.9224
+      "symbol": "H",
+      "change_pct": -8.47187428831701,
+      "current_price": 0.004019
     },
     {
       "symbol": "KGEN",
-      "change_pct": 7.526881720430103,
-      "current_price": 0.063
+      "change_pct": 5.094786729857818,
+      "current_price": 0.06209
     },
     {
-      "symbol": "EDGE",
-      "change_pct": 5.032317636195763,
-      "current_price": 0.2275
-    },
-    {
-      "symbol": "H",
-      "change_pct": -4.516853932584265,
-      "current_price": 0.004249
+      "symbol": "W",
+      "change_pct": -3.6697247706421985,
+      "current_price": 0.0063
     },
     {
       "symbol": "ATH",
-      "change_pct": -3.4531861872552465,
-      "current_price": 0.002712
+      "change_pct": -3.4297963558413627,
+      "current_price": 0.002703
     },
     {
-      "symbol": "LPT",
-      "change_pct": -3.358716344846349,
-      "current_price": 0.7107
+      "symbol": "WAL",
+      "change_pct": -3.2193158953722247,
+      "current_price": 0.01924
     },
     {
-      "symbol": "LIT",
-      "change_pct": -3.3211359478164164,
-      "current_price": 2.4307
-    },
-    {
-      "symbol": "ZBT",
-      "change_pct": 3.174878556557955,
-      "current_price": 0.05947
-    },
-    {
-      "symbol": "APE",
-      "change_pct": -3.099415204678365,
-      "current_price": 0.04971
+      "symbol": "BTW",
+      "change_pct": -2.8297826554766505,
+      "current_price": 0.9031
     },
     {
       "symbol": "UNI",
-      "change_pct": -2.838908450704216,
-      "current_price": 4.415
+      "change_pct": -2.6907807675341835,
+      "current_price": 4.412
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -2.6548672566371763,
+      "current_price": 0.000374
+    },
+    {
+      "symbol": "SUI",
+      "change_pct": -2.595880087087583,
+      "current_price": 0.5816
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": -2.322465386333188,
+      "current_price": 65.61
     }
   ],
   "news": [
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신적인 성격을 유지할 수 있을까요?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 18:00 (한국시간 03:00)"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아직 아닐 수 있다고 경고합니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-25 16:04 (한국시간 01:04)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -71,7 +83,7 @@
     },
     {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격을 확인하고 사용자 자금은 안전하다고 밝힘",
+      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격 확인, 사용자 자금은 안전하다고 밝힘",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 13:31 (한국시간 22:31)"
     },
@@ -80,18 +92,6 @@
       "title_ko": "산타 랠리가 지속되면서 비트코인이 2주 만에 처음으로 5만 달러를 돌파했습니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 09:42 (한국시간 18:42)"
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "title_ko": "비트코인 ETF, 크리스마스 이브에 2억 8,200만 달러 유입되며 주간 유출세 반전",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 08:44 (한국시간 17:44)"
-    },
-    {
-      "title": "6 of the biggest crypto security questions this year",
-      "title_ko": "올해 가장 중요한 암호화폐 보안 관련 질문 6가지",
-      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 01:49 (한국시간 10:49)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2238.5128705905518
+          "usd_val": 2238.109728640031
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2066.0317621577988
+          "usd_val": 2079.734509709832
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1073.088577004335
+          "usd_val": 1082.1784936173901
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 695.7187103919223
+          "usd_val": 703.5300505622977
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 451.76165615954
+          "usd_val": 453.20191648736
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.955042
+          "usd_val": 3.0559410000000002
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.8372211229116
+          "usd_val": 2366.4109645071035
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.06513478992
+          "usd_val": 29.157797281279997
         }
       ]
     }
