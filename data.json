@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-26 16:50:58",
+  "updated_at": "2026-12-26 20:51:08",
   "market": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0011%",
-      "ETH": "+0.0005%"
+      "BTC": "-0.0007%",
+      "ETH": "-0.0046%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "H",
-      "change_pct": -3.5353535353535457,
-      "current_price": 0.004011
+      "symbol": "BTW",
+      "change_pct": -4.367628167698236,
+      "current_price": 0.8189
     },
     {
-      "symbol": "PUMP",
-      "change_pct": -3.3573893944148203,
-      "current_price": 0.00308
+      "symbol": "ATH",
+      "change_pct": 3.63569592361365,
+      "current_price": 0.002822
     },
     {
-      "symbol": "XLM",
-      "change_pct": -3.2065308870560463,
-      "current_price": 0.11501
+      "symbol": "AIXBT",
+      "change_pct": -2.802893309222434,
+      "current_price": 0.01075
     },
     {
-      "symbol": "EDGE",
-      "change_pct": -3.1610422896198163,
-      "current_price": 0.2267
+      "symbol": "APE",
+      "change_pct": -2.3061630218687763,
+      "current_price": 0.04914
     },
     {
-      "symbol": "APT",
-      "change_pct": -2.912072377721241,
-      "current_price": 0.3434
+      "symbol": "W",
+      "change_pct": -2.034310004554419,
+      "current_price": 0.006453
     },
     {
-      "symbol": "FLOKI",
-      "change_pct": -2.809706257982115,
-      "current_price": 1.522e-05
+      "symbol": "NEIRO",
+      "change_pct": -1.9259259259259327,
+      "current_price": 3.972e-05
     },
     {
-      "symbol": "WAL",
-      "change_pct": -2.7109974424552563,
-      "current_price": 0.01902
+      "symbol": "OL",
+      "change_pct": 1.6301579215486455,
+      "current_price": 0.001995
     },
     {
-      "symbol": "VANA",
-      "change_pct": 2.6092524411717593,
-      "current_price": 0.641
+      "symbol": "RAY",
+      "change_pct": -1.4935207555457921,
+      "current_price": 1.3455
     },
     {
-      "symbol": "SUI",
-      "change_pct": -2.531860662701788,
-      "current_price": 0.5736
+      "symbol": "ZKP",
+      "change_pct": 1.4827736589620586,
+      "current_price": 0.02327
     },
     {
-      "symbol": "TRIA",
-      "change_pct": -2.4410774410774367,
-      "current_price": 0.002318
+      "symbol": "SNX",
+      "change_pct": -1.2017167381974354,
+      "current_price": 0.1151
     }
   ],
   "news": [
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증인에서 탈퇴",
+      "title_ko": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 21:50 (한국시간 06:50)"
     },
     {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신성을 유지할 수 있을까요?",
+      "title_ko": "Bitcoin went mainstream, but can it stay revolutionary?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 18:00 (한국시간 03:00)"
     },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아닐 수 있다고 경고합니다.",
+      "title_ko": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 16:04 (한국시간 01:04)"
     },
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "title_ko": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 13:33 (한국시간 22:33)"
     },
     {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "title_ko": "코인베이스, 크리스마스에 발생한 취약점 공격 확인, 사용자 자금은 안전하다고 밝혀",
+      "title_ko": "Coinbase confirms exploit on Christmas, says user funds safe",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 13:31 (한국시간 22:31)"
     }
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.7289834645394
+          "usd_val": 2237.4154286141347
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2064.318918713794
+          "usd_val": 2040.6816791865372
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1061.12816040821
+          "usd_val": 1062.5634103997452
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 695.3790869062537
+          "usd_val": 694.2753105778311
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 458.24282763473
+          "usd_val": 491.24879348060506
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.021975
+          "usd_val": 2.955042
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.0320697374955
+          "usd_val": 2365.7005368140894
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.48211600104
+          "usd_val": 31.605631428040002
         }
       ]
     }
