@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-26 12:51:02",
+  "updated_at": "2026-12-26 16:50:58",
   "market": {
     "fear_greed": {
       "value": 15,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0011%",
-      "ETH": "+0.0063%"
+      "BTC": "-0.0011%",
+      "ETH": "+0.0005%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ZBT",
-      "change_pct": 4.415807560137449,
-      "current_price": 0.06077
-    },
-    {
-      "symbol": "W",
-      "change_pct": 3.5520866517999385,
-      "current_price": 0.006501
-    },
-    {
       "symbol": "H",
-      "change_pct": 2.950000000000001,
-      "current_price": 0.004118
+      "change_pct": -3.5353535353535457,
+      "current_price": 0.004011
     },
     {
-      "symbol": "KGEN",
-      "change_pct": 2.6746636407845545,
-      "current_price": 0.06334
+      "symbol": "PUMP",
+      "change_pct": -3.3573893944148203,
+      "current_price": 0.00308
     },
     {
-      "symbol": "RAY",
-      "change_pct": 2.565623609669284,
-      "current_price": 1.3832
+      "symbol": "XLM",
+      "change_pct": -3.2065308870560463,
+      "current_price": 0.11501
     },
     {
-      "symbol": "APE",
-      "change_pct": 2.2496959870287796,
-      "current_price": 0.05045
+      "symbol": "EDGE",
+      "change_pct": -3.1610422896198163,
+      "current_price": 0.2267
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": 1.9516728624535327,
-      "current_price": 0.01097
+      "symbol": "APT",
+      "change_pct": -2.912072377721241,
+      "current_price": 0.3434
+    },
+    {
+      "symbol": "FLOKI",
+      "change_pct": -2.809706257982115,
+      "current_price": 1.522e-05
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": -2.7109974424552563,
+      "current_price": 0.01902
     },
     {
       "symbol": "VANA",
-      "change_pct": 1.9098058096613741,
-      "current_price": 0.635
+      "change_pct": 2.6092524411717593,
+      "current_price": 0.641
     },
     {
-      "symbol": "ATH",
-      "change_pct": 1.890989988876523,
-      "current_price": 0.002748
+      "symbol": "SUI",
+      "change_pct": -2.531860662701788,
+      "current_price": 0.5736
     },
     {
-      "symbol": "MEME",
-      "change_pct": -1.2312633832976312,
-      "current_price": 0.000369
+      "symbol": "TRIA",
+      "change_pct": -2.4410774410774367,
+      "current_price": 0.002318
     }
   ],
   "news": [
@@ -77,7 +77,7 @@
     },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아직 아닐 수 있다고 경고합니다.",
+      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아닐 수 있다고 경고합니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 16:04 (한국시간 01:04)"
     },
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.9305544398
+          "usd_val": 2237.7289834645394
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2084.873040041844
+          "usd_val": 2064.318918713794
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1078.829576970475
+          "usd_val": 1061.12816040821
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 700.2187215770299
+          "usd_val": 695.3790869062537
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 460.40321812646005
+          "usd_val": 458.24282763473
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.015981
+          "usd_val": 3.021975
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.197836199199
+          "usd_val": 2366.0320697374955
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.62110973808
+          "usd_val": 29.48211600104
         }
       ]
     }
