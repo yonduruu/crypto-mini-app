@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-27 16:50:59",
+  "updated_at": "2026-12-27 20:50:57",
   "market": {
     "fear_greed": {
       "value": 16,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0035%",
-      "ETH": "-0.0013%"
+      "BTC": "-0.0009%",
+      "ETH": "+0.0020%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "MEME",
-      "change_pct": 2.602739726027401,
-      "current_price": 0.0003745
+      "symbol": "BTW",
+      "change_pct": -3.908564978128961,
+      "current_price": 0.681
     },
     {
       "symbol": "UNI",
-      "change_pct": 2.2083426277046665,
-      "current_price": 4.582
-    },
-    {
-      "symbol": "W",
-      "change_pct": 2.118780096308175,
-      "current_price": 0.006362
+      "change_pct": 3.452884829583432,
+      "current_price": 4.644
     },
     {
       "symbol": "SYRUP",
-      "change_pct": 2.085460113752371,
-      "current_price": 0.07
+      "change_pct": 3.1669585522475265,
+      "current_price": 0.07069
     },
     {
-      "symbol": "WAL",
-      "change_pct": 1.9432773109243633,
-      "current_price": 0.01941
+      "symbol": "VANA",
+      "change_pct": 2.7938342967244654,
+      "current_price": 0.6402
     },
     {
-      "symbol": "OL",
-      "change_pct": 1.8731988472622463,
-      "current_price": 0.002121
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": 1.809698238269671,
-      "current_price": 4.6694
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 1.630338472443733,
-      "current_price": 0.5735
-    },
-    {
-      "symbol": "PI",
-      "change_pct": 1.4186912573151182,
-      "current_price": 0.05719
+      "symbol": "H",
+      "change_pct": -2.5806451612903207,
+      "current_price": 0.003926
     },
     {
       "symbol": "ZKP",
-      "change_pct": -1.379310344827575,
-      "current_price": 0.02288
+      "change_pct": 2.181656277827252,
+      "current_price": 0.02295
+    },
+    {
+      "symbol": "SUI",
+      "change_pct": 2.0715297450425005,
+      "current_price": 0.5765
+    },
+    {
+      "symbol": "W",
+      "change_pct": 2.049639711769424,
+      "current_price": 0.006373
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -1.9733822854520455,
+      "current_price": 0.002136
+    },
+    {
+      "symbol": "MSTR",
+      "change_pct": 1.6745318922210513,
+      "current_price": 66.79
     }
   ],
   "news": [
     {
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "title_ko": "미국 암호화폐 규제: 연간 리뷰 및 2027년의 주요 현안",
+      "title_ko": "미국 암호화폐 규제: 연간 동향 및 2027년의 주요 현안",
       "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 18:00 (한국시간 03:00)"
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "title_ko": "EU의 MiCA 암호화폐 등록 시스템이 도입 2년 만에 문제점을 드러내다",
+      "title_ko": "EU의 MiCA 암호화폐 등록부가 도입 2년 만에 균열을 보이고 있습니다.",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 12:00 (한국시간 21:00)"
     },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증인에서 탈퇴",
+      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증자에서 철수",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 21:50 (한국시간 06:50)"
     },
     {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "title_ko": "비트코인은 주류가 되었지만, 혁신성을 유지할 수 있을까요?",
+      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신성을 유지할 수 있을까요?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 18:00 (한국시간 03:00)"
     },
     {
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아직 아닐 수 있다고 경고합니다.",
+      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아닐 수 있다고 경고합니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 16:04 (한국시간 01:04)"
     }
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.7513802395683
+          "usd_val": 2237.908157664771
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2051.6438772281635
+          "usd_val": 2071.170292489811
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1061.12816040821
+          "usd_val": 1067.347577038195
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 707.5206265189026
+          "usd_val": 699.2847569914416
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 513.8128719497851
+          "usd_val": 561.46148446183
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.9580390000000003
+          "usd_val": 2.9140829999999998
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.0320697374955
+          "usd_val": 2366.2688789685003
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 33.05734379268
+          "usd_val": 36.12292788184
         }
       ]
     }
