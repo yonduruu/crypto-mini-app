@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-27 12:51:01",
+  "updated_at": "2026-12-27 16:50:59",
   "market": {
     "fear_greed": {
       "value": 16,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0043%",
-      "ETH": "-0.0031%"
+      "BTC": "+0.0035%",
+      "ETH": "-0.0013%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "MEME",
+      "change_pct": 2.602739726027401,
+      "current_price": 0.0003745
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": 2.2083426277046665,
+      "current_price": 4.582
+    },
+    {
+      "symbol": "W",
+      "change_pct": 2.118780096308175,
+      "current_price": 0.006362
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 2.085460113752371,
+      "current_price": 0.07
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": 1.9432773109243633,
+      "current_price": 0.01941
+    },
+    {
       "symbol": "OL",
-      "change_pct": 17.78221778221778,
-      "current_price": 0.002358
+      "change_pct": 1.8731988472622463,
+      "current_price": 0.002121
     },
     {
-      "symbol": "BTW",
-      "change_pct": -12.630922693266838,
-      "current_price": 0.7007
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": 2.9982363315696654,
-      "current_price": 0.02336
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -2.107629619221584,
-      "current_price": 0.6967
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 1.720220707562483,
-      "current_price": 0.003134
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": 1.6637478108581425,
-      "current_price": 0.1161
-    },
-    {
-      "symbol": "H",
-      "change_pct": -1.617317740731524,
-      "current_price": 0.003954
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -1.4113542657786264,
-      "current_price": 0.6217
-    },
-    {
-      "symbol": "DOGE",
-      "change_pct": -1.3617886178861869,
-      "current_price": 0.04853
+      "symbol": "NVD",
+      "change_pct": 1.809698238269671,
+      "current_price": 4.6694
     },
     {
       "symbol": "SUI",
-      "change_pct": -1.3463892288861568,
-      "current_price": 0.5642
+      "change_pct": 1.630338472443733,
+      "current_price": 0.5735
+    },
+    {
+      "symbol": "PI",
+      "change_pct": 1.4186912573151182,
+      "current_price": 0.05719
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": -1.379310344827575,
+      "current_price": 0.02288
     }
   ],
   "news": [
@@ -71,7 +71,7 @@
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "title_ko": "EU의 MiCA 암호화폐 등록부가 도입 2년 만에 균열을 보이고 있습니다.",
+      "title_ko": "EU의 MiCA 암호화폐 등록 시스템이 도입 2년 만에 문제점을 드러내다",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 12:00 (한국시간 21:00)"
     },
@@ -83,7 +83,7 @@
     },
     {
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신성을 유지할 수 있을까요?",
+      "title_ko": "비트코인은 주류가 되었지만, 혁신성을 유지할 수 있을까요?",
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 18:00 (한국시간 03:00)"
     },
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.7065866895105
+          "usd_val": 2237.7513802395683
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2030.4046185225122
+          "usd_val": 2051.6438772281635
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1053.47349378669
+          "usd_val": 1061.12816040821
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 698.0111689201847
+          "usd_val": 707.5206265189026
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 525.45497626633
+          "usd_val": 513.8128719497851
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.8971
+          "usd_val": 2.9580390000000003
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.0083888143954
+          "usd_val": 2366.0320697374955
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 33.80636559784
+          "usd_val": 33.05734379268
         }
       ]
     }
