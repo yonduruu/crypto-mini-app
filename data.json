@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-27 20:50:57",
+  "updated_at": "2026-12-28 00:50:56",
   "market": {
     "fear_greed": {
       "value": 16,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0009%",
-      "ETH": "+0.0020%"
+      "BTC": "-0.0030%",
+      "ETH": "+0.0002%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -3.908564978128961,
-      "current_price": 0.681
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": 3.452884829583432,
-      "current_price": 4.644
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 3.1669585522475265,
-      "current_price": 0.07069
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": 2.7938342967244654,
-      "current_price": 0.6402
-    },
-    {
-      "symbol": "H",
-      "change_pct": -2.5806451612903207,
-      "current_price": 0.003926
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": 2.181656277827252,
-      "current_price": 0.02295
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 2.0715297450425005,
-      "current_price": 0.5765
-    },
-    {
-      "symbol": "W",
-      "change_pct": 2.049639711769424,
-      "current_price": 0.006373
+      "change_pct": -7.237498219119527,
+      "current_price": 0.6511
     },
     {
       "symbol": "OL",
-      "change_pct": -1.9733822854520455,
-      "current_price": 0.002136
+      "change_pct": 4.859813084112146,
+      "current_price": 0.002244
     },
     {
-      "symbol": "MSTR",
-      "change_pct": 1.6745318922210513,
-      "current_price": 66.79
+      "symbol": "PUMP",
+      "change_pct": 3.989703989703989,
+      "current_price": 0.003232
+    },
+    {
+      "symbol": "H",
+      "change_pct": 2.7763627101375596,
+      "current_price": 0.004035
+    },
+    {
+      "symbol": "TRIA",
+      "change_pct": -2.38805970149254,
+      "current_price": 0.002289
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 2.179523946085471,
+      "current_price": 0.03563
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 2.140290579596932,
+      "current_price": 0.06538
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 1.9531250000000018,
+      "current_price": 0.2349
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 1.5416114657352635,
+      "current_price": 0.08431
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -1.3955726660250285,
+      "current_price": 0.06147
     }
   ],
   "news": [
     {
+      "title": "The West is building walls. Build your plan B first",
+      "title_ko": "서방은 장벽을 쌓고 있습니다. 먼저 플랜 B를 세우세요",
+      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-27 14:00 (한국시간 23:00)"
+    },
+    {
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "title_ko": "2026년 비트코인의 정부 채택에는 막대한 비용이 수반되었습니다.",
+      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-27 12:00 (한국시간 21:00)"
+    },
+    {
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "title_ko": "미국 암호화폐 규제: 연간 동향 및 2027년의 주요 현안",
+      "title_ko": "미국 암호화폐 규제: 연간 동향 및 2027년 주요 현안",
       "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 18:00 (한국시간 03:00)"
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "title_ko": "EU의 MiCA 암호화폐 등록부가 도입 2년 만에 균열을 보이고 있습니다.",
+      "title_ko": "EU의 MiCA 암호화폐 등록 시스템이 도입 2년 만에 문제점을 드러내다",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 12:00 (한국시간 21:00)"
     },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증자에서 철수",
+      "title_ko": "Lido 운영사인 Launchnodes, 보안 침해로 인해 이더리움 검증인에서 탈퇴",
       "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-25 21:50 (한국시간 06:50)"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "title_ko": "비트코인은 주류가 되었지만, 과연 혁신성을 유지할 수 있을까요?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 18:00 (한국시간 03:00)"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "title_ko": "비트코인이 5만 달러에 도달했지만, Glassnode는 시장 바닥이 아닐 수 있다고 경고합니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-25 16:04 (한국시간 01:04)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.908157664771
+          "usd_val": 2238.0201415399156
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2071.170292489811
+          "usd_val": 2081.1047844650348
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1067.347577038195
+          "usd_val": 1076.43749365125
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 699.2847569914416
+          "usd_val": 699.709286348527
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 561.46148446183
+          "usd_val": 543.69827375205
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.9140829999999998
+          "usd_val": 2.9300669999999998
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.2688789685003
+          "usd_val": 2366.339921737802
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 36.12292788184
+          "usd_val": 34.98781236268
         }
       ]
     }
