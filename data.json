@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-28 04:50:59",
+  "updated_at": "2026-12-28 08:50:57",
   "market": {
     "fear_greed": {
       "value": 16,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0042%",
-      "ETH": "+0.0047%"
+      "BTC": "+0.0026%",
+      "ETH": "+0.0010%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -12.168763878608429,
-      "current_price": 0.5933
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 6.410663281497935,
-      "current_price": 0.003353
+      "change_pct": -8.784841841528333,
+      "current_price": 0.5825
     },
     {
       "symbol": "OL",
-      "change_pct": 3.4291010194624576,
-      "current_price": 0.002232
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 3.389036389192553,
-      "current_price": 0.0662
+      "change_pct": 5.2721817402486,
+      "current_price": 0.002456
     },
     {
       "symbol": "LPT",
-      "change_pct": -2.767970625617844,
-      "current_price": 0.6885
+      "change_pct": -5.159420289855068,
+      "current_price": 0.6544
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -5.1080550098231905,
+      "current_price": 0.05796
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -3.7623526610310707,
+      "current_price": 0.08083
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": -3.2347504621072054,
+      "current_price": 0.01047
+    },
+    {
+      "symbol": "W",
+      "change_pct": -3.2212221695878758,
+      "current_price": 0.006129
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": -3.0113845023870747,
+      "current_price": 0.002641
     },
     {
       "symbol": "VANA",
-      "change_pct": -2.0449897750511266,
-      "current_price": 0.6227
+      "change_pct": -2.9660341253388536,
+      "current_price": 0.6085
     },
     {
-      "symbol": "H",
-      "change_pct": 1.7584097859327117,
-      "current_price": 0.003993
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 1.6554168709227448,
-      "current_price": 2.6958
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -1.4425553838227667,
-      "current_price": 0.01913
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -1.349586417065747,
-      "current_price": 0.002266
+      "symbol": "SYRUP",
+      "change_pct": -2.8649190660363875,
+      "current_price": 0.06781
     }
   ],
   "news": [
@@ -71,7 +71,7 @@
     },
     {
       "title": "The West is building walls. Build your plan B first",
-      "title_ko": "서방은 장벽을 쌓고 있습니다. 먼저 플랜 B를 세우세요",
+      "title_ko": "서구는 장벽을 쌓고 있습니다. 먼저 플랜 B를 세우세요",
       "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-27 14:00 (한국시간 23:00)"
     },
@@ -89,7 +89,7 @@
     },
     {
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "title_ko": "EU의 MiCA 암호화폐 등록부가 도입 2년 만에 균열을 보이고 있습니다.",
+      "title_ko": "EU의 MiCA 암호화폐 등록부가 도입 2년 만에 문제점을 드러내다",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-26 12:00 (한국시간 21:00)"
     }
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.9977447648866
+          "usd_val": 2238.0425383149445
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2058.4952510041803
+          "usd_val": 2028.0066377009066
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1073.5669936681802
+          "usd_val": 1046.7756604928602
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 700.4734391912813
+          "usd_val": 686.8884997645413
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 531.336039271595
+          "usd_val": 528.3354969219699
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.899098
+          "usd_val": 2.855142
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2366.3162408147014
+          "usd_val": 2366.387283584003
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 34.18473743756
+          "usd_val": 33.99169058056
         }
       ]
     }
