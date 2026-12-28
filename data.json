@@ -1,68 +1,86 @@
 {
-  "updated_at": "2026-12-29 00:51:00",
+  "updated_at": "2026-12-29 04:51:03",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0027%",
-      "ETH": "+0.0019%"
+      "BTC": "+0.0077%",
+      "ETH": "+0.0045%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "H",
-      "change_pct": 9.542943244600705,
-      "current_price": 0.004362
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": 7.493755203996671,
-      "current_price": 0.0003873
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -7.150837988826823,
-      "current_price": 0.4986
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": -6.660153069532644,
-      "current_price": 0.05732
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 4.215232316781078,
-      "current_price": 0.06527
+      "change_pct": -17.43444365698086,
+      "current_price": 0.466
     },
     {
       "symbol": "OL",
-      "change_pct": 3.826429980276129,
-      "current_price": 0.002632
+      "change_pct": 15.156576200417538,
+      "current_price": 0.002758
     },
     {
       "symbol": "NVD",
-      "change_pct": -3.626234804398709,
-      "current_price": 4.6536
-    },
-    {
-      "symbol": "APE",
-      "change_pct": 3.0264279624893384,
-      "current_price": 0.04834
+      "change_pct": -7.065432227192342,
+      "current_price": 4.4669
     },
     {
       "symbol": "PUMP",
-      "change_pct": 2.7079934747145247,
-      "current_price": 0.003148
+      "change_pct": 3.5576923076923075,
+      "current_price": 0.003231
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": 1.9662921348314686,
-      "current_price": 54.45
+      "symbol": "ZBT",
+      "change_pct": -3.252904378909745,
+      "current_price": 0.05413
+    },
+    {
+      "symbol": "KITE",
+      "change_pct": 2.6752190237797078,
+      "current_price": 0.06563
+    },
+    {
+      "symbol": "APE",
+      "change_pct": -2.2129436325678467,
+      "current_price": 0.04684
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": -2.081899518238121,
+      "current_price": 0.05691
+    },
+    {
+      "symbol": "W",
+      "change_pct": -2.036659877800398,
+      "current_price": 0.005772
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 1.9948225978376606,
+      "current_price": 0.06698
     }
   ],
   "news": [
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "title_ko": "이더리움 L2 HPP, 메인넷 종료 및 Base로 마이그레이션 예정",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 19:40 (한국시간 04:40)"
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "title_ko": "금은 2013년 이후 최악의 한 해를 맞이하고 있으며, 비트코인은 2년 연속 연간 손실을 기록할 것으로 예상됩니다.",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 19:17 (한국시간 04:17)"
+    },
+    {
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "title_ko": "미국의 쿠바 공습으로 주식 시장이 타격을 입으면서 비트코인이 48,500달러 선을 유지하고 있습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 16:43 (한국시간 01:43)"
+    },
     {
       "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
       "title_ko": "Strategy, 비트코인 매수 중단 및 STRC 주식 2억 4,300만 달러 규모 환매",
@@ -74,24 +92,6 @@
       "title_ko": "베트남, SCEX에 최초의 암호화폐 거래소 라이선스 부여",
       "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 13:48 (한국시간 22:48)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 13:30 (한국시간 22:30)"
-    },
-    {
-      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "title_ko": "한국, 2027년 하반기 가상자산 상장 시 양자 위험 점검 계획",
-      "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 13:02 (한국시간 22:02)"
-    },
-    {
-      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-      "title_ko": "eCash, Cashtab 침해로 인해 사용자 시드 문구가 노출되었을 수 있다고 경고",
-      "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 12:16 (한국시간 21:16)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.236254413903
+          "usd_val": 2237.348238289048
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1983.4727081567987
+          "usd_val": 1968.3996858495623
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1029.55266059444
+          "usd_val": 1022.3764106367651
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 619.1336143736755
+          "usd_val": 601.9826283474163
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 513.3327851738451
+          "usd_val": 496.88981309789995
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.8451519999999997
+          "usd_val": 3.182814
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.511089429285
+          "usd_val": 2365.6531749678884
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 33.02645629556
+          "usd_val": 31.968559519199996
         }
       ]
     }
