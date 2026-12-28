@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-28 16:51:03",
+  "updated_at": "2026-12-28 20:51:01",
   "market": {
     "fear_greed": {
       "value": 13,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0042%",
-      "ETH": "+0.0058%"
+      "BTC": "-0.0009%",
+      "ETH": "-0.0060%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "PUMP",
-      "change_pct": -8.678678678678684,
-      "current_price": 0.003041
-    },
-    {
-      "symbol": "EDGE",
-      "change_pct": -7.843137254901968,
-      "current_price": 0.2115
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": 7.149531694808435,
-      "current_price": 4.9307
+      "symbol": "H",
+      "change_pct": 16.8693009118541,
+      "current_price": 0.004614
     },
     {
       "symbol": "OL",
-      "change_pct": -5.246166263115429,
-      "current_price": 0.002348
+      "change_pct": -4.534510433386831,
+      "current_price": 0.002379
     },
     {
-      "symbol": "MSTR",
-      "change_pct": -5.141113653699462,
-      "current_price": 62.18
+      "symbol": "KGEN",
+      "change_pct": 3.8592102912274475,
+      "current_price": 0.05813
     },
     {
-      "symbol": "ZKP",
-      "change_pct": -5.107526881720424,
-      "current_price": 0.02118
+      "symbol": "PUMP",
+      "change_pct": -3.5736482287134894,
+      "current_price": 0.003103
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": -4.737858309817315,
-      "current_price": 0.06414
+      "symbol": "FLOKI",
+      "change_pct": -2.8628495339547335,
+      "current_price": 1.459e-05
     },
     {
       "symbol": "UNI",
-      "change_pct": -4.24879544459045,
-      "current_price": 4.372
+      "change_pct": -2.845797485109209,
+      "current_price": 4.404
     },
     {
-      "symbol": "APT",
-      "change_pct": -4.244582962303348,
-      "current_price": 0.3226
+      "symbol": "LPT",
+      "change_pct": -2.835708927231812,
+      "current_price": 0.6476
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -2.3960426650177875,
+      "current_price": 1.2628
+    },
+    {
+      "symbol": "APE",
+      "change_pct": 2.344244984160506,
+      "current_price": 0.04846
     },
     {
       "symbol": "W",
-      "change_pct": -4.144908616187988,
+      "change_pct": -2.1978021978022007,
       "current_price": 0.005874
     }
   ],
   "news": [
     {
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "title_ko": "노무라, 암호화폐 자회사 레이저 디지털을 Marex에 매각하기로 합의",
+      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 11:39 (한국시간 20:39)"
+    },
+    {
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "title_ko": "쿠바 파업이 비트코인 가격 전망 5만 달러에 먹구름을 드리움: 이번 주 비트코인에 대해 알아야 할 세 가지 사항",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 10:36 (한국시간 19:36)"
+    },
+    {
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "title_ko": "GOPAX, 52일간의 중단 후 암호화폐 입출금 부분 재개",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 10:02 (한국시간 19:02)"
+    },
+    {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "title_ko": "중국, AI 개발자를 겨냥한 암호화폐 채굴 악성 소프트웨어에 대해 경고",
+      "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-28 08:33 (한국시간 17:33)"
+    },
+    {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 06:00 (한국시간 15:00)"
-    },
-    {
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "title_ko": "연말연시 해킹이 사상 최고치를 기록하면서 암호화폐에 '메리 크리스마스'는 없었습니다.",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 04:50 (한국시간 13:50)"
-    },
-    {
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "title_ko": "크리스마스 랠리가 다시 동력을 잃으면서 비트코인이 48,500달러로 하락했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 03:28 (한국시간 12:28)"
-    },
-    {
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "title_ko": "코인베이스의 크리스마스 악용, 비트코인의 산타 랠리: 홀더 다이제스트",
-      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 01:41 (한국시간 10:41)"
-    },
-    {
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "title_ko": "100억 달러 규모의 질문: 2026년 이후 암호화폐는 어디에서 안전할까요?",
-      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-27 18:00 (한국시간 03:00)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.50501571425
+          "usd_val": 2237.4826189392215
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1969.7699606047656
+          "usd_val": 1977.9916091359855
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1022.3764106367651
+          "usd_val": 1029.074243930595
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 654.0299275261139
+          "usd_val": 635.775165171432
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 548.859206593405
+          "usd_val": 542.2580134242301
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.773224
+          "usd_val": 2.8221749999999997
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.8189414295916
+          "usd_val": 2365.7715795833906
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 35.31213108244
+          "usd_val": 34.88742799704
         }
       ]
     }
