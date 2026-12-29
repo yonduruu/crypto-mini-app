@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-30 04:51:05",
+  "updated_at": "2026-12-30 08:51:14",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0096%",
-      "ETH": "+0.0069%"
+      "BTC": "+0.0064%",
+      "ETH": "+0.0065%"
     }
   },
   "movers_6h": [
     {
       "symbol": "LIT",
-      "change_pct": -12.03341269521004,
-      "current_price": 2.1799
+      "change_pct": -11.205364356115693,
+      "current_price": 2.1982
     },
     {
       "symbol": "BTW",
-      "change_pct": -10.485603781693158,
-      "current_price": 0.4166
+      "change_pct": 10.495626822157424,
+      "current_price": 0.4548
     },
     {
-      "symbol": "H",
-      "change_pct": -6.494936151475124,
-      "current_price": 0.004247
+      "symbol": "OL",
+      "change_pct": 3.6924413553431803,
+      "current_price": 0.002387
     },
     {
-      "symbol": "KGEN",
-      "change_pct": 5.0391556009533485,
-      "current_price": 0.0617
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -4.725472547254726,
-      "current_price": 0.06351
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": -4.217159476490545,
-      "current_price": 0.0003952
-    },
-    {
-      "symbol": "W",
-      "change_pct": -3.770491803278691,
-      "current_price": 0.00587
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": -3.3276084156290304,
-      "current_price": 4.503
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": 3.2424375702487374,
-      "current_price": 4.2253
+      "symbol": "KITE",
+      "change_pct": 2.4685534591194997,
+      "current_price": 0.06517
     },
     {
       "symbol": "PUMP",
-      "change_pct": -2.826340326340335,
-      "current_price": 0.003335
+      "change_pct": -1.8119068162208836,
+      "current_price": 0.003414
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": 1.6178662435694113,
+      "current_price": 4.2271
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -1.5682584489923952,
+      "current_price": 1.2553
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -1.566920565832428,
+      "current_price": 4.523
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -1.5559397382069624,
+      "current_price": 0.0003986
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 1.4823560278105627,
+      "current_price": 0.07736
     }
   ],
   "news": [
     {
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "title_ko": "아르헨티나, 경제 침체 속에서 시민권 취득을 위한 암호화폐 결제 배제",
-      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 19:07 (한국시간 04:07)"
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "title_ko": "21Shares, 1월에 미국 암호화폐 ETF 9개 폐쇄",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 23:02 (한국시간 08:02)"
     },
     {
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "title_ko": "암호화폐 거래소 브라질 비트코인(Brasil Bitcoin), 670만 달러 해킹 의혹으로 운영 중단",
-      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 17:41 (한국시간 02:41)"
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 22:19 (한국시간 07:19)"
     },
     {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "title_ko": "미국 국채 수익률 상승에 따라 비트코인이 45,000달러 하락 위험에 직면",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 16:52 (한국시간 01:52)"
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "title_ko": "전략은 2,500 BTC를 추가하지만 주당 비트코인 ​​보유량은 5% 감소합니다.",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 22:12 (한국시간 07:12)"
     },
     {
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "title_ko": "스테이블코인이 블록체인에 대한 월스트리트의 생각을 바꾸고 있다 - 크라켄 공동 CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 15:00 (한국시간 00:00)"
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "title_ko": "Polygon의 1조 달러 스테이블코인 연도는 결제로의 전환을 따릅니다.",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 22:09 (한국시간 07:09)"
     },
     {
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "title_ko": "Metaplanet, 일본 핀테크 기업 Nudge에 투자하고 비트코인 리워드 카드 출시 계획",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 13:46 (한국시간 22:46)"
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "title_ko": "솔라나(Solana) 대출 기관, AI 보안 위험을 언급하며 악용 후 종료",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 21:59 (한국시간 06:59)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.2138576388743
+          "usd_val": 2237.460222164192
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1980.7321586463922
+          "usd_val": 2004.71196686245
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1022.8548273006099
+          "usd_val": 1035.772077224425
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 596.7184643195544
+          "usd_val": 601.3033813760792
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 469.884931951275
+          "usd_val": 472.045322443005
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.923074
+          "usd_val": 2.948049
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.487408506185
+          "usd_val": 2365.74789866029
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 30.2311378062
+          "usd_val": 30.37013154324
         }
       ]
     }
