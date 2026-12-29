@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-29 16:51:11",
+  "updated_at": "2026-12-29 20:51:05",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0013%",
-      "ETH": "+0.0002%"
+      "BTC": "+0.0018%",
+      "ETH": "+0.0027%"
     }
   },
   "movers_6h": [
     {
       "symbol": "MEME",
-      "change_pct": 7.539576066541448,
-      "current_price": 0.0004008
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": -6.782424952341581,
-      "current_price": 4.0586
-    },
-    {
-      "symbol": "ZHONGJI",
-      "change_pct": 3.3593608135100808,
-      "current_price": 56.92
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 3.043554311701939,
-      "current_price": 0.05891
-    },
-    {
-      "symbol": "W",
-      "change_pct": 2.8891910265125764,
-      "current_price": 0.006054
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -2.535657686212371,
-      "current_price": 0.00246
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": -2.254545454545448,
-      "current_price": 1.344
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -2.215909090909089,
-      "current_price": 0.003442
+      "change_pct": 10.507246376811597,
+      "current_price": 0.000427
     },
     {
       "symbol": "BTW",
-      "change_pct": -2.146084337349391,
-      "current_price": 0.5198
+      "change_pct": -9.075211051419803,
+      "current_price": 0.4739
     },
     {
       "symbol": "H",
-      "change_pct": -2.054794520547948,
-      "current_price": 0.004719
+      "change_pct": -7.160596026490065,
+      "current_price": 0.004486
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -3.3223954060705463,
+      "current_price": 0.002357
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": -2.789699570815449,
+      "current_price": 0.01812
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -2.7521423862887353,
+      "current_price": 0.5901
+    },
+    {
+      "symbol": "DOGE",
+      "change_pct": -2.7492130115424946,
+      "current_price": 0.04634
+    },
+    {
+      "symbol": "NEO",
+      "change_pct": -2.6030368763557505,
+      "current_price": 1.347
+    },
+    {
+      "symbol": "XLM",
+      "change_pct": -2.3575638506876135,
+      "current_price": 0.10934
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -2.283372365339587,
+      "current_price": 0.06676
     }
   ],
   "news": [
     {
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "title_ko": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 04:57 (한국시간 13:57)"
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "title_ko": "비트코인 자본 유출이 '사상 최고' 속도를 기록하며 실현 자본이 6.6% 하락했습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 11:00 (한국시간 20:00)"
     },
     {
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "title_ko": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 00:20 (한국시간 09:20)"
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "title_ko": "2026년 암호화폐 시장의 최대 승자와 패자",
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 11:00 (한국시간 20:00)"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 21:59 (한국시간 06:59)"
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "title_ko": "푸틴 대통령, 암호화폐 거래소가 투자자 세금을 원천징수하도록 하는 법안에 서명",
+      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 10:35 (한국시간 19:35)"
     },
     {
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "title_ko": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 21:14 (한국시간 06:14)"
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "title_ko": "리도, 양자 내성 전환 후 거버넌스 투표를 1월에 계획",
+      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 09:42 (한국시간 18:42)"
     },
     {
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "title_ko": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 20:56 (한국시간 05:56)"
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "title_ko": "비트코인 ETF, 3일간 4억 4,900만 달러의 자금 유입으로 크리스마스 회복세 연장",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 08:29 (한국시간 17:29)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.0346834386432
+          "usd_val": 2237.30344473899
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2013.276184082471
+          "usd_val": 2002.999123418446
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1041.99149385441
+          "usd_val": 1039.5994105351851
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 585.6807010353282
+          "usd_val": 597.6524289051429
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 501.21059408136
+          "usd_val": 486.20788233323503
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.052944
+          "usd_val": 3.02697
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2979611213814
+          "usd_val": 2365.6058131216873
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 32.24654699328
+          "usd_val": 31.281312708279998
         }
       ]
     }
