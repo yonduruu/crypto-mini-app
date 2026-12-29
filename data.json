@@ -1,71 +1,89 @@
 {
-  "updated_at": "2026-12-30 00:51:00",
+  "updated_at": "2026-12-30 04:51:05",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0058%",
-      "ETH": "+0.0041%"
+      "BTC": "+0.0096%",
+      "ETH": "+0.0069%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "LIT",
+      "change_pct": -12.03341269521004,
+      "current_price": 2.1799
+    },
+    {
       "symbol": "BTW",
-      "change_pct": -14.342546063651593,
-      "current_price": 0.4091
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -5.077829832250267,
-      "current_price": 0.06281
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -4.501986170369291,
-      "current_price": 0.06491
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -4.179822583070222,
-      "current_price": 0.6373
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -4.176904176904181,
-      "current_price": 0.00234
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 3.9791694485244977,
-      "current_price": 0.07787
+      "change_pct": -10.485603781693158,
+      "current_price": 0.4166
     },
     {
       "symbol": "H",
-      "change_pct": -2.8515878159429717,
-      "current_price": 0.004497
+      "change_pct": -6.494936151475124,
+      "current_price": 0.004247
     },
     {
       "symbol": "KGEN",
-      "change_pct": 2.4519890260631017,
-      "current_price": 0.05975
+      "change_pct": 5.0391556009533485,
+      "current_price": 0.0617
     },
     {
-      "symbol": "LIT",
-      "change_pct": -2.3622047244094535,
-      "current_price": 2.4552
+      "symbol": "SYRUP",
+      "change_pct": -4.725472547254726,
+      "current_price": 0.06351
     },
     {
-      "symbol": "VANA",
-      "change_pct": -2.263961093409369,
-      "current_price": 0.5828
+      "symbol": "MEME",
+      "change_pct": -4.217159476490545,
+      "current_price": 0.0003952
+    },
+    {
+      "symbol": "W",
+      "change_pct": -3.770491803278691,
+      "current_price": 0.00587
+    },
+    {
+      "symbol": "UNI",
+      "change_pct": -3.3276084156290304,
+      "current_price": 4.503
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": 3.2424375702487374,
+      "current_price": 4.2253
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": -2.826340326340335,
+      "current_price": 0.003335
     }
   ],
   "news": [
     {
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "title_ko": "아르헨티나, 경제 침체 속에서 시민권 취득을 위한 암호화폐 결제 배제",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 19:07 (한국시간 04:07)"
+    },
+    {
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "title_ko": "암호화폐 거래소 브라질 비트코인(Brasil Bitcoin), 670만 달러 해킹 의혹으로 운영 중단",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 17:41 (한국시간 02:41)"
+    },
+    {
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "title_ko": "미국 국채 수익률 상승에 따라 비트코인이 45,000달러 하락 위험에 직면",
+      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 16:52 (한국시간 01:52)"
+    },
+    {
       "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "title_ko": "스테이블코인이 블록체인에 대한 월스트리트의 생각을 바꾸고 있습니다 - Kraken 공동 CEO",
+      "title_ko": "스테이블코인이 블록체인에 대한 월스트리트의 생각을 바꾸고 있다 - 크라켄 공동 CEO",
       "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 15:00 (한국시간 00:00)"
     },
@@ -74,24 +92,6 @@
       "title_ko": "Metaplanet, 일본 핀테크 기업 Nudge에 투자하고 비트코인 리워드 카드 출시 계획",
       "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 13:46 (한국시간 22:46)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 13:28 (한국시간 22:28)"
-    },
-    {
-      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-      "title_ko": "한국 공정거래위원회, 암호화폐 거래소가 시장 조성자를 고용할 수 있도록 하는 계획을 지지",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 12:51 (한국시간 21:51)"
-    },
-    {
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "title_ko": "카자흐스탄, 채굴한 비트코인을 암호화폐 보유고에 추가했다고 장관이 밝혔습니다.",
-      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 12:11 (한국시간 21:11)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.572206039337
+          "usd_val": 2237.2138576388743
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1998.888299152836
+          "usd_val": 1980.7321586463922
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1034.815243896735
+          "usd_val": 1022.8548273006099
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 596.1241232196346
+          "usd_val": 596.7184643195544
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 484.28753522947505
+          "usd_val": 469.884931951275
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.045951
+          "usd_val": 2.923074
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.8189414295916
+          "usd_val": 2365.487408506185
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 31.157762719800004
+          "usd_val": 30.2311378062
         }
       ]
     }
