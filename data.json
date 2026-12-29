@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-29 20:51:05",
+  "updated_at": "2026-12-30 00:51:00",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0018%",
-      "ETH": "+0.0027%"
+      "BTC": "+0.0058%",
+      "ETH": "+0.0041%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "MEME",
-      "change_pct": 10.507246376811597,
-      "current_price": 0.000427
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -9.075211051419803,
-      "current_price": 0.4739
+      "change_pct": -14.342546063651593,
+      "current_price": 0.4091
     },
     {
-      "symbol": "H",
-      "change_pct": -7.160596026490065,
-      "current_price": 0.004486
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -3.3223954060705463,
-      "current_price": 0.002357
-    },
-    {
-      "symbol": "WAL",
-      "change_pct": -2.789699570815449,
-      "current_price": 0.01812
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -2.7521423862887353,
-      "current_price": 0.5901
-    },
-    {
-      "symbol": "DOGE",
-      "change_pct": -2.7492130115424946,
-      "current_price": 0.04634
-    },
-    {
-      "symbol": "NEO",
-      "change_pct": -2.6030368763557505,
-      "current_price": 1.347
-    },
-    {
-      "symbol": "XLM",
-      "change_pct": -2.3575638506876135,
-      "current_price": 0.10934
+      "symbol": "KITE",
+      "change_pct": -5.077829832250267,
+      "current_price": 0.06281
     },
     {
       "symbol": "SYRUP",
-      "change_pct": -2.283372365339587,
-      "current_price": 0.06676
+      "change_pct": -4.501986170369291,
+      "current_price": 0.06491
+    },
+    {
+      "symbol": "LPT",
+      "change_pct": -4.179822583070222,
+      "current_price": 0.6373
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -4.176904176904181,
+      "current_price": 0.00234
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": 3.9791694485244977,
+      "current_price": 0.07787
+    },
+    {
+      "symbol": "H",
+      "change_pct": -2.8515878159429717,
+      "current_price": 0.004497
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 2.4519890260631017,
+      "current_price": 0.05975
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -2.3622047244094535,
+      "current_price": 2.4552
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -2.263961093409369,
+      "current_price": 0.5828
     }
   ],
   "news": [
     {
-      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-      "title_ko": "비트코인 자본 유출이 '사상 최고' 속도를 기록하며 실현 자본이 6.6% 하락했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 11:00 (한국시간 20:00)"
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "title_ko": "스테이블코인이 블록체인에 대한 월스트리트의 생각을 바꾸고 있습니다 - Kraken 공동 CEO",
+      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 15:00 (한국시간 00:00)"
     },
     {
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "title_ko": "2026년 암호화폐 시장의 최대 승자와 패자",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 11:00 (한국시간 20:00)"
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "title_ko": "Metaplanet, 일본 핀테크 기업 Nudge에 투자하고 비트코인 리워드 카드 출시 계획",
+      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 13:46 (한국시간 22:46)"
     },
     {
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "title_ko": "푸틴 대통령, 암호화폐 거래소가 투자자 세금을 원천징수하도록 하는 법안에 서명",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 10:35 (한국시간 19:35)"
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 13:28 (한국시간 22:28)"
     },
     {
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "title_ko": "리도, 양자 내성 전환 후 거버넌스 투표를 1월에 계획",
-      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 09:42 (한국시간 18:42)"
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "title_ko": "한국 공정거래위원회, 암호화폐 거래소가 시장 조성자를 고용할 수 있도록 하는 계획을 지지",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 12:51 (한국시간 21:51)"
     },
     {
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "title_ko": "비트코인 ETF, 3일간 4억 4,900만 달러의 자금 유입으로 크리스마스 회복세 연장",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 08:29 (한국시간 17:29)"
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "title_ko": "카자흐스탄, 채굴한 비트코인을 암호화폐 보유고에 추가했다고 장관이 밝혔습니다.",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 12:11 (한국시간 21:11)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.30344473899
+          "usd_val": 2237.572206039337
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2002.999123418446
+          "usd_val": 1998.888299152836
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1039.5994105351851
+          "usd_val": 1034.815243896735
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 597.6524289051429
+          "usd_val": 596.1241232196346
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 486.20788233323503
+          "usd_val": 484.28753522947505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.02697
+          "usd_val": 3.045951
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.6058131216873
+          "usd_val": 2365.8189414295916
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 31.281312708279998
+          "usd_val": 31.157762719800004
         }
       ]
     }
