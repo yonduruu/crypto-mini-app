@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-29 08:50:59",
+  "updated_at": "2026-12-29 12:51:11",
   "market": {
     "fear_greed": {
-      "value": 13,
+      "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0046%",
-      "ETH": "-0.0010%"
+      "BTC": "+0.0036%",
+      "ETH": "-0.0049%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "H",
-      "change_pct": -13.594872790833174,
-      "current_price": 0.004449
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 10.342659541024846,
-      "current_price": 0.00351
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 6.768759571209812,
-      "current_price": 0.06972
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": -5.483750630883681,
-      "current_price": 4.3072
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": 3.6017897091722704,
-      "current_price": 4.631
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": 3.54147250698975,
-      "current_price": 0.02222
+      "symbol": "BTW",
+      "change_pct": 27.081045464528884,
+      "current_price": 0.5786
     },
     {
       "symbol": "OL",
-      "change_pct": 3.3606877686596377,
-      "current_price": 0.002645
+      "change_pct": -7.836520434945631,
+      "current_price": 0.002458
     },
     {
-      "symbol": "IREN",
-      "change_pct": 3.0191458026509586,
-      "current_price": 13.99
+      "symbol": "UNI",
+      "change_pct": 7.809353322891011,
+      "current_price": 4.818
+    },
+    {
+      "symbol": "NVD",
+      "change_pct": -7.300413016838375,
+      "current_price": 4.0849
+    },
+    {
+      "symbol": "H",
+      "change_pct": 5.631025416301476,
+      "current_price": 0.004821
     },
     {
       "symbol": "W",
-      "change_pct": 2.9193297633442716,
-      "current_price": 0.005958
+      "change_pct": 5.383022774327118,
+      "current_price": 0.006108
     },
     {
-      "symbol": "NEIRO",
-      "change_pct": 2.887139107611548,
-      "current_price": 3.92e-05
+      "symbol": "ZHONGJI",
+      "change_pct": 5.21913075104564,
+      "current_price": 57.86
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 3.7937166567871987,
+      "current_price": 0.003502
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": 3.731796116504839,
+      "current_price": 0.03419
+    },
+    {
+      "symbol": "APT",
+      "change_pct": 3.654382161659949,
+      "current_price": 0.3347
     }
   ],
   "news": [
     {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "title_ko": "Aave 제안은 4억 7,700만 달러의 레버리지 ETH 해제를 가속화하려고 합니다.",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-29 00:20 (한국시간 09:20)"
+    },
+    {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 21:59 (한국시간 06:59)"
     },
     {
       "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "title_ko": "Bitget 지갑, 가짜 AI 에이전트 도구 발견 후 침해 사실 부인",
+      "title_ko": "Bitget Wallet, 가짜 AI 에이전트 도구 발견 후 침해 거부",
       "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 21:14 (한국시간 06:14)"
     },
     {
       "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "title_ko": "Aave, 이더리움에서 켈프(Kelp) 취약점 공격으로 인한 부채를 청산하기 위해 최대 6,300만 달러 승인",
+      "title_ko": "Aave는 Ethereum에서 Kelp 익스플로잇 부채를 해결하기 위해 최대 6,300만 달러를 승인합니다.",
       "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 20:56 (한국시간 05:56)"
     },
     {
       "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "title_ko": "이더리움 L2 HPP, 메인넷 종료 및 Base로 마이그레이션 예정",
+      "title_ko": "Ethereum L2 HPP, 메인넷 종료, 베이스로 마이그레이션",
       "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-28 19:40 (한국시간 04:40)"
-    },
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "title_ko": "금은 2013년 이후 최악의 한 해를 맞이하고 있으며, 비트코인은 2년 연속 연간 손실을 기록할 것으로 예상됩니다.",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-28 19:17 (한국시간 04:17)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.325841514019
+          "usd_val": 2237.0570802136717
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2005.7396729288525
+          "usd_val": 2032.4600306553173
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1036.728910552115
+          "usd_val": 1052.038243795155
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 598.8411111049826
+          "usd_val": 597.3977112908915
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 508.771960802415
+          "usd_val": 517.893609545275
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.067929
+          "usd_val": 3.0559410000000002
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.629494044788
+          "usd_val": 2365.3216420444815
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 32.73302507292
+          "usd_val": 33.319887518200005
         }
       ]
     }
