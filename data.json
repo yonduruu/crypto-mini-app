@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-30 08:51:14",
+  "updated_at": "2026-12-30 12:50:58",
   "market": {
     "fear_greed": {
-      "value": 12,
+      "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0064%",
-      "ETH": "+0.0065%"
+      "BTC": "+0.0060%",
+      "ETH": "+0.0037%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "LIT",
-      "change_pct": -11.205364356115693,
-      "current_price": 2.1982
+      "symbol": "ACU",
+      "change_pct": 7.08742886704604,
+      "current_price": 0.0828
     },
     {
-      "symbol": "BTW",
-      "change_pct": 10.495626822157424,
-      "current_price": 0.4548
+      "symbol": "ZHONGJI",
+      "change_pct": -2.7269465374955204,
+      "current_price": 54.22
     },
     {
-      "symbol": "OL",
-      "change_pct": 3.6924413553431803,
-      "current_price": 0.002387
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": 2.4685534591194997,
-      "current_price": 0.06517
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -1.8119068162208836,
-      "current_price": 0.003414
-    },
-    {
-      "symbol": "NVD",
-      "change_pct": 1.6178662435694113,
-      "current_price": 4.2271
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": -1.5682584489923952,
-      "current_price": 1.2553
-    },
-    {
-      "symbol": "UNI",
-      "change_pct": -1.566920565832428,
-      "current_price": 4.523
+      "symbol": "SNX",
+      "change_pct": 2.5089605734767,
+      "current_price": 0.1144
     },
     {
       "symbol": "MEME",
-      "change_pct": -1.5559397382069624,
-      "current_price": 0.0003986
+      "change_pct": 2.3379923761118047,
+      "current_price": 0.0004027
     },
     {
-      "symbol": "ACU",
-      "change_pct": 1.4823560278105627,
-      "current_price": 0.07736
+      "symbol": "LIT",
+      "change_pct": -2.1136063408190324,
+      "current_price": 2.1489
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": 1.5773964291905005,
+      "current_price": 0.586
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 1.5653775322283545,
+      "current_price": 0.2206
+    },
+    {
+      "symbol": "OL",
+      "change_pct": 1.5060240963855367,
+      "current_price": 0.002359
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 1.417297471412464,
+      "current_price": 0.06297
+    },
+    {
+      "symbol": "H",
+      "change_pct": 1.4114326040931584,
+      "current_price": 0.004311
     }
   ],
   "news": [
     {
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "title_ko": "Microsoft AI CEO, 자가 유지형 AI 에이전트에 대한 '완전한 금지' 촉구",
+      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 01:54 (한국시간 10:54)"
+    },
+    {
       "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "title_ko": "21Shares, 1월에 미국 암호화폐 ETF 9개 폐쇄",
+      "title_ko": "21Shares, 1월에 미국 내 9개 암호화폐 ETF 폐지 예정",
       "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 23:02 (한국시간 08:02)"
     },
     {
       "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘 암호화폐 업계에서 일어난 일은 다음과 같습니다",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 22:19 (한국시간 07:19)"
     },
     {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "title_ko": "전략은 2,500 BTC를 추가하지만 주당 비트코인 ​​보유량은 5% 감소합니다.",
+      "title_ko": "Strategy, 비트코인 2,500BTC 추가 매수했지만 주당 비트코인 보유량은 5% 감소",
       "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 22:12 (한국시간 07:12)"
     },
     {
       "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "title_ko": "Polygon의 1조 달러 스테이블코인 연도는 결제로의 전환을 따릅니다.",
+      "title_ko": "Polygon, 결제 부문으로의 전환에 힘입어 스테이블코인 거래액 1조 달러 달성",
       "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-29 22:09 (한국시간 07:09)"
-    },
-    {
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "title_ko": "솔라나(Solana) 대출 기관, AI 보안 위험을 언급하며 악용 후 종료",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 21:59 (한국시간 06:59)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.460222164192
+          "usd_val": 2237.370635064077
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2004.71196686245
+          "usd_val": 2007.4525163728567
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1035.772077224425
+          "usd_val": 1031.944743913665
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 601.3033813760792
+          "usd_val": 593.0675118486181
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 472.045322443005
+          "usd_val": 457.40267577683505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.948049
+          "usd_val": 2.9590379999999996
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.74789866029
+          "usd_val": 2365.6058131216873
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 30.37013154324
+          "usd_val": 29.428062881080002
         }
       ]
     }
