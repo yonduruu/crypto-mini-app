@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-30 16:51:00",
+  "updated_at": "2026-12-30 20:51:00",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0034%",
-      "ETH": "+0.0007%"
+      "BTC": "+0.0013%",
+      "ETH": "+0.0019%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "KGEN",
-      "change_pct": 10.387745332695072,
-      "current_price": 0.06918
-    },
-    {
       "symbol": "ACU",
-      "change_pct": 9.150663745328,
-      "current_price": 0.08469
+      "change_pct": 32.62625045197059,
+      "current_price": 0.11004
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": 3.723901526955443,
-      "current_price": 0.06657
+      "symbol": "KGEN",
+      "change_pct": 10.523839397741543,
+      "current_price": 0.07047
     },
     {
-      "symbol": "NEIRO",
-      "change_pct": 3.6057068741893605,
-      "current_price": 3.994e-05
+      "symbol": "BTW",
+      "change_pct": 9.276225377920301,
+      "current_price": 0.4771
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": 5.265225933202357,
+      "current_price": 0.002679
+    },
+    {
+      "symbol": "H",
+      "change_pct": 4.145319049836987,
+      "current_price": 0.004472
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 3.924461493065797,
+      "current_price": 0.003522
     },
     {
       "symbol": "LAYER",
-      "change_pct": 3.474320241691859,
-      "current_price": 0.03425
+      "change_pct": 3.7815126050420083,
+      "current_price": 0.03458
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": -3.3238535371489473,
-      "current_price": 54.39
-    },
-    {
-      "symbol": "SNX",
-      "change_pct": 3.254177660510122,
-      "current_price": 0.1174
+      "symbol": "NEIRO",
+      "change_pct": 3.234152652005183,
+      "current_price": 3.99e-05
     },
     {
       "symbol": "W",
-      "change_pct": 2.704959091668055,
-      "current_price": 0.006151
+      "change_pct": 3.2176549865229,
+      "current_price": 0.006127
     },
     {
-      "symbol": "EDGE",
-      "change_pct": 2.400362318840579,
-      "current_price": 0.2261
-    },
-    {
-      "symbol": "ETH",
-      "change_pct": 2.1832275152884275,
-      "current_price": 1574.01
+      "symbol": "MEME",
+      "change_pct": -3.217223028543783,
+      "current_price": 0.0004001
     }
   ],
   "news": [
     {
-      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-      "title_ko": "한국, 네이버 파이낸셜의 업비트 운영사 두나무 인수 시도 차단",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 07:44 (한국시간 16:44)"
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "title_ko": "코인베이스 임원이 또 다른 10억 달러 상당의 비트코인을 사토시 나카모토와 연결",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 11:44 (한국시간 20:44)"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 06:00 (한국시간 15:00)"
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "title_ko": "2027년 암호화폐가 월스트리트와의 관계를 심화시킬 수 있는 세 가지 방법",
+      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 11:00 (한국시간 20:00)"
     },
     {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "title_ko": "코인베이스, 크리스마스 날 발생한 취약점 공격으로 인한 8,750만 달러 손실 확인",
-      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 03:58 (한국시간 12:58)"
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "title_ko": "코인베이스, 바이낸스의 비트코인 매수자들에 관심 집중, 5만 달러 돌파 가능성 여전",
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 10:25 (한국시간 19:25)"
     },
     {
-      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-      "title_ko": "Microsoft AI CEO, 자가 유지형 AI 에이전트에 대한 '전면 금지' 촉구",
-      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 01:54 (한국시간 10:54)"
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "title_ko": "Bittensor, 의심스러운 암호화폐 취약점 공격으로 블록 생성 중단",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 10:01 (한국시간 19:01)"
     },
     {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "title_ko": "21Shares, 1월에 미국 내 9개 암호화폐 ETF 폐지 예정",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-29 23:02 (한국시간 08:02)"
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "title_ko": "EU 암호화폐 사용자가 1월 1일 세금 신고 마감일에 대해 알아야 할 사항",
+      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 08:09 (한국시간 17:09)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.348238289048
+          "usd_val": 2237.50501571425
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2055.069564116172
+          "usd_val": 2060.893231825786
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1070.69649368511
+          "usd_val": 1072.131743676645
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 593.4920412057038
+          "usd_val": 594.9354410197949
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 462.32356523022
+          "usd_val": 468.204628235485
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.970027
+          "usd_val": 2.962035
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.582132198587
+          "usd_val": 2365.795260506491
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.74465972656
+          "usd_val": 30.123031566279998
         }
       ]
     }
