@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-31 04:51:02",
+  "updated_at": "2026-12-31 08:50:56",
   "market": {
     "fear_greed": {
       "value": 10,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0031%",
-      "ETH": "+0.0047%"
+      "BTC": "+0.0043%",
+      "ETH": "+0.0079%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ACU",
-      "change_pct": -17.986698911729132,
-      "current_price": 0.10852
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -16.838103756708403,
-      "current_price": 0.3719
-    },
-    {
-      "symbol": "H",
-      "change_pct": -9.264244055630332,
-      "current_price": 0.004045
-    },
-    {
       "symbol": "KGEN",
-      "change_pct": 8.173673328738788,
-      "current_price": 0.07848
+      "change_pct": -13.288753799392108,
+      "current_price": 0.07132
     },
     {
-      "symbol": "NVD",
-      "change_pct": 6.6981516553592595,
-      "current_price": 4.4507
+      "symbol": "ACU",
+      "change_pct": -9.290170291687744,
+      "current_price": 0.1076
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": 4.9588037839487376,
+      "current_price": 0.06879
     },
     {
       "symbol": "LIT",
-      "change_pct": 5.811433215930654,
-      "current_price": 2.3433
+      "change_pct": 3.911726525313728,
+      "current_price": 2.4014
     },
     {
-      "symbol": "OL",
-      "change_pct": -5.239273927392737,
-      "current_price": 0.002297
+      "symbol": "MSTR",
+      "change_pct": 2.887055837563452,
+      "current_price": 64.86
     },
     {
-      "symbol": "SUI",
-      "change_pct": -4.255698005698012,
-      "current_price": 0.5377
+      "symbol": "UNI",
+      "change_pct": 2.8272251308900476,
+      "current_price": 4.91
     },
     {
-      "symbol": "APT",
-      "change_pct": -4.0276525398256755,
-      "current_price": 0.3193
+      "symbol": "RAY",
+      "change_pct": 2.525171807575503,
+      "current_price": 1.283
     },
     {
-      "symbol": "ZKP",
-      "change_pct": -3.95824271422358,
-      "current_price": 0.02208
+      "symbol": "PI",
+      "change_pct": 2.3247366509262686,
+      "current_price": 0.05634
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 2.2904062229904922,
+      "current_price": 0.2367
+    },
+    {
+      "symbol": "NEO",
+      "change_pct": -2.1513353115727103,
+      "current_price": 1.319
     }
   ],
   "news": [
     {
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "title_ko": "뉴욕, GENIUS 법안 시행에 앞서 스테이블코인 규정 개정",
-      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 19:38 (한국시간 04:38)"
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title_ko": "미국 정부 기관, AI 발전으로 인해 위험에 처한 암호화 알고리즘 지목",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 23:26 (한국시간 08:26)"
     },
     {
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "title_ko": "이더리움 연구원이 AI 발전이 암호화폐 지갑 보안을 약화시킬 수 있다고 주장",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 19:09 (한국시간 04:09)"
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 22:19 (한국시간 07:19)"
     },
     {
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "title_ko": "Bittensor 공동 창업자, 3,900만 달러 해킹 피해 후 사용자에게 보상 약속",
-      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 18:25 (한국시간 03:25)"
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "title_ko": "트럼프 대통령, 미국 예측 시장에서 전쟁 및 사망 관련 베팅을 금지하는 법안에 서명: 보도",
+      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 22:11 (한국시간 07:11)"
     },
     {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "title_ko": "Coinbase가 비트코인 무기한 계약을 위한 새로운 청산소를 필요로 할 수 있는 이유",
-      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 16:21 (한국시간 01:21)"
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "title_ko": "인플레이션 진전이 정체되자 연준 관계자들이 더 큰 폭의 금리 인상을 시사",
+      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 21:46 (한국시간 06:46)"
     },
     {
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "title_ko": "비트코인 가격, 연준 의사록 공개를 앞두고 49,000달러를 테스트",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 15:59 (한국시간 00:59)"
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "title_ko": "Zcash, 암호화폐 침체에도 불구하고 연간 수익률이 연속 상승하며 1,000달러에 근접",
+      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-30 20:04 (한국시간 05:04)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.0570802136717
+          "usd_val": 2237.325841514019
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2019.0998517920848
+          "usd_val": 2072.1979985562134
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1017.592243998315
+          "usd_val": 1060.17132708052
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 588.3127830492591
+          "usd_val": 597.3977112908915
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 465.92421604977005
+          "usd_val": 471.805279055035
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.913084
+          "usd_val": 2.924073
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.345322967582
+          "usd_val": 2365.6058131216873
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.97631595496
+          "usd_val": 30.354687794679997
         }
       ]
     }
