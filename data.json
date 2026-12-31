@@ -1,97 +1,97 @@
 {
-  "updated_at": "2026-12-31 12:51:04",
+  "updated_at": "2026-12-31 16:50:58",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0095%",
-      "ETH": "+0.0054%"
+      "BTC": "+0.0016%",
+      "ETH": "+0.0056%"
     }
   },
   "movers_6h": [
     {
       "symbol": "XCU",
-      "change_pct": 15.138324803759081,
-      "current_price": 6.3219
+      "change_pct": 12.291749845740622,
+      "current_price": 6.1875
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": 9.15830789358919,
+      "current_price": 0.02503
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": -8.14935949850095,
+      "current_price": 0.337
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -7.4814814814814845,
+      "current_price": 0.09992
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 7.069586914333252,
+      "current_price": 0.07724
+    },
+    {
+      "symbol": "NEO",
+      "change_pct": 3.2983508245876925,
+      "current_price": 1.378
+    },
+    {
+      "symbol": "WAL",
+      "change_pct": 2.6766595289079254,
+      "current_price": 0.01918
     },
     {
       "symbol": "RAY",
-      "change_pct": 10.569105691056908,
-      "current_price": 1.3736
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 7.924860581156451,
-      "current_price": 0.003677
-    },
-    {
-      "symbol": "MSTR",
-      "change_pct": 7.740284663361592,
-      "current_price": 67.37
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": 7.6715497301464906,
-      "current_price": 0.002793
-    },
-    {
-      "symbol": "SUI",
-      "change_pct": 7.572633552014994,
-      "current_price": 0.5739
+      "change_pct": 2.4151287309182083,
+      "current_price": 1.3485
     },
     {
       "symbol": "OL",
-      "change_pct": 6.958424507658637,
-      "current_price": 0.002444
+      "change_pct": 1.896125309150849,
+      "current_price": 0.002472
     },
     {
-      "symbol": "LIT",
-      "change_pct": 6.828221633219744,
-      "current_price": 2.5392
-    },
-    {
-      "symbol": "W",
-      "change_pct": 6.567113524520621,
-      "current_price": 0.00628
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": 6.01150817686251,
-      "current_price": 0.07001
+      "symbol": "APE",
+      "change_pct": -1.8719806763285027,
+      "current_price": 0.04875
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 06:00 (한국시간 15:00)"
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "title_ko": "비트코인 개발자, NSA의 경고에도 불구하고 웨이스톤(Waystone) 보안 침해 사건에 대한 입장을 고수",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 05:09 (한국시간 14:09)"
+    },
+    {
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "title_ko": "비트코인 숏 포지션 3억 5천만 달러 청산되며 비트코인 가격 잠시 5만 1천 달러 돌파",
+      "title_ko": "비트코인 숏 포지션 3억 5천만 달러 청산되며 비트코인 가격 잠시 51,000달러 돌파",
       "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 02:14 (한국시간 11:14)"
     },
     {
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
-      "title_ko": "미국 정부 기관, AI 발전으로 인해 위험에 처한 암호화 알고리즘 지목",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "title_ko": "NSA, AI 발전으로 인해 위험에 처한 암호화 알고리즘 명명",
       "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-30 23:26 (한국시간 08:26)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 22:19 (한국시간 07:19)"
     },
     {
       "title": "Trump signs law banning war, death bets on US prediction markets: Report",
       "title_ko": "트럼프 대통령, 미국 예측 시장에서 전쟁 및 사망 관련 베팅을 금지하는 법안에 서명: 보도",
       "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-30 22:11 (한국시간 07:11)"
-    },
-    {
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "title_ko": "인플레이션 진전이 정체되자 연준 관계자들이 더 큰 폭의 금리 인상을 시사",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-30 21:46 (한국시간 06:46)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.012286663614
+          "usd_val": 2237.0346834386432
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2098.575787593877
+          "usd_val": 2111.250829079508
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1080.743243625855
+          "usd_val": 1084.570576936615
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 600.3694167904908
+          "usd_val": 602.8316870615874
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 476.00603834451
+          "usd_val": 473.60560446481
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.01698
+          "usd_val": 3.0439529999999997
         }
       ]
     },
@@ -145,7 +145,7 @@
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 30.62495339448
+          "usd_val": 30.47051590888
         }
       ]
     }
