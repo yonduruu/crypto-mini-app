@@ -1,71 +1,89 @@
 {
-  "updated_at": "2026-12-31 20:50:55",
+  "updated_at": "2027-01-01 00:51:02",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0057%",
-      "ETH": "+0.0058%"
+      "BTC": "+0.0100%",
+      "ETH": "+0.0045%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -23.551031947978522,
-      "current_price": 0.2704
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 10.772895712016933,
-      "current_price": 0.0837
-    },
-    {
-      "symbol": "XCU",
-      "change_pct": -7.152050864542139,
-      "current_price": 5.9873
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": 6.222990492653415,
-      "current_price": 0.02458
+      "change_pct": -12.855209742895799,
+      "current_price": 0.2576
     },
     {
       "symbol": "ACU",
-      "change_pct": 3.918817807706696,
-      "current_price": 0.11111
+      "change_pct": 9.473684210526315,
+      "current_price": 0.11336
     },
     {
-      "symbol": "RAY",
-      "change_pct": -2.9379279876297804,
-      "current_price": 1.3182
+      "symbol": "KGEN",
+      "change_pct": -5.369942898797222,
+      "current_price": 0.07789
     },
     {
       "symbol": "OL",
-      "change_pct": -2.7619821283509483,
-      "current_price": 0.002394
+      "change_pct": -4.582651391162034,
+      "current_price": 0.002332
     },
     {
-      "symbol": "APE",
-      "change_pct": -2.395939086294417,
-      "current_price": 0.04807
+      "symbol": "RAY",
+      "change_pct": -4.474606607502428,
+      "current_price": 1.2809
     },
     {
-      "symbol": "MEME",
-      "change_pct": -2.0662185710729366,
-      "current_price": 0.0003934
+      "symbol": "VANA",
+      "change_pct": -4.441817260597871,
+      "current_price": 0.5658
     },
     {
-      "symbol": "ZHONGJI",
-      "change_pct": -1.8158236057068684,
-      "current_price": 52.99
+      "symbol": "LPT",
+      "change_pct": -3.8657913931436862,
+      "current_price": 0.659
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -3.198804185351283,
+      "current_price": 0.3238
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": -3.1853972798854726,
+      "current_price": 0.002705
+    },
+    {
+      "symbol": "W",
+      "change_pct": -2.95558716611349,
+      "current_price": 0.00614
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 14:10 (한국시간 23:10)"
+    },
+    {
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "title_ko": "연쇄 해커? Bittensor 공격자의 지갑이 19건의 사건과 연관됨",
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 12:40 (한국시간 21:40)"
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "title_ko": "MiCA 교착 상태 속에서 암호화폐 라이선스를 원하는 폴란드 기업들이 라트비아로 눈을 돌리고 있습니다.",
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 12:30 (한국시간 21:30)"
+    },
+    {
       "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "title_ko": "비트코인 활성 주소가 일주일 만에 11% 하락하여 2019년 이후 최저치를 기록했습니다.",
+      "title_ko": "비트코인 활성 주소가 1주일 만에 11% 하락하여 2019년 이후 최저치를 기록했습니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 10:25 (한국시간 19:25)"
     },
@@ -74,24 +92,6 @@
       "title_ko": "비트코인 ETF, 2026년 마지막 거래일 전날 5,300만 달러 유입",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 08:38 (한국시간 17:38)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 06:00 (한국시간 15:00)"
-    },
-    {
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "title_ko": "비트코인 개발자, NSA의 경고에도 불구하고 웨이스톤(Waystone) 보안 침해 사건에 대한 입장을 고수",
-      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 05:09 (한국시간 14:09)"
-    },
-    {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "title_ko": "비트코인 숏 포지션 3억 5천만 달러 청산되며 비트코인 가격 잠시 5만 1천 달러 돌파",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 02:14 (한국시간 11:14)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.6763350381802
+          "usd_val": 2236.967493113556
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2099.6034936602796
+          "usd_val": 2041.024247875338
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1077.39432697894
+          "usd_val": 1050.124577139775
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 593.5769470771208
+          "usd_val": 589.9259946061845
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 469.16480178736504
+          "usd_val": 460.043153044505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.098898
+          "usd_val": 2.9660309999999996
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2364.942747274874
+          "usd_val": 2365.2505992751803
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 30.184806560520002
+          "usd_val": 29.59794411524
         }
       ]
     }
