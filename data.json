@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 00:51:02",
+  "updated_at": "2027-01-01 04:50:55",
   "market": {
     "fear_greed": {
       "value": 19,
@@ -7,62 +7,80 @@
     },
     "funding_rates": {
       "BTC": "+0.0100%",
-      "ETH": "+0.0045%"
+      "ETH": "+0.0003%"
     }
   },
   "movers_6h": [
     {
       "symbol": "BTW",
-      "change_pct": -12.855209742895799,
-      "current_price": 0.2576
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 9.473684210526315,
-      "current_price": 0.11336
+      "change_pct": 21.870170015455965,
+      "current_price": 0.3154
     },
     {
       "symbol": "KGEN",
-      "change_pct": -5.369942898797222,
-      "current_price": 0.07789
+      "change_pct": -11.904761904761903,
+      "current_price": 0.07289
     },
     {
-      "symbol": "OL",
-      "change_pct": -4.582651391162034,
-      "current_price": 0.002332
-    },
-    {
-      "symbol": "RAY",
-      "change_pct": -4.474606607502428,
-      "current_price": 1.2809
-    },
-    {
-      "symbol": "VANA",
-      "change_pct": -4.441817260597871,
-      "current_price": 0.5658
-    },
-    {
-      "symbol": "LPT",
-      "change_pct": -3.8657913931436862,
-      "current_price": 0.659
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -3.198804185351283,
-      "current_price": 0.3238
+      "symbol": "SYRUP",
+      "change_pct": -8.050064002275635,
+      "current_price": 0.06465
     },
     {
       "symbol": "ATH",
-      "change_pct": -3.1853972798854726,
-      "current_price": 0.002705
+      "change_pct": -6.519415746348415,
+      "current_price": 0.002624
     },
     {
-      "symbol": "W",
-      "change_pct": -2.95558716611349,
-      "current_price": 0.00614
+      "symbol": "OL",
+      "change_pct": -6.180008295313141,
+      "current_price": 0.002262
+    },
+    {
+      "symbol": "RAY",
+      "change_pct": -5.7851239669421455,
+      "current_price": 1.254
+    },
+    {
+      "symbol": "VANA",
+      "change_pct": -5.753934675918097,
+      "current_price": 0.5569
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -5.464741677604104,
+      "current_price": 2.3769
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -5.306848502816475,
+      "current_price": 0.3194
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": -5.198863636363651,
+      "current_price": 0.03337
     }
   ],
   "news": [
+    {
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "title_ko": "암호화폐 업계의 새해 결심: 업계 리더들이 2027년에 기대하는 바",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 18:00 (한국시간 03:00)"
+    },
+    {
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "title_ko": "미국 주식이 2026년 마지막 거래 세션에서 하락하면서 비트코인이 5만 달러를 놓고 고군분투하고 있습니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 17:32 (한국시간 02:32)"
+    },
+    {
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "title_ko": "이더리움 연구원이 프라이버시 프로토콜 출금을 촉구하며 5억 달러가 위험에 처했다고 경고했습니다.",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "12-31 16:59 (한국시간 01:59)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -74,24 +92,6 @@
       "title_ko": "연쇄 해커? Bittensor 공격자의 지갑이 19건의 사건과 연관됨",
       "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 12:40 (한국시간 21:40)"
-    },
-    {
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "title_ko": "MiCA 교착 상태 속에서 암호화폐 라이선스를 원하는 폴란드 기업들이 라트비아로 눈을 돌리고 있습니다.",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 12:30 (한국시간 21:30)"
-    },
-    {
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "title_ko": "비트코인 활성 주소가 1주일 만에 11% 하락하여 2019년 이후 최저치를 기록했습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 10:25 (한국시간 19:25)"
-    },
-    {
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "title_ko": "비트코인 ETF, 2026년 마지막 거래일 전날 5,300만 달러 유입",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 08:38 (한국시간 17:38)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.967493113556
+          "usd_val": 2236.743525363267
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2041.024247875338
+          "usd_val": 2030.4046185225122
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1050.124577139775
+          "usd_val": 1033.3799939052
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 589.9259946061845
+          "usd_val": 593.4071353342866
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 460.043153044505
+          "usd_val": 454.16209003924
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.9660309999999996
+          "usd_val": 2.948049
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2505992751803
+          "usd_val": 2364.990109121075
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.59794411524
+          "usd_val": 29.21957227552
         }
       ]
     }
