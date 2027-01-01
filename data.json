@@ -1,71 +1,71 @@
 {
-  "updated_at": "2027-01-02 04:50:51",
+  "updated_at": "2027-01-02 08:51:00",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0038%",
-      "ETH": "+0.0019%"
+      "BTC": "-0.0038%",
+      "ETH": "+0.0009%"
     }
   },
   "movers_6h": [
     {
       "symbol": "OL",
-      "change_pct": -8.063021316033367,
-      "current_price": 0.001984
+      "change_pct": -13.547486033519561,
+      "current_price": 0.001857
     },
     {
       "symbol": "BTW",
-      "change_pct": 4.359958144401817,
-      "current_price": 0.2992
-    },
-    {
-      "symbol": "W",
-      "change_pct": -3.7598638403218345,
-      "current_price": 0.00622
-    },
-    {
-      "symbol": "TRIA",
-      "change_pct": -3.628495339547275,
-      "current_price": 0.002895
-    },
-    {
-      "symbol": "MEME",
-      "change_pct": 3.139475038600095,
-      "current_price": 0.0004008
-    },
-    {
-      "symbol": "LIT",
-      "change_pct": 3.1117627891821447,
-      "current_price": 2.5316
-    },
-    {
-      "symbol": "ACU",
-      "change_pct": 2.403803821431713,
-      "current_price": 0.1163
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": 2.3613399231191643,
-      "current_price": 0.07456
+      "change_pct": -10.400516795865636,
+      "current_price": 0.2774
     },
     {
       "symbol": "PUMP",
-      "change_pct": 2.3212379935965806,
-      "current_price": 0.003835
+      "change_pct": -7.925407925407922,
+      "current_price": 0.003555
+    },
+    {
+      "symbol": "W",
+      "change_pct": -6.617997143310584,
+      "current_price": 0.005884
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": -6.595218466611712,
+      "current_price": 0.2266
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": -6.533700137551585,
+      "current_price": 0.002718
+    },
+    {
+      "symbol": "ACU",
+      "change_pct": -6.308431629532539,
+      "current_price": 0.10723
+    },
+    {
+      "symbol": "NEIRO",
+      "change_pct": -5.9664694280078905,
+      "current_price": 3.814e-05
+    },
+    {
+      "symbol": "SYRUP",
+      "change_pct": -5.679156908665117,
+      "current_price": 0.06444
     },
     {
       "symbol": "APT",
-      "change_pct": -2.259716782163288,
-      "current_price": 0.3244
+      "change_pct": -5.54371002132196,
+      "current_price": 0.3101
     }
   ],
   "news": [
     {
       "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "title_ko": "2026년 암호화폐 관련 주요 예측이 빗나간 이유",
+      "title_ko": "2026년 암호화폐 관련 주요 예측이 틀렸던 부분",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 17:13 (한국시간 02:13)"
     },
@@ -77,7 +77,7 @@
     },
     {
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "title_ko": "미국 비트코인 ETF, 투자자들이 73억 달러를 인출하면서 첫 연간 순유출 기록",
+      "title_ko": "미국 비트코인 ETF, 투자자들이 73억 달러를 인출하며 첫 연간 순유출 기록",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 13:33 (한국시간 22:33)"
     },
@@ -89,7 +89,7 @@
     },
     {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "title_ko": "비트코인이 5만 달러 미만으로 2027년을 시작하며, 한 경제학자가 익숙한 위험에 대해 경고합니다.",
+      "title_ko": "경제학자가 익숙한 위험에 대해 경고하면서 비트코인이 2027년을 5만 달러 미만으로 시작합니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 12:20 (한국시간 21:20)"
     }
@@ -108,27 +108,27 @@
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2050.958739850562
+          "usd_val": 1982.4450020903962
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1067.82599370204
+          "usd_val": 1014.2433273514001
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 589.7561828633502
+          "usd_val": 569.208961980406
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 461.36339167834007
+          "usd_val": 450.08135244375
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.2387580000000002
+          "usd_val": 3.021975
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.155875582778
+          "usd_val": 2365.1795565058787
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.68288473232
+          "usd_val": 28.95702855
         }
       ]
     }
