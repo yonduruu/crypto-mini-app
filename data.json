@@ -1,68 +1,74 @@
 {
-  "updated_at": "2027-01-01 16:51:03",
+  "updated_at": "2027-01-01 20:50:58",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0041%",
-      "ETH": "-0.0000%"
+      "BTC": "+0.0004%",
+      "ETH": "-0.0019%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ACU",
-      "change_pct": 11.109121833318406,
-      "current_price": 0.12412
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": 6.7471590909090775,
-      "current_price": 0.3006
-    },
-    {
       "symbol": "ATH",
-      "change_pct": 4.944423150632417,
-      "current_price": 0.002738
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": 4.380475594493111,
-      "current_price": 0.02502
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": 2.505219206680586,
-      "current_price": 0.03437
-    },
-    {
-      "symbol": "OL",
-      "change_pct": 2.4368231046931315,
-      "current_price": 0.00227
+      "change_pct": 11.612175873731672,
+      "current_price": 0.00297
     },
     {
       "symbol": "KGEN",
-      "change_pct": 2.1972060219720553,
-      "current_price": 0.07535
+      "change_pct": -7.0837642192347445,
+      "current_price": 0.07188
+    },
+    {
+      "symbol": "BTW",
+      "change_pct": -5.224867724867718,
+      "current_price": 0.2866
+    },
+    {
+      "symbol": "APT",
+      "change_pct": 3.8822792736380602,
+      "current_price": 0.3318
+    },
+    {
+      "symbol": "W",
+      "change_pct": 3.564516129032256,
+      "current_price": 0.006421
+    },
+    {
+      "symbol": "PI",
+      "change_pct": 3.444730077120819,
+      "current_price": 0.06036
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": 3.306822938467974,
+      "current_price": 0.02468
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": 2.7777777777777812,
+      "current_price": 0.01073
     },
     {
       "symbol": "SYRUP",
-      "change_pct": 1.7881705639614922,
-      "current_price": 0.0666
+      "change_pct": 2.563711277277584,
+      "current_price": 0.06721
     },
     {
-      "symbol": "APE",
-      "change_pct": 1.7284991568296677,
-      "current_price": 0.04826
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -1.667122164525823,
-      "current_price": 0.003598
+      "symbol": "LAYER",
+      "change_pct": 2.497796062297983,
+      "current_price": 0.03488
     }
   ],
   "news": [
+    {
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "title_ko": "2027년이 시작되자마자 1,100만 달러 규모의 공격이 의심되어 서비스가 중단된 Relay",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 11:43 (한국시간 20:43)"
+    },
     {
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "title_ko": "암호화폐 업계의 새해 결심: 업계 리더들이 2027년에 기대하는 바",
@@ -71,7 +77,7 @@
     },
     {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "title_ko": "미국 주식이 2026년 마지막 거래 세션에서 하락하면서 비트코인이 5만 달러를 놓고 고군분투하고 있습니다.",
+      "title_ko": "미국 주식이 2026년 마지막 거래 세션에서 하락하면서 비트코인이 5만 달러를 지키기 위해 고군분투하고 있습니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 17:32 (한국시간 02:32)"
     },
@@ -86,12 +92,6 @@
       "title_ko": "오늘의 암호화폐 소식입니다.",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 14:10 (한국시간 23:10)"
-    },
-    {
-      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "title_ko": "연쇄 해커? Bittensor 공격자의 지갑이 19건의 사건과 연관됨",
-      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 12:40 (한국시간 21:40)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.721128588238
+          "usd_val": 2236.9003027884696
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2046.847915584952
+          "usd_val": 2076.308822821823
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1071.6533270128002
+          "usd_val": 1084.0921602727701
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 599.5203580763197
+          "usd_val": 597.3128054194743
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 463.403760476085
+          "usd_val": 461.60343506631
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.01698
+          "usd_val": 3.0949020000000003
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2364.990109121075
+          "usd_val": 2365.1795565058787
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.81415659508
+          "usd_val": 29.69832848088
         }
       ]
     }
