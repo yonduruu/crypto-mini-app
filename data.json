@@ -1,71 +1,89 @@
 {
-  "updated_at": "2027-01-01 20:50:58",
+  "updated_at": "2027-01-02 00:50:53",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0004%",
-      "ETH": "-0.0019%"
+      "BTC": "+0.0022%",
+      "ETH": "-0.0000%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "ATH",
-      "change_pct": 11.612175873731672,
-      "current_price": 0.00297
-    },
-    {
-      "symbol": "KGEN",
-      "change_pct": -7.0837642192347445,
-      "current_price": 0.07188
-    },
-    {
       "symbol": "BTW",
-      "change_pct": -5.224867724867718,
-      "current_price": 0.2866
+      "change_pct": -9.209645010046875,
+      "current_price": 0.2711
     },
     {
-      "symbol": "APT",
-      "change_pct": 3.8822792736380602,
-      "current_price": 0.3318
-    },
-    {
-      "symbol": "W",
-      "change_pct": 3.564516129032256,
-      "current_price": 0.006421
+      "symbol": "TRIA",
+      "change_pct": -6.429047301798802,
+      "current_price": 0.002809
     },
     {
       "symbol": "PI",
-      "change_pct": 3.444730077120819,
-      "current_price": 0.06036
+      "change_pct": 5.987717502558852,
+      "current_price": 0.06213
+    },
+    {
+      "symbol": "OL",
+      "change_pct": -5.887521968365554,
+      "current_price": 0.002142
     },
     {
       "symbol": "ZKP",
-      "change_pct": 3.306822938467974,
-      "current_price": 0.02468
+      "change_pct": -4.4003115264797605,
+      "current_price": 0.02455
     },
     {
-      "symbol": "AIXBT",
-      "change_pct": 2.7777777777777812,
-      "current_price": 0.01073
+      "symbol": "PUMP",
+      "change_pct": 4.049930651872395,
+      "current_price": 0.003751
     },
     {
-      "symbol": "SYRUP",
-      "change_pct": 2.563711277277584,
-      "current_price": 0.06721
+      "symbol": "ATH",
+      "change_pct": 3.8419319429198544,
+      "current_price": 0.002838
     },
     {
-      "symbol": "LAYER",
-      "change_pct": 2.497796062297983,
-      "current_price": 0.03488
+      "symbol": "KITE",
+      "change_pct": -3.673286546214729,
+      "current_price": 0.06451
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": 2.8415070511471225,
+      "current_price": 2.443
+    },
+    {
+      "symbol": "H",
+      "change_pct": 2.8210116731517454,
+      "current_price": 0.004228
     }
   ],
   "news": [
     {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "title_ko": "미국 비트코인 ETF, 투자자들이 73억 달러를 인출하며 첫 연간 순유출 기록",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 13:33 (한국시간 22:33)"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 13:31 (한국시간 22:31)"
+    },
+    {
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "title_ko": "경제학자가 익숙한 위험에 대해 경고하면서 비트코인이 2027년을 5만 달러 미만으로 시작합니다.",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 12:20 (한국시간 21:20)"
+    },
+    {
       "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "title_ko": "2027년이 시작되자마자 1,100만 달러 규모의 공격이 의심되어 서비스가 중단된 Relay",
+      "title_ko": "2027년이 시작되자마자 1,100만 달러 규모의 취약점 공격이 의심되어 서비스가 중단된 Relay",
       "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 11:43 (한국시간 20:43)"
     },
@@ -74,24 +92,6 @@
       "title_ko": "암호화폐 업계의 새해 결심: 업계 리더들이 2027년에 기대하는 바",
       "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "12-31 18:00 (한국시간 03:00)"
-    },
-    {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "title_ko": "미국 주식이 2026년 마지막 거래 세션에서 하락하면서 비트코인이 5만 달러를 지키기 위해 고군분투하고 있습니다.",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 17:32 (한국시간 02:32)"
-    },
-    {
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "title_ko": "이더리움 연구원이 프라이버시 프로토콜 출금을 촉구하며 5억 달러가 위험에 처했다고 경고했습니다.",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 16:59 (한국시간 01:59)"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "title_ko": "오늘의 암호화폐 소식입니다.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 14:10 (한국시간 23:10)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.9003027884696
+          "usd_val": 2236.810715688354
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2076.308822821823
+          "usd_val": 2060.550663136985
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1084.0921602727701
+          "usd_val": 1073.5669936681802
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 597.3128054194743
+          "usd_val": 591.4543002916928
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 461.60343506631
+          "usd_val": 460.043153044505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.0949020000000003
+          "usd_val": 3.174822
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.1795565058787
+          "usd_val": 2365.0611518903765
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.69832848088
+          "usd_val": 29.59794411524
         }
       ]
     }
