@@ -1,71 +1,83 @@
 {
-  "updated_at": "2027-01-02 00:50:53",
+  "updated_at": "2027-01-02 04:50:51",
   "market": {
     "fear_greed": {
       "value": 19,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0022%",
-      "ETH": "-0.0000%"
+      "BTC": "+0.0038%",
+      "ETH": "+0.0019%"
     }
   },
   "movers_6h": [
     {
+      "symbol": "OL",
+      "change_pct": -8.063021316033367,
+      "current_price": 0.001984
+    },
+    {
       "symbol": "BTW",
-      "change_pct": -9.209645010046875,
-      "current_price": 0.2711
+      "change_pct": 4.359958144401817,
+      "current_price": 0.2992
+    },
+    {
+      "symbol": "W",
+      "change_pct": -3.7598638403218345,
+      "current_price": 0.00622
     },
     {
       "symbol": "TRIA",
-      "change_pct": -6.429047301798802,
-      "current_price": 0.002809
+      "change_pct": -3.628495339547275,
+      "current_price": 0.002895
     },
     {
-      "symbol": "PI",
-      "change_pct": 5.987717502558852,
-      "current_price": 0.06213
-    },
-    {
-      "symbol": "OL",
-      "change_pct": -5.887521968365554,
-      "current_price": 0.002142
-    },
-    {
-      "symbol": "ZKP",
-      "change_pct": -4.4003115264797605,
-      "current_price": 0.02455
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": 4.049930651872395,
-      "current_price": 0.003751
-    },
-    {
-      "symbol": "ATH",
-      "change_pct": 3.8419319429198544,
-      "current_price": 0.002838
-    },
-    {
-      "symbol": "KITE",
-      "change_pct": -3.673286546214729,
-      "current_price": 0.06451
+      "symbol": "MEME",
+      "change_pct": 3.139475038600095,
+      "current_price": 0.0004008
     },
     {
       "symbol": "LIT",
-      "change_pct": 2.8415070511471225,
-      "current_price": 2.443
+      "change_pct": 3.1117627891821447,
+      "current_price": 2.5316
     },
     {
-      "symbol": "H",
-      "change_pct": 2.8210116731517454,
-      "current_price": 0.004228
+      "symbol": "ACU",
+      "change_pct": 2.403803821431713,
+      "current_price": 0.1163
+    },
+    {
+      "symbol": "KGEN",
+      "change_pct": 2.3613399231191643,
+      "current_price": 0.07456
+    },
+    {
+      "symbol": "PUMP",
+      "change_pct": 2.3212379935965806,
+      "current_price": 0.003835
+    },
+    {
+      "symbol": "APT",
+      "change_pct": -2.259716782163288,
+      "current_price": 0.3244
     }
   ],
   "news": [
     {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "title_ko": "2026년 암호화폐 관련 주요 예측이 빗나간 이유",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 17:13 (한국시간 02:13)"
+    },
+    {
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "title_ko": "AI가 업계를 재편함에 따라 비트코인 채굴 난이도가 처음으로 연간 하락세를 보임",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-01 16:14 (한국시간 01:14)"
+    },
+    {
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "title_ko": "미국 비트코인 ETF, 투자자들이 73억 달러를 인출하며 첫 연간 순유출 기록",
+      "title_ko": "미국 비트코인 ETF, 투자자들이 73억 달러를 인출하면서 첫 연간 순유출 기록",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 13:33 (한국시간 22:33)"
     },
@@ -77,21 +89,9 @@
     },
     {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "title_ko": "경제학자가 익숙한 위험에 대해 경고하면서 비트코인이 2027년을 5만 달러 미만으로 시작합니다.",
+      "title_ko": "비트코인이 5만 달러 미만으로 2027년을 시작하며, 한 경제학자가 익숙한 위험에 대해 경고합니다.",
       "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 12:20 (한국시간 21:20)"
-    },
-    {
-      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "title_ko": "2027년이 시작되자마자 1,100만 달러 규모의 취약점 공격이 의심되어 서비스가 중단된 Relay",
-      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "01-01 11:43 (한국시간 20:43)"
-    },
-    {
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "title_ko": "암호화폐 업계의 새해 결심: 업계 리더들이 2027년에 기대하는 바",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "12-31 18:00 (한국시간 03:00)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.810715688354
+          "usd_val": 2236.9003027884696
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 2060.550663136985
+          "usd_val": 2050.958739850562
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1073.5669936681802
+          "usd_val": 1067.82599370204
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 591.4543002916928
+          "usd_val": 589.7561828633502
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 460.043153044505
+          "usd_val": 461.36339167834007
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.174822
+          "usd_val": 3.2387580000000002
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.0611518903765
+          "usd_val": 2365.155875582778
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 29.59794411524
+          "usd_val": 29.68288473232
         }
       ]
     }
