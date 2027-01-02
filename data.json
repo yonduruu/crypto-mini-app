@@ -1,97 +1,97 @@
 {
-  "updated_at": "2027-01-02 20:50:59",
+  "updated_at": "2027-01-03 00:50:56",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0010%",
-      "ETH": "-0.0024%"
+      "BTC": "+0.0024%",
+      "ETH": "-0.0023%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "EDGE",
-      "change_pct": 3.4069981583793694,
-      "current_price": 0.2246
+      "symbol": "LIT",
+      "change_pct": 5.038485357869577,
+      "current_price": 2.3745
     },
     {
-      "symbol": "OL",
-      "change_pct": 2.043010752688163,
-      "current_price": 0.001898
+      "symbol": "BTW",
+      "change_pct": -4.884941461445297,
+      "current_price": 0.2356
     },
     {
-      "symbol": "ATH",
-      "change_pct": 1.6085790884718474,
-      "current_price": 0.002653
-    },
-    {
-      "symbol": "PI",
-      "change_pct": -1.477330616403457,
-      "current_price": 0.05802
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": -1.288738876956133,
-      "current_price": 0.03217
+      "symbol": "ZKP",
+      "change_pct": -4.366623432771295,
+      "current_price": 0.02212
     },
     {
       "symbol": "UNI",
-      "change_pct": -1.2616201859229637,
-      "current_price": 4.461
+      "change_pct": -3.5021191166629495,
+      "current_price": 4.326
     },
     {
-      "symbol": "H",
-      "change_pct": -1.2442864398171551,
-      "current_price": 0.003889
+      "symbol": "W",
+      "change_pct": -2.7435318631706918,
+      "current_price": 0.005601
     },
     {
-      "symbol": "MEME",
-      "change_pct": -1.1863035858722024,
-      "current_price": 0.0003665
+      "symbol": "ETH",
+      "change_pct": -2.662972470799873,
+      "current_price": 1482.55
     },
     {
-      "symbol": "LIT",
-      "change_pct": 1.1207158681204235,
-      "current_price": 2.3279
+      "symbol": "APT",
+      "change_pct": -2.645502645502648,
+      "current_price": 0.2944
     },
     {
-      "symbol": "ACU",
-      "change_pct": 0.9009863429438473,
-      "current_price": 0.10639
+      "symbol": "APE",
+      "change_pct": -2.291288566243203,
+      "current_price": 0.04307
+    },
+    {
+      "symbol": "LPT",
+      "change_pct": -2.005543779553233,
+      "current_price": 0.601
+    },
+    {
+      "symbol": "LAYER",
+      "change_pct": -1.9522776572668072,
+      "current_price": 0.03164
     }
   ],
   "news": [
     {
+      "title": "Here’s what happened in crypto today",
+      "title_ko": "오늘의 암호화폐 소식입니다.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-02 13:53 (한국시간 22:53)"
+    },
+    {
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "title_ko": "워싱턴 판사, Kalshi에 대해 모욕죄를 적용하고 베팅 금지 명령 위반에 대한 벌금을 부과",
+      "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-02 13:38 (한국시간 22:38)"
+    },
+    {
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
-      "title_ko": "PeckShield는 12월 암호화폐 해킹 손실이 25% 감소한 2억 600만 달러를 기록했다고 밝혔습니다.",
+      "title_ko": "PeckShield, 12월 암호화폐 해킹 피해액 25% 감소한 2억 6백만 달러 기록했다고 밝혀",
       "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-02 08:51 (한국시간 17:51)"
     },
     {
       "title": "China proposes AI law requiring companies to keep systems under control",
-      "title_ko": "중국, 기업이 시스템을 통제하도록 요구하는 AI법 제안",
+      "title_ko": "중국, 기업에 시스템 통제 의무를 부과하는 AI 법안 제안",
       "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-02 07:31 (한국시간 16:31)"
     },
     {
       "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "title_ko": "2026년 암호화폐의 가장 큰 예측이 빗나간 곳",
+      "title_ko": "2026년 암호화폐에 대한 가장 큰 예측이 틀렸던 부분",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 17:13 (한국시간 02:13)"
-    },
-    {
-      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-      "title_ko": "AI가 업계를 재편하면서 비트코인 ​​채굴 난이도는 처음으로 연간 하락세를 기록했습니다.",
-      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "01-01 16:14 (한국시간 01:14)"
-    },
-    {
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "title_ko": "미국 비트코인 ​​ETF는 투자자들이 73억 달러를 끌어내면서 첫 연간 순유출을 기록했습니다.",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "01-01 13:33 (한국시간 22:33)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.012286663614
+          "usd_val": 2237.4154286141347
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1945.7901523887076
+          "usd_val": 1929.3468553262678
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 983.62466086532
+          "usd_val": 967.836910958435
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 563.5202685954586
+          "usd_val": 564.5391390524641
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 428.95753430239
+          "usd_val": 424.996818400885
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.902095
+          "usd_val": 2.834163
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.2742801982804
+          "usd_val": 2365.795260506491
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.59797867672
+          "usd_val": 27.343156825479998
         }
       ]
     }
