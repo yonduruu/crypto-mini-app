@@ -1,68 +1,74 @@
 {
-  "updated_at": "2027-01-03 00:50:56",
+  "updated_at": "2027-01-03 04:50:58",
   "market": {
     "fear_greed": {
       "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "+0.0024%",
-      "ETH": "-0.0023%"
+      "BTC": "-0.0021%",
+      "ETH": "-0.0058%"
     }
   },
   "movers_6h": [
     {
-      "symbol": "LIT",
-      "change_pct": 5.038485357869577,
-      "current_price": 2.3745
+      "symbol": "AIXBT",
+      "change_pct": 7.1428571428571495,
+      "current_price": 0.01065
+    },
+    {
+      "symbol": "EDGE",
+      "change_pct": 4.747252747252749,
+      "current_price": 0.2383
     },
     {
       "symbol": "BTW",
-      "change_pct": -4.884941461445297,
-      "current_price": 0.2356
+      "change_pct": 3.5728786033292743,
+      "current_price": 0.2551
     },
     {
-      "symbol": "ZKP",
-      "change_pct": -4.366623432771295,
-      "current_price": 0.02212
+      "symbol": "LIT",
+      "change_pct": 2.6597109381681268,
+      "current_price": 2.4008
     },
     {
-      "symbol": "UNI",
-      "change_pct": -3.5021191166629495,
-      "current_price": 4.326
+      "symbol": "SNX",
+      "change_pct": 2.5399811853245478,
+      "current_price": 0.109
     },
     {
-      "symbol": "W",
-      "change_pct": -2.7435318631706918,
-      "current_price": 0.005601
+      "symbol": "OL",
+      "change_pct": -2.2835900159320155,
+      "current_price": 0.00184
     },
     {
-      "symbol": "ETH",
-      "change_pct": -2.662972470799873,
-      "current_price": 1482.55
+      "symbol": "ATH",
+      "change_pct": 2.202314296379247,
+      "current_price": 0.002738
     },
     {
-      "symbol": "APT",
-      "change_pct": -2.645502645502648,
-      "current_price": 0.2944
+      "symbol": "PI",
+      "change_pct": 2.1896551724137936,
+      "current_price": 0.05927
     },
     {
-      "symbol": "APE",
-      "change_pct": -2.291288566243203,
-      "current_price": 0.04307
+      "symbol": "ACU",
+      "change_pct": -1.9382022471910134,
+      "current_price": 0.10473
     },
     {
-      "symbol": "LPT",
-      "change_pct": -2.005543779553233,
-      "current_price": 0.601
-    },
-    {
-      "symbol": "LAYER",
-      "change_pct": -1.9522776572668072,
-      "current_price": 0.03164
+      "symbol": "NEO",
+      "change_pct": 1.61812297734628,
+      "current_price": 1.256
     }
   ],
   "news": [
+    {
+      "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+      "title_ko": "2027년, AI와 암호화폐의 만남: 과대 광고를 넘어 수요는 어디에 있을까요?",
+      "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "01-02 18:00 (한국시간 03:00)"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "title_ko": "오늘의 암호화폐 소식입니다.",
@@ -71,7 +77,7 @@
     },
     {
       "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
-      "title_ko": "워싱턴 판사, Kalshi에 대해 모욕죄를 적용하고 베팅 금지 명령 위반에 대한 벌금을 부과",
+      "title_ko": "워싱턴 판사, Kalshi에 대해 법정모독죄를 적용하고 베팅 금지 명령 위반에 대한 벌금을 부과",
       "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-02 13:38 (한국시간 22:38)"
     },
@@ -86,12 +92,6 @@
       "title_ko": "중국, 기업에 시스템 통제 의무를 부과하는 AI 법안 제안",
       "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-02 07:31 (한국시간 16:31)"
-    },
-    {
-      "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "title_ko": "2026년 암호화폐에 대한 가장 큰 예측이 틀렸던 부분",
-      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "01-01 17:13 (한국시간 02:13)"
     }
   ],
   "accounts": [
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2237.4154286141347
+          "usd_val": 2237.5498092643084
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1929.3468553262678
+          "usd_val": 1970.1125292935662
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 967.836910958435
+          "usd_val": 996.5419107891352
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 564.5391390524641
+          "usd_val": 563.1806451097901
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 424.996818400885
+          "usd_val": 435.558727471565
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 2.834163
+          "usd_val": 2.997999
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.795260506491
+          "usd_val": 2365.842622352692
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 27.343156825479998
+          "usd_val": 28.022681762119998
         }
       ]
     }
