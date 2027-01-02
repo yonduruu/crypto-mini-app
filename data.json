@@ -1,71 +1,71 @@
 {
-  "updated_at": "2027-01-02 08:51:00",
+  "updated_at": "2027-01-02 12:50:56",
   "market": {
     "fear_greed": {
-      "value": 19,
+      "value": 12,
       "classification": "Extreme Fear"
     },
     "funding_rates": {
-      "BTC": "-0.0038%",
+      "BTC": "-0.0072%",
       "ETH": "+0.0009%"
     }
   },
   "movers_6h": [
     {
       "symbol": "OL",
-      "change_pct": -13.547486033519561,
-      "current_price": 0.001857
-    },
-    {
-      "symbol": "BTW",
-      "change_pct": -10.400516795865636,
-      "current_price": 0.2774
-    },
-    {
-      "symbol": "PUMP",
-      "change_pct": -7.925407925407922,
-      "current_price": 0.003555
-    },
-    {
-      "symbol": "W",
-      "change_pct": -6.617997143310584,
-      "current_price": 0.005884
+      "change_pct": -10.967432950191574,
+      "current_price": 0.001859
     },
     {
       "symbol": "EDGE",
-      "change_pct": -6.595218466611712,
-      "current_price": 0.2266
+      "change_pct": -9.064327485380115,
+      "current_price": 0.2177
     },
     {
-      "symbol": "ATH",
-      "change_pct": -6.533700137551585,
-      "current_price": 0.002718
+      "symbol": "H",
+      "change_pct": -9.06133828996282,
+      "current_price": 0.003914
+    },
+    {
+      "symbol": "LIT",
+      "change_pct": -9.05093147837211,
+      "current_price": 2.275
     },
     {
       "symbol": "ACU",
-      "change_pct": -6.308431629532539,
-      "current_price": 0.10723
+      "change_pct": -8.681092220504889,
+      "current_price": 0.10635
+    },
+    {
+      "symbol": "ATH",
+      "change_pct": -8.06622050017612,
+      "current_price": 0.00261
+    },
+    {
+      "symbol": "ZKP",
+      "change_pct": -7.995079950799496,
+      "current_price": 0.02244
+    },
+    {
+      "symbol": "AIXBT",
+      "change_pct": -7.414272474513426,
+      "current_price": 0.00999
+    },
+    {
+      "symbol": "MEME",
+      "change_pct": -7.279980054849167,
+      "current_price": 0.0003719
     },
     {
       "symbol": "NEIRO",
-      "change_pct": -5.9664694280078905,
-      "current_price": 3.814e-05
-    },
-    {
-      "symbol": "SYRUP",
-      "change_pct": -5.679156908665117,
-      "current_price": 0.06444
-    },
-    {
-      "symbol": "APT",
-      "change_pct": -5.54371002132196,
-      "current_price": 0.3101
+      "change_pct": -7.0964517741129445,
+      "current_price": 3.718e-05
     }
   ],
   "news": [
     {
       "title": "Where crypto’s biggest predictions went wrong in 2026",
-      "title_ko": "2026년 암호화폐 관련 주요 예측이 틀렸던 부분",
+      "title_ko": "2026년 암호화폐에 대한 가장 큰 예측이 틀렸던 부분",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "01-01 17:13 (한국시간 02:13)"
     },
@@ -103,32 +103,32 @@
         {
           "coin": "USDT",
           "amount": 2239.6775028920556,
-          "usd_val": 2236.9003027884696
+          "usd_val": 2236.810715688354
         },
         {
           "coin": "SATS",
           "amount": 342568688800.8288,
-          "usd_val": 1982.4450020903962
+          "usd_val": 1945.7901523887076
         },
         {
           "coin": "ORDI",
           "amount": 478.416663845,
-          "usd_val": 1014.2433273514001
+          "usd_val": 995.1066607976001
         },
         {
           "coin": "NMR",
           "amount": 84.905871417125,
-          "usd_val": 569.208961980406
+          "usd_val": 564.1146096953785
         },
         {
           "coin": "SAHARA",
           "amount": 120021.693985,
-          "usd_val": 450.08135244375
+          "usd_val": 437.71911796329505
         },
         {
           "coin": "SPACE",
           "amount": 999.0,
-          "usd_val": 3.021975
+          "usd_val": 2.892105
         }
       ]
     },
@@ -140,12 +140,12 @@
         {
           "coin": "USDT",
           "amount": 2368.092310047237,
-          "usd_val": 2365.1795565058787
+          "usd_val": 2365.0611518903765
         },
         {
           "coin": "SAHARA",
           "amount": 7721.87428,
-          "usd_val": 28.95702855
+          "usd_val": 28.16167549916
         }
       ]
     }
